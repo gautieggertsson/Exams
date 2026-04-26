@@ -1,6 +1,16 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 %2multibyte Version: 5.50.0.2960 CodePage: 65001
 
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %TCIDATA{OutputFilter=LATEX.DLL}
 %TCIDATA{Version=5.50.0.2960}
@@ -37,8 +47,8 @@
 \newtheorem{summary}[theorem]{Summary}
 \newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
 \input{tcilatex}
-
 \begin{document}
+\fi
 
 
 Final Exam for Macroeconomics 2080, Eggertsson's Part
@@ -143,5 +153,7 @@ obtain a closed form expression for $\hat{Y}_{1}$ as a function if $\hat{%
 \imath}_{1}$ and $\hat{A}_{1}$ under the assumptions made above? What is the
 interpretation of this relationship? Can you express output in terms of
 deviation from the natural rate of output?
-
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi

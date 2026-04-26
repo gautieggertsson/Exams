@@ -1,6 +1,16 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 %2multibyte Version: 5.50.0.2960 CodePage: 932
 
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %TCIDATA{OutputFilter=LATEX.DLL}
 %TCIDATA{Version=5.50.0.2960}
@@ -38,6 +48,7 @@
 \newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
 \input{tcilatex}
 \begin{document}
+\fi
 
 
 \textbf{Final Exam for Macroeconomics 2080}
@@ -505,6 +516,8 @@ if you can if you have time and energy!)
 The equation we just showed turns Volkers logic on its head at the ZLB. As
 money becomes more "nautral" and $\lambda \rightarrow 1$ then the output
 contraction becomes more intense. At the same time you can show that in this
-case the benefit of higher anticipated inflation becomes similarly larger. 
-
+case the benefit of higher anticipated inflation becomes similarly larger.
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi

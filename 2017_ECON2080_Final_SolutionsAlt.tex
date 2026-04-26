@@ -1,6 +1,16 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 %2multibyte Version: 5.50.0.2960 CodePage: 932
 
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %TCIDATA{OutputFilter=LATEX.DLL}
 %TCIDATA{Version=5.50.0.2960}
@@ -37,6 +47,7 @@
 \newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
 \input{tcilatex}
 \begin{document}
+\fi
 
 
 Final Exam, Econ 2080
@@ -432,5 +443,7 @@ You can plot this quadratic up and see how output depends upon the nominal
 interest rate. In particular to set $Y_{1}=1$ you need $1+i_{1}=\beta ^{-1}$
 but for $Y_{1}>1$ you need $1+i_{1}<\beta ^{-1}$ and for $Y_{1}<1$ you need $%
 1+i_{1}>\beta ^{-1}.$
-
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi

@@ -1,4 +1,14 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 \usepackage{enumerate}
 \usepackage{amsmath}
 \usepackage{relsize}
@@ -27,6 +37,7 @@
 \parindent 0in
 \parskip 1em
 \begin{document}
+\fi
 \textbf{Midterm}\\
 Brown University\\
 Gauti Eggertsson\\
@@ -467,4 +478,7 @@ Overall, the interpretation of the equation is that, the un-expected part of inf
 \\
 We cannot make any further interpretations regarding the ``channel'' or the direction of the effect in the above relation.  
 %In the polar case where all firms set prices flexibly, the two are equal (both being $0$).
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi

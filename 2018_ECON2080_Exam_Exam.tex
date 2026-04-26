@@ -1,6 +1,16 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 %2multibyte Version: 5.50.0.2960 CodePage: 65001
 
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %TCIDATA{OutputFilter=LATEX.DLL}
 %TCIDATA{Version=5.50.0.2960}
@@ -36,8 +46,8 @@
 \newtheorem{summary}[theorem]{Summary}
 \newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
 \input{tcilatex}
-
 \begin{document}
+\fi
 
 
 \bigskip 
@@ -76,5 +86,7 @@ $u_{c}=\beta (1+i)u_{c}+\chi _{b}$
 \bigskip 
 
 $1+i=\beta ^{-1}-\frac{\chi _{b}}{u_{c}}$
-
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi

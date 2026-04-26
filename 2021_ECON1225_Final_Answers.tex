@@ -1,6 +1,16 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 %2multibyte Version: 5.50.0.2960 CodePage: 932
 
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %TCIDATA{OutputFilter=LATEX.DLL}
 %TCIDATA{Version=5.50.0.2960}
@@ -37,6 +47,7 @@
 \newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
 \input{tcilatex}
 \begin{document}
+\fi
 
 
 Anwers to questions about the final.
@@ -236,5 +247,7 @@ question 2 should we have phi\_pi\TEXTsymbol{>}1 rather than phi\_pi%
 Answer: Yes, you do need $\phi _{\pi }>1$ for determinacy so for the
 purposes of this question, you are in safe territory by making that
 assumption rather than the weaker assumption stated in the final.
-
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi

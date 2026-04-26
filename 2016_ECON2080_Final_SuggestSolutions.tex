@@ -1,6 +1,16 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 %2multibyte Version: 5.50.0.2960 CodePage: 65001
 
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %TCIDATA{OutputFilter=LATEX.DLL}
 %TCIDATA{Version=5.50.0.2960}
@@ -36,11 +46,11 @@
 \newtheorem{summary}[theorem]{Summary}
 \newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
 \input{tcilatex}
-
 \begin{document}
+\fi
 
 
-\emph{Suggestion for solutions}
+Suggestion for solutions
 
 Exam for 2080 Macroeconomics,
 
@@ -66,11 +76,11 @@ output in percentage deviation from steady state.
 a. Explain briefly why current inflation depends on expectations of future
 inflation.
 
-\emph{Answer: Because in the Calvo model firms expect to be stuck with the
-price they set at time t with probability }$\alpha $\emph{\ next period, }$%
-\alpha ^{2}$\emph{\ the next and so on. Hence in setting prices, those firms
+Answer: Because in the Calvo model firms expect to be stuck with the
+price they set at time t with probability $\alpha $\ next period, $%
+\alpha ^{2}$\ the next and so on. Hence in setting prices, those firms
 that do set prices at time t will try to forecast the evoluation of the
-economy in the future. }
+economy in the future. 
 
 b. Suppose the loss function of the government is%
 \begin{equation}
@@ -84,7 +94,7 @@ subject to (\ref{PHIL}), taking expectation as given. What is the
 equilibrium inflation rate? What is the "inflation bias"\ and why does this
 problem give rise to it?
 
-\emph{Answer:}
+Answer:
 
 Under discretion then the government takes E$_{t}\pi _{t+1}=\pi ^{e}$ as
 given. Hence it solves a static maximization problems
@@ -115,19 +125,19 @@ i_{t}\geq 0.  \label{4}
 \end{equation}%
 where $i_{t}$ is the short term nominal interest rate in levels, $\sigma >0$
 and $r_{t}^{e}$ is an exogenous shock process with mean $\bar{r}$. Briefly
-describe -- \emph{but without explicitly deriving} -- the dynamic
+describe -- but without explicitly deriving -- the dynamic
 inconsistency problem that may arise due to the zero bound in (\ref{4}) (you
 need not to derive anything here) if there is large enough negative shock, $%
 r_{t}^{e}<0,$ to make the zero bound temporarily binding?
 
-\emph{Answer:}
+Answer:
 
-\emph{If the shock is large enough so that the zero bound is binding, and
+If the shock is large enough so that the zero bound is binding, and
 expected to go back to steady state, it is optimal to commit to some
-inflation once the shock is over that may be higher than }$\bar{\pi}$\emph{.
+inflation once the shock is over that may be higher than $\bar{\pi}$.
 At that time, however, the government faces different incentives, and in the
-absence of further shocks will simply choose }$\bar{\pi}$\emph{\ given in
-part b).}
+absence of further shocks will simply choose $\bar{\pi}$\ given in
+part b).
 
 \textbf{Question 2: Linarization and impulse responses}
 
@@ -254,7 +264,7 @@ Finally a Taylor rule with time-varying intercept given by
 (i) Briefly describe the economic interpretation of each equation, and what
 you expect the sign of each coeffcient to be.
 
-\emph{Answer: Refer to your lecture notes }
+Answer: Refer to your lecture notes 
 
 (ii) Under what condition about the coefficients $\kappa ,\lambda ,\sigma $
 or $\phi _{\pi }$ does there exist a unique bounded solution for each of the
@@ -266,14 +276,14 @@ you cannot provide an analytic solution, at least set the system up and
 describe what conditions are in general required on the matrixes of your
 system for a unique bounded solution.]
 
-\emph{Answer: You can write the system as}
+Answer: You can write the system as
 
 $\left[ 
 \begin{array}{c}
 E_{t}\pi _{t+1} \\ 
 \pi _{t}%
 \end{array}%
-\right] \emph{=}\left[ 
+\right] =\left[ 
 \begin{array}{cc}
 \frac{\kappa ^{-1}+\lambda \kappa ^{-1}+\sigma \phi _{\pi }}{\kappa
 ^{-1}+\sigma } & -\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma } \\ 
@@ -284,41 +294,43 @@ E_{t}\pi _{t+1} \\
 \pi _{t} \\ 
 \pi _{t-1}%
 \end{array}%
-\right] \emph{=M}%
+\right] =M%
 \begin{array}{c}
 \pi _{t} \\ 
 \pi _{t-1}%
 \end{array}%
 $
 
-\emph{According to Blanchard of Kahn then we need one eigenvalue of M to be
+According to Blanchard of Kahn then we need one eigenvalue of M to be
 outside of the unit circle and one inside of it. The eigenvalues of M solve
-the polynomial (which is the determinant of M)}
+the polynomial (which is the determinant of M)
 
 $L(\mu )=\mu ^{2}-\frac{\kappa ^{-1}+\lambda \kappa ^{-1}+\sigma \phi _{\pi }%
 }{\kappa ^{-1}+\sigma }\mu +\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma }
-$\emph{\ The roots of this polynomial are given by }$L(\mu )=0.$\emph{\
-Since this is a simpel quadratice equationm then if we can show that }$L(\mu
-=0)>0$\emph{\ and L(}$\mu =1)<0$\emph{\ we know that one of the root is
+$\ The roots of this polynomial are given by $L(\mu )=0.$\
+Since this is a simpel quadratice equationm then if we can show that $L(\mu
+=0)>0$\ and L($\mu =1)<0$\ we know that one of the root is
 between zero and 1 and one is grater than one (to see this just plot up the
-function }$L(\mu )$\emph{\ and evaluate it at those two points, with }$\mu $%
-\emph{\ on the }$x$\emph{\ axis and }$L(\mu )$\emph{\ on the }$y$\emph{\
-axis )}
+function $L(\mu )$\ and evaluate it at those two points, with $\mu $%
+\ on the $x$\ axis and $L(\mu )$\ on the $y$\
+axis )
 
-$\emph{L(0)=}\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma }\emph{>0}$
+$L(0)=\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma }>0$
 
 $L(1)=1-\frac{\kappa ^{-1}+\lambda \kappa ^{-1}+\sigma \phi _{\pi }}{\kappa
-^{-1}+\sigma }+\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma }<0$\emph{\
-which is satisfied if }$\phi _{\pi }>1$
+^{-1}+\sigma }+\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma }<0$\
+which is satisfied if $\phi _{\pi }>1$
 
 (iii) Whether or not you obtained a solution in part ii), please address
 (very briefly) the following question: If you do not have a condition for
 unique bounded solution, what are the alternatives, and the associated
 conditions, and their economic interpretation?
 
-\emph{Answer: If both roots of }$\emph{L(}\mu )$\emph{\ are smaller than one
+Answer: If both roots of $L(\mu )$\ are smaller than one
 there is indeterminacy, i.e. there is a continuum of bounded solution that
 solve the equation. If both roots are greater than one then then no solution
-exists.}
-
+exists.
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi

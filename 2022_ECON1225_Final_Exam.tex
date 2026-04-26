@@ -1,6 +1,16 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 %2multibyte Version: 5.50.0.2960 CodePage: 932
 
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \usepackage{enumerate}
 \usepackage{amsmath}
@@ -36,6 +46,7 @@
 \parskip 1em
 \input{tcilatex}
 \begin{document}
+\fi
 
 
 \bigskip Final Examination for Macroeconomics 1225, Fall 2022
@@ -65,7 +76,7 @@ state). There is a policy rule that is either a price level rule $\hat{\imath%
 \hat{P}_{t}-\hat{P}_{t-1}).$ What is the "Taylor principle" (i.e. the value
 of $\phi _{\pi }$ that ensures a unique bounded solution for the price
 level), and what is the corresponding principle for the price level rule? 
-\newline
+\par\noindent{}
 
 \bigskip \textbf{Question 2}
 
@@ -237,5 +248,7 @@ where $0<\rho <1$ and $0<\gamma <1.$Under what condition on $\phi _{y}$ is
 there a unique bounded rational expectation solution to this model? Does
 this condition have an economic interpretation? Solve for equilibrium
 inflation and output as a function of the shocks.
-
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi

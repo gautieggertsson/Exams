@@ -1,14 +1,89 @@
 \documentclass{article}
-\usepackage{graphicx} % Required for inserting images
-
-\title{Exams}
-\author{gauti_eggertsson }
+\usepackage[margin=1in]{geometry}
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\newcommand\Exercise{\textbf{Exercise. }}
+\newcommand\TheSolution{\textbf{Solution. }}
+\newcommand\ASolution{\textbf{Solution. }}
+\input{tcilatex}
+\newcommand{\examfile}[2]{%
+  \clearpage
+  \section*{#1}
+  \addcontentsline{toc}{section}{#1}
+  \input{#2}
+}
+\title{Collected Exams}
+\author{Gauti B. Eggertsson}
 \date{April 2026}
-
 \begin{document}
-
+\def\EXAMSCOLLECTION{1}
 \maketitle
-
-\section{Introduction}
-
+\tableofcontents
+\examfile{2023 ECON1225 Final Exam}{2023_ECON1225_Final_Exam.tex}
+\examfile{2023 ECON1225 Final Hints}{2023_ECON1225_Final_Hints.tex}
+\examfile{2023 ECON1225 Midterm Part1}{2023_ECON1225_Midterm_Part1.tex}
+\examfile{2023 ECON1225 Midterm Part2}{2023_ECON1225_Midterm_Part2.tex}
+\examfile{2023 ECON2080 Final Exam}{2023_ECON2080_Final_Exam.tex}
+\examfile{2022 ECON1225 Final Exam}{2022_ECON1225_Final_Exam.tex}
+\examfile{2022 ECON1225 Midterm Exam}{2022_ECON1225_Midterm_Exam.tex}
+\examfile{2021 ECON1225 Final Exam}{2021_ECON1225_Final_Exam.tex}
+\examfile{2021 ECON1225 Final Final Version}{2021_ECON1225_Final_FinalVersion.tex}
+\examfile{2021 ECON1225 Final Answers}{2021_ECON1225_Final_Answers.tex}
+\examfile{2021 ECON2080 Final Exam}{2021_ECON2080_Final_Exam.tex}
+\examfile{2021 ECON2080 Final Answers}{2021_ECON2080_Final_Answers.tex}
+\examfile{2020 ECON1225 Final Exam}{2020_ECON1225_Final_Exam.tex}
+\examfile{2020 ECON2080 Final Exam}{2020_ECON2080_Final_Exam.tex}
+\examfile{2020 ECON2080 Final Solutions}{2020_ECON2080_Final_Solutions.tex}
+\examfile{2019 ECON1225 Final Exam}{2019_ECON1225_Final_Exam.tex}
+\examfile{2019 ECON1225 Final Solutions}{2019_ECON1225_Final_Solutions.tex}
+\examfile{2019 ECON1225 Midterm Exam}{2019_ECON1225_Midterm_Exam.tex}
+\examfile{2019 ECON1225 Midterm Alt}{2019_ECON1225_Midterm_Alt.tex}
+\examfile{2019 ECON2080 Final Exam}{2019_ECON2080_Final_Exam.tex}
+\examfile{2019 ECON2080 Final Solutions}{2019_ECON2080_Final_Solutions.tex}
+\examfile{2019 ECON2080 Core Exam}{2019_ECON2080_Core_Exam.tex}
+\examfile{2019 ECON2080 Core Solutions}{2019_ECON2080_Core_Solutions.tex}
+\examfile{2018 ECON1225 Midterm Exam}{2018_ECON1225_Midterm_Exam.tex}
+\examfile{2018 ECON1225 Midterm PS6 Midterm}{2018_ECON1225_Midterm_PS6Midterm.tex}
+\examfile{2018 ECON2080 Final Exam}{2018_ECON2080_Final_Exam.tex}
+\examfile{2018 ECON2080 Final Solutions}{2018_ECON2080_Final_Solutions.tex}
+\examfile{2018 ECON2080 Core Exam}{2018_ECON2080_Core_Exam.tex}
+\examfile{2018 ECON2080 Core Retake}{2018_ECON2080_Core_Retake.tex}
+\examfile{2018 ECON2080 Exam Exam}{2018_ECON2080_Exam_Exam.tex}
+\examfile{2017 ECON1225 Midterm Exam}{2017_ECON1225_Midterm_Exam.tex}
+\examfile{2017 ECON2080 Final Exam}{2017_ECON2080_Final_Exam.tex}
+\examfile{2017 ECON2080 Final Solutions}{2017_ECON2080_Final_Solutions.tex}
+\examfile{2017 ECON2080 Final Solutions Alt}{2017_ECON2080_Final_SolutionsAlt.tex}
+\examfile{2016 ECON1225 Midterm Exam}{2016_ECON1225_Midterm_Exam.tex}
+\examfile{2016 ECON1225 Midterm Solutions}{2016_ECON1225_Midterm_Solutions.tex}
+\examfile{2016 ECON1225 Final Problem Set 2 Final}{2016_ECON1225_Final_ProblemSet2Final.tex}
+\examfile{2016 ECON2080 Final Exam}{2016_ECON2080_Final_Exam.tex}
+\examfile{2016 ECON2080 Final Solutions}{2016_ECON2080_Final_Solutions.tex}
+\examfile{2016 ECON2080 Final Suggested Solutions}{2016_ECON2080_Final_SuggestSolutions.tex}
 \end{document}

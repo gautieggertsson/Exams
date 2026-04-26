@@ -1,6 +1,16 @@
+\ifdefined\EXAMSCOLLECTION
+\else
 %2multibyte Version: 5.50.0.2960 CodePage: 65001
 
 \documentclass{article}
+% Shared packages needed for standalone compilation on Overleaf.
+\usepackage{enumerate}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %TCIDATA{OutputFilter=LATEX.DLL}
 %TCIDATA{Version=5.50.0.2960}
@@ -37,6 +47,7 @@
 \newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
 \input{tcilatex}
 \begin{document}
+\fi
 
 
 Final Exam, Advanced Macro, 1225, 2019
@@ -524,7 +535,7 @@ An approximate equilibrium is a collection of stochastic processes for $%
 $E_{t}Y_{t+j}=0$ for $j\geq 1$ so innovation to nominal demand have no
 output effect, only an effect of inflation. \newline
 The natural rate of output by (\ref{natural}) only depends upon $A_{t}.$%
-\newline
+\par\noindent{}
 $\kappa $ increases with the number of flexible prices $(1-\gamma )$.
 
 \textbf{Problem 5 (short answers are sufficient)}
@@ -541,5 +552,7 @@ Federal Reserve and the US administration to conduct policy in the fall of
 iv) If you want to increase inflation at the zero lower bound, how would you
 make an inflation program credible? How does that work in the models we
 covered?
-
+\ifdefined\EXAMSCOLLECTION
+\else
 \end{document}
+\fi
