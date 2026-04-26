@@ -1,0 +1,191 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Wednesday, May 22, 2019 16:22:08}
+%TCIDATA{LastRevised=Sunday, May 26, 2019 15:48:04}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Core Exam, Brown University, 2019
+
+\textbf{Gauti B. Eggertsson}
+
+In the presence of partial price indexation by firms the New Keynesian
+Phillips curve takes the form%
+\[
+\pi _{t}-\gamma \pi _{t-1}=\kappa x_{t}+\beta E_{t}\{(\pi _{t+1}-\gamma \pi
+_{t})\}+u_{t} 
+\]
+
+where $\pi _{t}$ is inflation, $x_{t}$ output gap, $E_{t}$ an expectation
+operator, $0\leq \gamma <1,$ and $u_{t}$ iid cost-push shock.
+
+The IS equation is%
+\[
+x_{t}=E_{t}x_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{n}) 
+\]
+
+where $\hat{r}_{t}^{n}$ is iid.
+
+(a) (40 points) Consider the policy rule
+
+\[
+\hat{\imath}_{t}=\hat{r}_{t}^{n}+\phi _{\pi }\pi _{t} 
+\]
+
+Under what condition is there a unique bounded solution for \{$\pi
+_{t},x_{t},\hat{\imath}_{t}$\}? [Hint: To answer this question, you do not
+need to solve the model in closed form. It is sufficient to write it e.g. in
+the following form%
+\[
+AE_{t}Y_{t+1}=BY_{t}+C\epsilon _{t}
+\]%
+where $A$, $B$, $C$ are matrixes and $Y_{t}$ and $\epsilon _{t}$ are vectors
+of stochastic processes. You can then state the condition for uniqueness as
+a requirement about the properties of the eigenvalues of the matrix $%
+A^{-1}B.]$
+
+\textit{Answer}
+
+There is no unique way of writing the system, here is one
+
+$\left[ 
+\begin{array}{cccc}
+1 & -\sigma  & 0 & -1 \\ 
+0 & \beta  & 0 & 0 \\ 
+0 & 0 & 0 & 1 \\ 
+0 & 0 & 1 & 0%
+\end{array}%
+\right] \left[ 
+\begin{array}{c}
+E_{t}x_{t+1} \\ 
+E_{t}\pi _{t+1} \\ 
+\pi _{t} \\ 
+i_{t}%
+\end{array}%
+\right] =\left[ 
+\begin{array}{cccc}
+1 & 0 & 0 & 0 \\ 
+-\kappa  & 1+\beta \gamma  & -\gamma  & 0 \\ 
+0 & \phi _{\pi } & 0 & 0 \\ 
+0 & 1 & 0 & 0%
+\end{array}%
+\right] \left[ 
+\begin{array}{c}
+x_{t} \\ 
+\pi _{t} \\ 
+\pi _{t-1} \\ 
+i_{t-1}%
+\end{array}%
+\right] +\left[ 
+\begin{array}{cc}
+\sigma  & 0 \\ 
+0 & -1 \\ 
+1 & 0 \\ 
+0 & 0%
+\end{array}%
+\right] \left[ 
+\begin{array}{c}
+r_{t}^{n} \\ 
+u_{t}%
+\end{array}%
+\right] $
+
+For a unique bounded solution we need two eigenvalues outside of the unit
+circle and two inside
+
+(b) (20 points) How should one interpret the result if number of unstable
+eigenvalues of $A^{-1}B$ is greater than or less than the number of
+non-predetermined variables in $Y_{t}?$ For example, if you observe a policy
+rule in the data which implies that there are fewer unstable eigenvalues
+than non-predetermined variables in the vector $Y_{t},$ what does this
+suggest about policy (a very short answer here is sufficient)? In contrast,
+what if there are more unstable eigenvalues?
+
+\textit{Answer: If there are fewer unstable eigenvalues, then there is
+ideterminacy, i.e .there is infinite number of values consistent with the
+equilibriums. Thus inflation and deflation can arize due so sunspot shocks.
+In contrast, if there are more, then there is no solution. }
+
+(c) (40 points) Under this assumption of partial price indexation by firms,
+it can be shown that a second-order approximation to the household's welfare
+losses takes the form%
+\[
+\frac{1}{2}E_{0}\sum_{t=0}^{\infty }\beta ^{t}\{(\pi _{t}-\gamma \pi
+_{t-1})^{2}+\lambda _{x}x_{t}^{2}\}
+\]
+
+\qquad i) Write down the equilibrium conditions for optimal policy under
+commitment, assuming the zero bound is never binding. Explicitly define the
+equilibrium, i.e. summarize what set of equations define the equilibrium.
+[Hint: The FOC\ of the government problem will now replace the policy rule
+assumed in part (a) and (b)].
+
+\[
+L_{t}=\frac{1}{2}E_{0}\sum_{t=0}^{\infty }\beta ^{t}\{(\pi _{t}-\gamma \pi
+_{t-1})^{2}+\lambda _{x}x_{t}^{2}\}+\phi _{t}\{\pi _{t}-\gamma \pi
+_{t-1}-\kappa x_{t}-\beta E_{t}\{(\pi _{t+1}-\gamma \pi _{t})\}-u_{t}\}
+\]
+
+FOC
+
+$\frac{\partial L_{t}}{\partial \pi _{t}}=\beta ^{t}(\pi _{t}-\gamma \pi
+_{t-1})+\beta ^{t+1}\gamma E_{t}(\pi _{t+1}-\gamma \pi _{t})+\beta ^{t}\phi
+_{t}-\gamma \beta ^{t+1}\phi _{t}-\beta ^{t-1}\beta \phi _{t-1}+\beta
+^{T+1}\gamma E_{t}\phi _{t+1}=0$
+
+\[
+(\pi _{t}-\gamma \pi _{t-1})+\beta \gamma E_{t}(\pi _{t+1}-\gamma \pi
+_{t})+(1-\gamma \beta )\phi _{t}-\phi _{t-1}+\beta \gamma E_{t}\phi _{t+1}=0
+\]
+
+$\frac{\partial L_{t}}{\partial x_{t}}=\lambda _{x}x_{t}-\kappa \phi _{t}=0$
+
+\[
+\lambda _{x}x_{t}-\kappa \phi _{t}=0
+\]
+
+Equilibrium is defined by these two FOC and the AS and IS equations. 
+
+\qquad ii) [\textit{Difficult, bonus question}] (30) How do you compute
+optimal policy under discretion, i.e., the Markov Perfect Equilibrium? Can
+you write out the relevant equilibrium conditions? [Hint: The expectation
+functions should depend on the state variables of the model]
+
+The expectation functions should be 
+
+\end{document}

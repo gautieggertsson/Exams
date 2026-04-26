@@ -1,0 +1,354 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{amsmath}
+
+\setcounter{MaxMatrixCols}{10}
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Wednesday, May 02, 2018 19:54:38}
+%TCIDATA{LastRevised=Sunday, May 20, 2018 12:21:40}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+\textbf{Final Exam (draft solutions)}
+
+\bigskip \textit{Macroeconomics, Brown University}
+
+Gauti Eggertsson, \textbf{May 3}, 2018
+
+\bigskip
+
+\bigskip \textbf{Problem 1}
+
+This problem modifies the framework we saw in class, by considering wealth
+in the utility function as in Michaillat and Saez (2018) (i.e. people derive
+direct utility from holding wealth). Consider an endowment economcy where $%
+Y_{t}$ is output and exogenously given. The household utility is given by
+
+\begin{equation*}
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (W_{t}))\xi
+_{t}
+\end{equation*}%
+where $C_{t}$ is real consumption, $W_{t}$ is real wealth and $\xi _{t}$ is
+an exogenous shock. $E_{t}$ is an expectation operator.
+
+For simplicity we assume that the only "real wealth" in this economy is
+one-period risk-free nominal debt, i.e. $W_{t}=\frac{B_{t}}{P_{t}}$ were $%
+B_{t}$ is one period risk-free debt, and $P_{t}$ is the price level so we
+can write
+
+\begin{equation*}
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (\frac{B_{t}%
+}{P_{t}}))\xi _{t}
+\end{equation*}%
+We assume $u(C)$ is increasing and concave. We assume that $\chi _{b}(0)>0.$
+The budget constraint of the representative household is
+
+\begin{equation*}
+B_{t}=(1+i_{t-1})B_{t-1}+P_{t}Y_{t}-P_{t}C_{t}-T_{t}
+\end{equation*}%
+where $i_{t}$ is one period risk-free interest on debt and $T_{t}$ is taxes.
+Note that we are assuming a "cashless limit" as in Woodford (2003) so that
+we do no explicitly introduce money, but instead assume that the governement
+sets policy according to an interest rate policy rule%
+\begin{equation*}
+i_{t}=f(\frac{P_{t}}{P_{t-1}})
+\end{equation*}
+
+i) Write the first order conditions of the representative maximization
+problem using a Lagrangian method.
+
+\emph{Answer}
+
+Lagrangian%
+\begin{equation*}
+L_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}\left[ (u(C_{t})+\chi (%
+\frac{B_{t}}{P_{t}}))\xi _{t}+\phi
+_{t}\{B_{t}-(1+i_{t-1})B_{t-1}-P_{t}Y_{t}+P_{t}C_{t}+T_{t}\}\right]
+\end{equation*}
+
+\begin{equation*}
+\frac{\partial L_{t}}{\partial C_{t}}=\beta ^{t}u_{c}(C_{t})\xi _{t}+\beta
+^{t}\phi _{t}P_{t}=0
+\end{equation*}
+
+\begin{equation*}
+\frac{\partial L_{t}}{\partial B_{t}}=\beta ^{t}\chi _{b}(\frac{B_{t}}{P_{t}}%
+)\frac{\xi _{t}}{P_{t}}+\beta ^{t}\phi _{t}-\beta ^{t+1}(1+i_{t})E_{t}\phi
+_{t+1}=0
+\end{equation*}
+
+\bigskip Combine these two to yield the modified Consumption Euler Equation
+
+\begin{equation*}
+u_{c}(C_{t})=(1+i_{t})\beta E_{t}u_{c}(C_{t+1})\frac{P_{t}}{P_{t+1}}\frac{%
+\xi _{t+1}}{\xi _{t}}+\chi _{b}(\frac{B_{t}}{P_{t}})
+\end{equation*}
+
+\bigskip \lbrack Bonus: Part of necessary and sufficient condition is a
+transversality condition which would have been a bonus]
+
+ii) Define a\textit{n equilibrium} in the model assuming that the government
+issues no debt and that there is no government spending and $T_{t}=0$ at all
+times so that $Y_{t}=C_{t}$. [Hint 1:\ as this is a representative agent
+economy, in equilibrium this means that $B_{t}=0.$ Recall that $\chi
+_{b}(0)>0).]$ [Hint 2: All I\ am asking for is the list of the endogenous
+variables to be determined, given the exogenous processes, as well as the
+constraint that need to be satified. You do not need to characterize the
+equilibrium beyond that].
+
+\bigskip \emph{Answer}
+
+\bigskip This is an endowment economy with a representative agent and no
+taxes so that $Y_{t}=C_{t}$ and $B_{t}=0.$ And equilibrium is then a
+collection of endogenous stochastic processes $\{P_{t},i_{t}\}$ for $t\geq 0$
+that satify the pair of equations
+
+\begin{equation*}
+u_{c}(Y_{t})=(1+i_{t})\beta E_{t}u_{c}(Y_{t+1})\frac{P_{t}}{P_{t+1}}\frac{%
+\xi _{t+1}}{\xi _{t}}+\chi _{b}(0)
+\end{equation*}
+
+\begin{equation*}
+i_{t}=f(\frac{P_{t}}{P_{t-1}})
+\end{equation*}
+
+for an initial price level $P_{-1}$ and a collection of exogenous processes $%
+\{\xi _{t},Y_{t}\}$
+
+iii) Define the steady state (or a constant solution) of this economy in
+which $Y_{t}=\bar{Y}$ and $\xi _{t}=\bar{\xi}$ and by assuming that the
+policy rule is consisent with steady state gross inflation of $\frac{P_{t}}{%
+P_{t-1}}=1.$
+
+\emph{Answer}\newline
+
+Steady state is given by 
+
+\begin{equation*}
+i=f(1)
+\end{equation*}
+
+and 
+
+\begin{equation*}
+1+\bar{\imath}=\beta ^{-1}\frac{\bar{u}_{c}-\bar{\chi}_{b}}{\bar{u}_{c}}
+\end{equation*}
+
+iv) Do a first order approximation of the model (or log-linearization).
+Define an Approximate Equilibrium in this model. You may define the
+coefficient $\sigma \equiv -\frac{u_{c}(\bar{Y})}{u_{cc}(\bar{Y})\bar{Y}}$
+where bar denotes steady state. Write it in terms of each variables
+percentage deviation from steady state, i.e. inflation is $\pi _{t},$ output 
+$\hat{Y}_{t}$ and interest rate $\hat{\imath}_{t}$ (you may either do this
+defining each variable as $\hat{x}_{t}\equiv \log x_{t}-\log x$ or $\hat{x}%
+_{t}\equiv \frac{x_{t}-\hat{x}}{\hat{x}}$.
+
+\bigskip \emph{Answer}\newline
+
+\begin{equation}
+\hat{Y}_{t}=\delta E_{t}\hat{Y}_{t+1}-\sigma \delta (\hat{\imath}%
+_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})
+\end{equation}
+
+where
+
+$\delta \equiv \frac{\bar{u}_{c}-\bar{\chi}_{b}}{\bar{\chi}_{b}},\sigma
+\equiv -\frac{\bar{u}_{cc}Y}{\bar{u}_{c}},$ $r_{t}^{e}\equiv E_{t}\hat{\xi}%
+_{t+1}-\hat{\xi}_{t}$
+
+and 
+
+\begin{equation*}
+\hat{\imath}_{t}=\phi _{\pi }\pi _{t}
+\end{equation*}
+
+where $\phi _{\pi }\equiv f^{\prime }/(1+f)$%
+\begin{equation*}
+\end{equation*}
+
+An approximate equilibrium is now defined as a set of stochastic processess $%
+\{\hat{\imath}_{t},\pi _{t}\}$ that solve the pair of equations 
+\begin{equation*}
+\hat{Y}_{t}=\delta E_{t}\hat{Y}_{t+1}-\sigma \delta (\hat{\imath}%
+_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})
+\end{equation*}%
+and
+
+\begin{equation*}
+\hat{\imath}_{t}=\phi _{\pi }\pi _{t}
+\end{equation*}
+
+given the exogenous processes $\{\hat{Y}_{t},r_{t}^{e}\}.$
+
+\bigskip v) Bonus question (extra credit): Can you think of "reasonable"
+restrictions on some of the parameters in your linearized consumption euler
+equation? [Hint, see equation (\ref{IS}) below] How does the\ approximated
+consumption Euler Equation differ from the standard one? How does the steady
+state interest rate depend on steady state output. Intuition?
+
+\bigskip \emph{Answer}
+
+$0<\delta <1$ i.e. $0<\frac{\bar{u}_{c}-\bar{\chi}_{b}}{\bar{u}_{c}}<1$ i.e.
+the marginal value of holding debt is lower than that of consumption, i.e., $%
+\bar{u}_{c}>\bar{\chi}_{b}$ but not zero, i.e.  $\chi _{b}>0.$ If this were
+violated then output would be increasing in interest rate in steady state.
+
+\textbf{Problem 2}
+
+\bigskip Consider the linearized consumption Euler equation and policy rule
+(from last problem) where $\pi _{t}$ is inflation in deviation from steady
+state, $\hat{Y}_{t}$ is output in deviation form steady state, $\sigma >0$
+and $0<\delta <1$
+
+\begin{equation}
+\hat{Y}_{t}=\delta E_{t}\hat{Y}_{t+1}-\sigma \delta (\hat{\imath}%
+_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})  \label{IS}
+\end{equation}
+
+\begin{equation}
+i_{t}=\phi _{\pi }\pi _{t}  \label{policy}
+\end{equation}
+
+but now production is endogenous and determined by a\ Phillips curve (whose
+microfoundation we don't derive)
+
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}  \label{P}
+\end{equation}
+
+We assume that $r_{t}^{e}$ is exogenous and follows the process
+
+\begin{equation*}
+\hat{r}_{t}^{e}=\rho \hat{r}_{t-1}^{e}+\epsilon _{t}
+\end{equation*}
+
+where $0<\rho <1.$
+
+\bigskip i) Under what condition about $\phi _{\pi }$ is there a unique
+bounded solution? What is it? [Hint: You should be able to boil the system
+down to a single equation in terms of $\pi _{t}$ or $\hat{Y}_{t}$ that you
+forward and obtain an explicit condition on $\phi _{\pi }$ for there to
+exist a unique bounded solution$.$ $]$
+
+\emph{Answer}
+
+Combine to yield
+
+\bigskip 
+\begin{equation*}
+\hat{Y}_{t}=\delta \frac{1+\sigma \kappa }{1+\sigma \kappa \phi \pi }E_{t}%
+\hat{Y}_{t+1}+\frac{\sigma \delta }{1+\sigma \kappa \phi \pi }r_{t}^{n}
+\end{equation*}
+
+and hence a unique bounded solution if 
+
+\begin{equation*}
+|\delta \frac{1+\sigma \kappa }{1+\sigma \kappa \phi \pi }|<1
+\end{equation*}
+
+ii) Now consider the following policy rule curve instead of (\ref{policy}).
+
+\begin{equation}
+i_{t}=\gamma i_{t-1}+\phi _{\pi }\pi _{t}
+\end{equation}%
+where $\gamma >0.$Under what conditions does this system have a unique
+bounded solution, no solution, and when is it indeterminate?
+
+[Hint: To answer this question you do not need to explicitly solve for the
+equilibrium (even if you may of course do this!). Just write the system, for
+example, on the form
+
+\begin{equation*}
+\begin{bmatrix}
+E_{t}\hat{Y}_{t+1} \\ 
+E_{t}\pi _{t+1} \\ 
+\hat{\imath}_{t}%
+\end{bmatrix}%
+=M%
+\begin{bmatrix}
+\hat{Y}_{t} \\ 
+\pi _{t} \\ 
+\hat{\imath}_{t-1}%
+\end{bmatrix}%
++Cr_{t}^{e}
+\end{equation*}
+
+where M is a 3x3 matrix and describe what restrictions are required on M for
+there to be a unique bounded solution, no solution or indeterminacy.]
+
+\bigskip \emph{Answer}
+
+You can write this in many ways, here is on example following the hint (not
+particularly elegant way of writign the system, I\ would have done it
+differently but follow the hint here). 
+
+\begin{equation*}
+\begin{bmatrix}
+E_{t}\hat{Y}_{t+1} \\ 
+E_{t}\pi _{t+1} \\ 
+\hat{\imath}_{t}%
+\end{bmatrix}%
+=\left[ 
+\begin{array}{ccc}
+\frac{1}{\sigma (1+\sigma \kappa )} & \frac{\phi _{\pi }}{\sigma (1+\sigma
+\kappa )} & \frac{\gamma }{\sigma (1+\sigma \kappa )} \\ 
+\frac{\kappa ^{-1}}{\sigma (1+\sigma \kappa )} & \frac{\phi _{\pi }\kappa
+^{-1}}{\sigma (1+\sigma \kappa )} & \frac{\gamma \kappa ^{-1}}{\sigma
+(1+\sigma \kappa )} \\ 
+0 & \phi _{\pi } & \gamma 
+\end{array}%
+\right] 
+\begin{bmatrix}
+\hat{Y}_{t} \\ 
+\pi _{t} \\ 
+\hat{\imath}_{t-1}%
+\end{bmatrix}%
++Cr_{t}^{e}
+\end{equation*}
+
+with C also defined appropriately. THere need to be two eigenvalues of $M$
+outside of the unit circle and one inside it for a unique bounded solution.
+If there are three eigenvalue that are outside the unit circle, there is no
+solution, if fewer there is indeterminacy.
+
+iii) What is the economic interpretation of indeterminacy?
+
+\bigskip \bigskip \emph{Answer}
+
+There is a infinite number of solution that solve the equations of the
+model. This may include a solution that depends on sunspots. 
+
+\end{document}

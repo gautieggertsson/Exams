@@ -1,0 +1,436 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 932
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=932}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Sunday, April 26, 2015 16:00:11}
+%TCIDATA{LastRevised=Monday, May 01, 2017 12:45:00}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Final Exam, Econ 2080
+
+Gauti B. Eggertsson
+
+April 27, Brown University
+
+Solutions
+
+\textbf{Question 1}
+
+Consider a model in which monopolistically competitive firms set nominal
+prices in staggered way, giving rise the New Keynesian Phillips curve 
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\beta E_{t}\pi _{t+1}  \label{PHIL}
+\end{equation}%
+where $\kappa >0$ and $0<\beta <1,$ $\pi _{t}$ is inflation and $\hat{Y}_{t}$
+output in deviation from steady state.
+
+a. What are strategic complementarities in price setting and how do they
+impact the composit parameter $\kappa $? Can you give one example of a force
+that increases/decreases strategic complementarities?
+
+\bigskip
+
+\emph{ANSWER (10 points)}
+
+Strategic complementaries in price setting refer to the firms incentive to
+set their price relative to their competitors. Thus firms price setting are
+strategic complements if their prices mutually reinforce each other. In the
+example above, the higher the degree of strategic complementarities, the
+smaller the value of $\kappa $\ since then firm will not change their price
+much in response to a given disturbances since by assumption a considerable
+fraction of other firms have their prices fixed due to the assumption of
+staggered price setting (in the extreme as $\kappa ->0$\ then prices don't
+move at all)$.$
+
+\bigskip
+
+b. Suppose the loss function of the government is%
+\begin{equation}
+L_{t}=-\frac{1}{2}E_{t}\sum_{t=0}^{\infty }\beta ^{t}\{\pi _{t}^{2}+\lambda (%
+\hat{Y}_{t}-Y^{\ast })^{2}\}  \label{1}
+\end{equation}
+
+Show the first order condition of the government maximization problem
+assuming policy is set under full commitment (Ramsey allocation). Show what
+condition apply for date $t=0$ and which for $t>0.$ Why is date 0 different?
+
+\bigskip
+
+\emph{ANSWER (20 points)}
+
+The government solves the maximization problem
+
+\[
+L_{0}=\sum_{t=0}^{\infty }\beta ^{t}\{\frac{1}{2}\pi _{t}^{2}+\frac{1}{2}%
+\lambda (\hat{Y}_{t}-Y^{\ast })^{2}+\phi _{t}(\pi _{t}-\kappa \hat{Y}%
+_{t}-\beta \pi _{t+1})\} 
+\]
+
+FOC
+
+\begin{equation}
+\pi _{t}+\phi _{t}-\phi _{t-1}=0  \label{i}
+\end{equation}
+
+\begin{equation}
+\lambda (\hat{Y}_{t}-Y^{\ast })-\kappa \phi _{t}=0  \label{ii}
+\end{equation}
+
+with $\phi _{t-1}=0$ at date $t=0$. Time zero is different because at that
+time you don't take into account the expectation people formed in period -1
+about inflation in period 0 which would affect the Phillips curve at time $%
+t=-1$. In all other periods, however, the government takes this into account.
+
+\bigskip
+
+c. Now assume policy is set under discretion, that is, that the government
+maximizes (\ref{1}) subject to (\ref{PHIL}), taking expectation as given.
+What is the equilibrium inflation rate? What is the "inflation bias"\ and
+why does discretion give rise to it?
+
+\bigskip
+
+\emph{ANSWER (20 points)}
+
+Under discretion then the government takes $E_{t}\pi _{t+1}=\pi ^{e}$\ as
+given. Hence it solves the static maximization problem
+
+$L=\frac{1}{2}\pi _{t}^{2}+\frac{1}{2}\lambda (\hat{Y}_{t}-Y^{\ast
+})^{2}+\phi _{t}(\pi _{t}-\kappa \hat{Y}_{t}-\beta \pi ^{e})$
+
+FOC
+
+\begin{equation}
+\pi _{t}+\phi _{t}=0  \label{i}
+\end{equation}
+
+\begin{equation}
+\lambda (\hat{Y}_{t}-Y^{\ast })-\kappa \phi _{t}=0  \label{ii}
+\end{equation}
+
+Since this is a is the same in all period, and there are no shock, then $\pi
+_{t}=E\pi _{t+1}=\bar{\pi}.$\ Hence 
+\[
+\mathbf{\bar{\pi}=}\frac{\lambda \kappa }{\kappa ^{2}+\lambda (1-\beta )}%
+\mathbf{Y}^{\ast } 
+\]
+
+This inflation is inefficient since there is very little gain in output.
+
+d. Now suppose there is an aggregate demand side given by 
+\begin{equation}
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (i_{t}-E_{t}\pi _{t+1}-r_{t}^{e})
+\label{3}
+\end{equation}%
+\begin{equation}
+i_{t}\geq 0.  \label{4}
+\end{equation}%
+where $i_{t}$ is the short term nominal interest rate where $\sigma >0$ and $%
+r_{t}^{e}$ is an exogenous shock process. Briefly describe, without
+explicitly deriving, the dynamic inconsistency problem that may arise due to
+the zero bound in (\ref{4}) (you need not to derive anything here) if there
+is large enough temporary negative shock, $r_{t}^{e}<0,$ so that the zero
+bound is temporarily binding?
+
+\bigskip
+
+\emph{ANSWER (10 points)}
+
+If the shock is large enough so that the zero bound is binding, and expected
+to subside, it is optimal to commit to some inflation once the shock is over
+that may be higher than $\bar{\pi}$. At that time, however, the government
+faces different incentives, and in the absence of further shocks will simply
+choose $\bar{\pi}$\ given in part e).
+
+\bigskip
+
+\textbf{Question 2}
+
+Consider the following model
+
+\[
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{%
+r}_{t}^{n}) 
+\]
+
+\[
+\pi _{t}=\kappa \hat{Y}_{t}+u_{t} 
+\]
+
+\[
+\hat{\imath}_{t}=r_{t}^{n}+\phi _{y}\hat{Y}_{t} 
+\]%
+where $\hat{Y}_{t}$ is output, $\pi _{t}$ inflation, $\hat{\imath}_{t}$ the
+nominal interest rate, all in deviation from steady state. The first
+equation is a linearized consumption Euler equation, the second a Phillips
+curve and the last a policy rule. $u_{t}$ and $r_{t}^{n}$ are exogenous
+processes given by%
+\[
+u_{t}=\rho u_{t-1}+\epsilon _{t}^{u} 
+\]
+
+\[
+r_{t}^{n}=\gamma r_{t-1}^{n}+\epsilon _{t}^{r} 
+\]
+
+where $0<\rho <1$ and $0<\gamma <1.$Under what condition on $\phi _{y}$ is
+there a unique bounded rational expectation solution to this model? Does
+this condition have an economic interpretation? Solve for equilibrium
+inflation and output as a function of the shocks.
+
+\bigskip
+
+\emph{ANSWER (20 points)}
+
+\[
+\hat{Y}_{t}=(\frac{1+\sigma \kappa }{1+\sigma \phi _{y}})E_{t}\hat{Y}_{t+1}+%
+\frac{\sigma \rho }{1+\sigma \phi _{y}}u_{t} 
+\]%
+or for $T\geq 1$
+
+\[
+\hat{Y}_{t}=(\frac{1+\sigma \kappa }{1+\sigma \phi _{y}})^{T}E_{t}\hat{Y}%
+_{t+T}+\frac{\sigma \rho }{1+\sigma \phi _{y}}\sum_{s=0}^{T-1}E_{t}u_{t+s} 
+\]
+
+Hence for a unique bounded solution we need $|\frac{1+\sigma \kappa }{%
+1+\sigma \phi _{y}}|<1$\ in which case we can write%
+\[
+\hat{Y}_{t}=\frac{\sigma \rho }{1+\sigma \phi _{y}}\frac{1}{1-\rho \frac{%
+1+\sigma \kappa }{1+\sigma \phi _{y}}}u_{t} 
+\]%
+and inflation is given by $\pi _{t}=\kappa Y_{t}.$\ Note that we could also
+substitute the Phillips curve into the policy rule to obtain $%
+i_{t}=r_{t}^{n}+\frac{\phi _{y}}{\kappa }\pi _{t}-\frac{1}{\kappa }u_{t}$\
+in which case we see that this is really just a restatement of the Taylor
+principle that policy needs to respond more than one to one to inflation.
+
+\bigskip
+
+\textbf{Question 3}
+
+There is a continuum of housholds of measure 1. The representive household
+maximize the following utility function%
+\[
+E_{t}\sum_{t=0}^{\infty }\beta ^{t}\log (C_{t}-\omega L_{t}) 
+\]
+
+s.t.%
+\[
+B_{t}=(1+i_{t-1})B_{t-1}+Z_{t}+W_{t}L_{t}-P_{t}C_{t} 
+\]%
+where $B_{t}$ is one period riskless bond, $i_{t}$ is the nominal interest
+rate, $Z_{t}$ is profit from the representive firm, $C_{t}$ is consumption, $%
+P_{t}$ is the aggregate price level, $W_{t}$ is the nominal wage rate and $%
+L_{t}$ is labor. $\omega >0$ is a parameter. The household takes $%
+Z_{t},W_{t},P_{t}$ and $i_{t}$ as given and chooses the seqence $%
+\{C_{t},L_{t},B_{t}\}.l$
+
+a) Show the first order conditions for the maximization problem of the
+household using a Lagrangian method. Simplify them to yield a consumption
+Euler equation and a labor supply relationship.
+
+\bigskip
+
+\emph{ANSWER (20 points}
+
+\[
+\pounds _{t}=E_{t}\sum_{t=0}^{\infty }\beta ^{t}\{\log C_{t}-\omega
+L_{t}+\phi _{t}\{B_{t}-(1+i_{t-1})B_{t-1}-Z_{t}-W_{t}L_{t}+P_{t}C_{t}\}
+\]
+
+\[
+\frac{\partial \pounds _{t}}{\partial C_{t}}=\beta ^{t}\frac{1}{C_{t}}+\beta
+^{t}\phi _{t}P_{t}=0
+\]%
+\[
+\frac{\partial \pounds _{t}}{\partial L_{t}}=-\beta ^{t}\omega -\beta
+^{t}\phi _{t}W_{t}=0
+\]
+
+\[
+\frac{\partial \pounds _{t}}{\partial B_{t}}=\beta ^{t}\phi _{t}-\beta
+^{t+1}(1+i_{t})E_{t}\phi _{t+1}=0 
+\]
+
+Simplify to yield Consumption Euler equation%
+\begin{equation}
+\frac{1}{C_{t}}=\beta (1+i_{t})E_{t}\frac{P_{t}}{P_{t+1}}\frac{1}{C_{t+1}}
+\label{ce}
+\end{equation}
+
+and a labor supply equation%
+\begin{equation}
+\frac{W_{t}}{P_{t}}=\omega C_{t}  \label{ls}
+\end{equation}
+
+\bigskip
+
+b) Now let us suppose there is fixed number of firms of measure one. The
+representative firm has a production function $Y_{t}=A_{t}L_{t}^{\alpha }$
+where $A_{t}$ is an exogenous productity shock$.$ The firm maximizes
+profits, taking prices $P_{t},$ and nominal wages, $W_{t},$ as given. Write
+down the maximization problem of the firm. Define an equilibrium in this
+economy (i.e. write down which endogenous variables are determined in
+equilibrium, what equations they much statisfy, given which exogenous
+shocks). In addition to the FOC\ of the firms and the household, what
+additional equation(s) are needed to close the model (i.e. pin down the
+price level)? Write it/them down. What does the steady state of this economy
+look like (you may assume a policy rule here which implies zero gross
+inflation).
+
+\bigskip
+
+\emph{ANSWER (20 points) }%
+\[
+\max_{L_{t}}\emph{Z}_{t}\emph{=P}_{t}\emph{A}_{t}\emph{L}_{t}^{\alpha }\emph{%
+-W}_{t}\emph{L}_{t} 
+\]
+
+FOC%
+\begin{equation}
+\frac{W_{t}}{P_{t}}=\alpha A_{t}L_{t}^{\alpha -1}  \label{ld}
+\end{equation}
+
+Let us write down a simple policy rule%
+\begin{equation}
+i_{t}=\bar{r}+\phi _{\pi }(\frac{P_{t}}{P_{t-1}}-1)  \label{PR}
+\end{equation}
+
+and recall the production function
+
+\begin{equation}
+Y_{t}=A_{t}L_{t}^{\alpha }  \label{PF}
+\end{equation}
+
+Finally let us assume that all production is consumed
+
+\begin{equation}
+Y_{t}=C_{t}  \label{RC}
+\end{equation}
+
+An equilibrium is a collection of six stochastic processes for $%
+\{P_{t},W_{t},Y_{t},C_{t},L_{t},i_{t}\}$ that satifies the six equation (\ref%
+{ce})-(\ref{RC}) given an exogenous process $\{A_{t}\}$ and an initial
+condition $P_{-1}.$ In steady state we have $L=(Y/A)^{1/\alpha }$ so steady
+state output is given by Y that solves
+
+\[
+\alpha AL^{\alpha -1}=\omega 
+\]
+
+or%
+\[
+L=(\frac{\alpha A}{\omega })^{\frac{1}{1-\alpha }} 
+\]
+
+or 
+\[
+Y=A^{\frac{1}{1-\alpha }}(\frac{\alpha }{\omega })^{\frac{\alpha }{1-\alpha }%
+} 
+\]
+
+\bigskip
+
+c) Let us now assume that in period 2 the economy is going to be in the
+steady state you just derived in part b (so that $P_{2}=P_{1},$ i.e., gross
+inflation rate reaches its steady state). Let us assume that in period 1,
+then the nominal wage rate $W_{1}$ is exogenously given and the households
+will supply whatever labor is demanded at this wage rate. Determine
+aggregate output as a function of monetary policy (i.e. $i_{1}$) (list the
+equations that need to be satified)$.$ What is the effect of cutting
+interest rates? How would you define the natural rate of interest and output
+in this economy (give the list of equations that need to be satified).
+
+\bigskip
+
+\emph{ANSWER (20 points)}
+
+Output solves the Consumption Euler equation in period 1
+
+\begin{equation}
+Y_{1}-\omega (\frac{Y_{1}}{A_{1}})^{1/\alpha }=\frac{\beta ^{-1}}{1+i_{1}}[%
+\bar{Y}-\omega (\bar{Y}/\bar{A})^{1/\alpha }]
+\end{equation}
+
+where $\bar{Y}$ is the steady state output. A cut in interest rate increases
+output as long as $Y_{t}-\omega (\frac{Y_{t}}{A_{t}})^{1/\alpha }$ is
+increasing in $Y_{t}.$ The natural rate of output and interest is the output
+and interest rate consistent with flexible prices and wages. Hence it is
+just the allocation defined in part b) of the question.
+
+\bigskip
+
+d) (Bonus Question)\ Provide an expression for the linearized consumption
+euler equation, along with the production function, in which each variables
+is defined in terms of percentage deviation from steady state. Does this
+allow you to obtain a closed form expression for $\hat{Y}_{1}$ as a function
+if $i_{1}$ and $A_{1}$ under the assumptions made above? What is the
+interpretation of this relationship? Can you express output in terms of
+deviation from the natural rate of output?
+
+\bigskip
+
+\emph{ANSWER }
+
+This question is a little devious -- alas even more devious than I\ indented
+-- as you acutally need a second order expansion to get the correct
+solution, or more simply just solve the non-linear model (nobody got it).
+Hence it was just a "bonus question".
+
+First order of the Consumption Euler:
+
+$\hat{Y}_{1}-\omega \frac{L}{Y}\hat{L}_{1}=(1-\alpha )\hat{\imath}_{1}$
+
+First order of the production function:
+
+$\hat{Y}_{1}=\hat{A}_{1}+\alpha \hat{L}_{1}$
+
+but note that in steady state then $\alpha =\omega \frac{L}{Y}$ so that
+output drops from the first order approximation in the consumption Euler
+equation, hence you need to do second order expansion to get an accurate
+solution. Or instead, just solve the nonlinear system. Suppose, for example
+that $\alpha =0.5,.A=1$ and steady state output and labor is 1. Then output
+solves the quadratic
+
+$Y_{1}-0.5Y_{1}^{2}=\frac{\beta ^{-1}}{1+i_{1}}0.5$
+
+You can plot this quadratic up and see how output depends upon the nominal
+interest rate. In particular to set $Y_{1}=1$ you need $1+i_{1}=\beta ^{-1}$
+but for $Y_{1}>1$ you need $1+i_{1}<\beta ^{-1}$ and for $Y_{1}<1$ you need $%
+1+i_{1}>\beta ^{-1}.$
+
+\end{document}

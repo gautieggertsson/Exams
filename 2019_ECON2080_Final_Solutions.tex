@@ -1,0 +1,336 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, April 30, 2019 17:43:34}
+%TCIDATA{LastRevised=Wednesday, May 01, 2019 13:55:18}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+
+\begin{document}
+
+
+Final for Macroeconomics 2080 
+
+May 1st 2019
+
+\textbf{Gauti B. Eggertsson}
+
+Brown University
+
+\textbf{Part I}
+
+Time is discrete. There is a continuum of firms of measure 1 each one
+producing a good of variety $j$ facing the demand function%
+\[
+y_{t}(j)=(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t}
+\]%
+where $y_{t}(j)$ is the demand of firms $j$ production, $p_{t}(j)$ its
+price, $\theta >1,Y_{t}$ the Dixit-Stiglitz aggregate defined by 
+\begin{equation}
+Y_{t}\equiv (\int_{0}^{1}y_{t}(z)^{\frac{\theta -1}{\theta }}dz)^{\frac{%
+\theta }{\theta -1}}  \label{y}
+\end{equation}%
+and $P_{t}$ the Dixit-Stiglitz price index defined by%
+\begin{equation}
+P_{t}\equiv (\int_{0}^{1}p_{t}(z)^{1-\theta }dz)^{\frac{1}{1-\theta }}
+\label{p}
+\end{equation}%
+We assume that firms have the production function%
+\[
+y_{t}(j)=A_{t}h_{t}(j)
+\]%
+where $h_{t}(j)$ is labor and $A_{t}$ exogenous productivity. Firms profits
+are given by%
+\[
+p_{t}(j)y_{t}(j)-W_{t}h_{t}(j)
+\]%
+where $W_{t}$ is aggregate nominal wages. A fraction $\gamma $ of firms set
+their prices, $p_{t}^{opt}(j)$ optimally to maximize period profits while a
+fraction $1-\gamma $ set their prices, $p_{t}^{index}(i)$ by indexing to the
+price index from last period i.e. $p_{t}^{index}(j)=P_{t-1}$. Each firm
+hires labor $h_{t}(j),$ facing common nominal wage rate $W_{t}$ that it
+takes as given$.$ In equilibrium real wages are given by 
+\[
+\frac{W_{t}}{P_{t}}=\chi Y_{t}^{1+\omega }A_{t}^{-\omega }
+\]%
+where $\omega ,\chi >0.$ Aggregate nominal spending (demand) is exogenous
+and given by%
+\begin{equation}
+D_{t}\equiv Y_{t}P_{t}  \label{def}
+\end{equation}
+
+\begin{enumerate}
+\item[a.] (20 points) Write down the first order condition of the optimal
+choice of price $p_{t}(j)$ for a given firm $j$ under the assumption that
+prices are set at time $t$ and write the corresponding condition for firms
+that index their prices [Hint: It is simply that they equate their price to
+past period aggregate price index]. Use the assumptions above in order to
+express these first order conditions as relationship between $p_{t}(j),P_{t}$%
+, $Y_{t}$ and $A_{t}.$
+\end{enumerate}
+
+\textit{Answer: }A fraction $\gamma $ of firms maximizes 
+\[
+p_{t}(i)y_{t}(i)-W_{t}h_{t}(i)=p_{t}(i)^{1-\theta }P_{t}^{\theta }Y_{t}-%
+\frac{W_{t}}{A_{t}}p_{t}(j)^{-\theta }P_{t}^{\theta }Y_{t}
+\]
+
+yielding the FOC
+
+\[
+\frac{p_{t}^{opt}}{P_{t}}=\frac{\theta }{\theta -1}\frac{W_{t}}{P_{t}A_{t}}=%
+\frac{\theta }{\theta -1}\chi Y_{t}^{1+\omega }A_{t}^{-(1+\omega )}
+\]
+
+while a fraction $1-\gamma $ prices according to%
+\[
+\frac{p_{t}^{index}}{P_{t}}=\frac{P_{t-1}}{P_{t}}
+\]
+
+\begin{enumerate}
+\item[b.] (20 points) Let $p_{t}^{opt}$ be the price charged in period $t$
+for the sticky-price good and $p_{t}^{index}$ be the price charged for all
+flexible price goods. Using the result from part (a): (i) write a complete
+system of equilibrium conditions to determine $%
+p_{t}^{opt},p_{t}^{index},P_{t},$ and $Y_{t},$ given the exogenous process
+for productivity, $A_{t},$ and $D_{t}.$and (ii) define the \textit{natural
+rate of output}. [HINT 1: Apart from the result from (a) you need one
+additional equation to close the aggregate supply side of the model, this
+equation is obtained by manipulating the price index (\ref{p}) taking into
+account the pricing of the firms).
+
+\textit{Answer}%
+\[
+\frac{p_{t}^{opt}}{P_{t}}=\frac{\theta }{\theta -1}\frac{W_{t}}{P_{t}A_{t}}=%
+\frac{\theta }{\theta -1}\chi Y_{t}^{1+\omega }A_{t}^{-(1+\omega )}
+\]%
+\[
+\frac{p_{t}^{index}}{P_{t}}=\frac{P_{t-1}}{P_{t}}
+\]%
+The price index implies that%
+\[
+1=\gamma (\frac{p_{t}^{opt}}{P_{t}})^{1-\theta }+(1-\gamma )(\frac{%
+p_{t}^{index}}{P_{t}})^{1-\theta }
+\]%
+\[
+D_{t}=Y_{t}P_{t}
+\]
+
+Equilibrium is defined by these four eqautions. The natural rate of output
+is the solution to this system if all prices are flexible, i.e. $\gamma =1$
+
+\item[c.] (20 points) Do a first order order approximation of the system
+around a steady state in which $\frac{P_{t}}{P_{t-1}}=1,$ $Y_{t}=\bar{Y}$
+and compute an impulse response to a unit impulse to nominal demand assuming
+it follows a first order AR(1) process given by 
+\[
+\hat{D}_{t}=\hat{D}_{t-1}+\epsilon _{t}
+\]%
+where $\epsilon _{t}$ is iid mean zero process and $\hat{D}_{t}$ corresponds
+to percentage deviation of $D_{t}$ from its steady state. Does monetary
+policy, defined as a permanent increase in nominal demand, have permanent
+effect? What is the intuition? [HINT: If you get lost in (a) and (b) you may
+also answer this question by using the following system of equations (i) $%
+\hat{D}_{t}-\hat{D}_{t-1}=\hat{Y}_{t}-\hat{Y}_{t-1}+\pi _{t},$ (ii) $\pi
+_{t}=\kappa (\hat{Y}_{t}-\hat{Y}_{t}^{n}),$ and (iii) $\hat{D}_{t}=\hat{D}%
+_{t-1}+\epsilon _{t}$ with $\kappa >0.$ For full credit you linearization
+should reveal the value of $\kappa $ in terms of the structural parameters]
+
+\textit{Answer}
+\end{enumerate}
+
+Consider a first order approximation of the first pricing rule%
+\begin{eqnarray*}
+d\frac{p_{t}^{opt}}{P_{t}} &=&\frac{\theta }{\theta -1}\chi (1+\omega
+)Y_{{}}^{\omega }A_{{}}^{-(1+\omega )}dY-\frac{\theta }{\theta -1}(1+\omega
+)\chi Y^{1+\omega }A^{-(1+\omega )-1}dA \\
+&&
+\end{eqnarray*}
+
+In steady state $\frac{\theta }{\theta -1}\chi Y^{1+\omega }A^{-(1+\omega
+)}=1.$ Using hats to denote percentage deviation from steady state we get 
+\[
+\hat{p}_{t}^{opt}=(1+\omega )(\hat{Y}_{t}-\hat{A}_{t})
+\]%
+\[
+\hat{p}_{t}^{index}=-\pi _{t}
+\]
+
+and the price index yields%
+\[
+\gamma \hat{p}_{t}^{opt}+(1-\gamma )\hat{p}_{t}^{index}=0
+\]
+
+Combinding these yields%
+\[
+\pi _{t}=\frac{\gamma (1+\omega )}{1-\gamma }(\hat{Y}_{t}-\hat{A}_{t})
+\]
+
+The model is closed with 
+\[
+\hat{D}_{t}-\hat{D}_{t-1}=\epsilon _{t}
+\]
+and a linearization of nominal demand yields 
+\[
+\hat{D}_{t}-\hat{D}_{t-1}=\hat{Y}_{t}-\hat{Y}_{t-1}+\pi _{t}
+\]%
+$.$ Solve these three equations together to yield 
+\[
+\hat{Y}_{t}=\frac{1}{1+\kappa }\hat{Y}_{t-1}+\frac{\kappa }{1+\kappa }\hat{A}%
+_{t}+\frac{1}{1+\kappa }\epsilon _{t}
+\]
+
+so that the impulse response is given by%
+\[
+\frac{\partial Y_{t+j}}{\partial \epsilon _{t}}=(\frac{1}{1+\kappa })^{j+1}%
+\text{ for }j=0,1,....
+\]%
+\[
+\]
+
+\begin{enumerate}
+\item 
+Monetary policy has an immediate effect that gradually goes away as firms
+update their prices. The more quickly firms update their prices the larger
+is $\kappa $ and thus the smaller the effect. Meanwhile $\gamma =0$ then $%
+\kappa =0$ and price are fixed, and the effect is permanent.
+
+\textbf{Part II}
+
+Consider the model from last part augmented by a IS equation and a policy
+rule%
+\[
+\pi _{t}=\kappa x_{t}
+\]
+\end{enumerate}
+
+\[
+x_{t}=E_{t}x_{t+1}-(i_{t}-E_{t}\pi _{t+1}-r_{t}^{n})
+\]
+
+\[
+i_{t}=\rho i_{t-1}+\phi _{\pi }\pi _{t}
+\]%
+where $\kappa >0,$ and $\rho $ and $\phi _{\pi }$ are policy coefficients
+and $x_{t}=\hat{Y}_{t}-\hat{Y}_{t}^{n}$ is an output gap. The first equation
+is derived from the firms problem from the last section and the second from
+the household maximization problem and the third is a monetary policy rule.
+
+\textbf{(a)} (20 points) Briefly comment on the interpretation of each
+equations. (one or two lines is enough!)
+
+\textit{Answer}
+
+The first is a Phillips curve where $\kappa $ depends on the fraction of
+firms that only gradually update their prices
+
+The second is IS curve, there output depends upon expectation of future
+output and the real interes rate.
+
+The third is a monetary policy rule, the central bank reacts to inflation
+via the coefficient $\phi _{\pi }$ but may do so only gradually governed by
+the parameter $\rho .$
+
+\textbf{(b)} (20 points) Under what condition about $\rho $ and $\phi _{\pi }
+$ does the model generate a unique bounded solution?
+
+\textit{Answer} 
+
+Substitude the first and third equation to yield 
+
+$x_{t}=E_{t}x_{t+1}-\rho i_{t-1}-\phi _{\pi }\pi _{t}+E_{t}\pi
+_{t+1}-r_{t}^{n}=(1+\kappa )E_{t}x_{t+1}-\rho i_{t-1}-\phi _{\pi }\kappa
+x_{t}-r_{t}^{n}$
+
+so that 
+
+$E_{t}x_{t+1}=\frac{1+\kappa \phi _{\pi }}{1+\kappa }x_{t}+\frac{\rho }{%
+1+\kappa }i_{t-1}+\frac{1}{1+\kappa }r_{t}^{n}$ or
+
+\[
+\left[ 
+\begin{array}{c}
+E_{t}x_{t+1} \\ 
+i_{t}%
+\end{array}%
+\right] ==\left[ 
+\begin{array}{cc}
+\frac{1+\kappa \phi _{\pi }}{1+\kappa } & \frac{\rho }{1+\kappa } \\ 
+\kappa \phi _{\pi } & \rho 
+\end{array}%
+\right] 
+\begin{array}{c}
+x_{t} \\ 
+i_{t-1}%
+\end{array}%
++\left[ 
+\begin{array}{c}
+\frac{1}{1+\kappa }r_{t}^{n} \\ 
+0%
+\end{array}%
+\right] 
+\]
+
+Polynomial
+
+$P(\lambda )=(\frac{1+\kappa \phi _{\pi }}{1+\kappa }-\lambda )(\rho
+-\lambda )-\frac{\rho \kappa \phi _{\pi }}{1+\kappa }=\lambda ^{2}-(\frac{%
+1+\kappa \phi _{\pi }}{1+\kappa }+\rho )\lambda +\frac{\rho (1+\kappa \phi
+_{\pi })}{1+\kappa }-\frac{\rho \kappa \phi _{\pi }}{1+\kappa }=\lambda
+^{2}-(\frac{1+\kappa \phi _{\pi }}{1+\kappa }+\rho )\lambda +\frac{\rho }{%
+1+\kappa }=0$
+
+\FRAME{ftbpF}{3.1998in}{3.3261in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 3.1998in;height 3.3261in;depth
+0pt;original-width 10.4997in;original-height 10.9165in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";tempfilename
+'PQU6OZ00.bmp';tempfile-properties "XPR";}}
+
+For a unique bounded solution we need one eigenvalue to be greater than 1 in
+absalute value and one less than one. To show condition under which this is
+the case evaluate L($\lambda )$ at 0 and 1. If L(0)\TEXTsymbol{>}0 and L(1)%
+\TEXTsymbol{<}1 then one eigenvalue is between 0 and 1 and one above 1 as
+shown in the figure. First note that $\ L(\lambda =0)=\frac{\rho }{1+\kappa }%
+>0.$ Hence need $P(1)<0$. For this to be the case 
+
+$1-(\frac{1+\kappa \phi _{\pi }}{1+\kappa }+\rho )+\frac{\rho }{1+\kappa }<0$
+or%
+\[
+\phi _{\pi }>1-\rho 
+\]
+
+
+\end{document}

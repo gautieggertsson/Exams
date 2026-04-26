@@ -1,0 +1,324 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, May 24, 2016 09:41:49}
+%TCIDATA{LastRevised=Tuesday, May 24, 2016 09:52:31}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+
+\begin{document}
+
+
+\emph{Suggestion for solutions}
+
+Exam for 2080 Macroeconomics,
+
+Part 2, May 2cond, 2016,
+
+Brown University
+
+Gauti B. Eggertsson
+
+\bigskip 
+
+\textbf{Question 1}
+
+Consider a model in which monopolistically competitive firms set nominal
+prices in staggered way, as in Calvo (1983) ,giving rise the New Keynesian
+Phillips curve 
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\beta E_{t}\pi _{t+1}  \label{PHIL}
+\end{equation}%
+where $\kappa >0$ and $0<\beta <1,$ $\pi _{t}$ is inflation and $\hat{Y}_{t}$
+output in percentage deviation from steady state.
+
+a. Explain briefly why current inflation depends on expectations of future
+inflation.
+
+\emph{Answer: Because in the Calvo model firms expect to be stuck with the
+price they set at time t with probability }$\alpha $\emph{\ next period, }$%
+\alpha ^{2}$\emph{\ the next and so on. Hence in setting prices, those firms
+that do set prices at time t will try to forecast the evoluation of the
+economy in the future. }
+
+b. Suppose the loss function of the government is%
+\begin{equation}
+L_{t}=-\frac{1}{2}\sum_{t=0}^{\infty }\beta ^{t}\{\pi _{t}^{2}+\lambda (\hat{%
+Y}_{t}-Y^{\ast })^{2}\}  \label{1}
+\end{equation}
+
+Show the first order conditions of the government problem assuming policy is
+set under discretion, that is, that the government maximizes (\ref{1})
+subject to (\ref{PHIL}), taking expectation as given. What is the
+equilibrium inflation rate? What is the "inflation bias"\ and why does this
+problem give rise to it?
+
+\emph{Answer:}
+
+Under discretion then the government takes E$_{t}\pi _{t+1}=\pi ^{e}$ as
+given. Hence it solves a static maximization problems
+
+$L=\frac{1}{2}\pi _{t}^{2}+\lambda (\hat{Y}_{t}-Y^{\ast })^{2}+\phi _{t}(\pi
+_{t}-\kappa \hat{Y}_{t}-\pi ^{e})$
+
+First order conditions
+
+$\pi _{t}+\phi _{t}=0$
+
+$\lambda (Y_{t}-Y^{\ast })-\kappa \phi _{t}=0$
+
+Since the problem si the same in all period and there are no shocks then $%
+\pi _{t}=E_{t}\pi _{t+1}=\bar{\pi}$ yielding
+
+\[
+\bar{\pi}=\frac{\lambda \kappa }{\kappa ^{2}+\lambda (1-\beta )}Y^{\ast }
+\]
+
+c. Now suppose there is an aggregate demand side given by 
+\begin{equation}
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (i_{t}-E_{t}\pi _{t+1}-r_{t}^{e})
+\label{3}
+\end{equation}%
+\begin{equation}
+i_{t}\geq 0.  \label{4}
+\end{equation}%
+where $i_{t}$ is the short term nominal interest rate in levels, $\sigma >0$
+and $r_{t}^{e}$ is an exogenous shock process with mean $\bar{r}$. Briefly
+describe -- \emph{but without explicitly deriving} -- the dynamic
+inconsistency problem that may arise due to the zero bound in (\ref{4}) (you
+need not to derive anything here) if there is large enough negative shock, $%
+r_{t}^{e}<0,$ to make the zero bound temporarily binding?
+
+\emph{Answer:}
+
+\emph{If the shock is large enough so that the zero bound is binding, and
+expected to go back to steady state, it is optimal to commit to some
+inflation once the shock is over that may be higher than }$\bar{\pi}$\emph{.
+At that time, however, the government faces different incentives, and in the
+absence of further shocks will simply choose }$\bar{\pi}$\emph{\ given in
+part b).}
+
+\textbf{Question 2: Linarization and impulse responses}
+
+There is no economic in this question, I\ am only asking you to do a simple
+linearization and compute an impulse response. Consider the following simple
+economy, where $Y_{t}$ is output, $K_{t}$ capital, $A_{t}$ productivity, $%
+I_{t}$ investment, $L_{t}$ is labor.
+
+\[
+Y_{t}=A_{t}K_{t}^{\alpha }L_{t}^{1-\alpha } 
+\]
+
+\[
+K_{t}=\delta K_{t-1}+I_{t} 
+\]
+
+\[
+I_{t}=\bar{I}+\epsilon _{t}^{I} 
+\]
+
+\[
+L_{t}=\bar{L}+\epsilon _{t}^{L} 
+\]
+
+\[
+A_{t}=\rho A_{t-1}+\epsilon _{t}^{A} 
+\]%
+where $0<\delta <1$ and $0<\rho <1$ and $0<\alpha <1.$ The shocks $\epsilon
+_{t}^{i}$ where $i=A,L,I$ are all iid with mean zero.
+
+NOTE: Recall we decided that 
+\[
+\hat{A}_{t}=\rho \hat{A}_{t-1}+\epsilon _{t}^{A} 
+\]
+
+and that $\bar{A}>0$. The expression stated in the original exam above was
+problematic for it implied $A_{t}=\bar{A}=0$
+
+i) Please do a linear approximation of this system around the constant
+solution $Y=\bar{Y}$, $K_{t}=\bar{K}$, $A_{t}=\bar{A}$, $I_{t}=\bar{I},L_{t}=%
+\bar{L}$. Define each variable in terms of percentage deviation from steady
+state, e.g. $\hat{K}_{t}=\frac{K_{t}-\bar{K}}{\bar{K}}$. Note that to a
+first order $\frac{K_{t}-\bar{K}}{\bar{K}}\approx \log K_{t}-\log \bar{K}$
+hence you may define the variables either in terms of percentage deviation
+from steady state or log deviations.
+
+Answer:
+
+The linearized system is
+
+$\hat{Y}_{t}=\hat{A}_{t}+\alpha \hat{K}_{t}+(1-\alpha )\hat{L}_{t}$
+
+$\hat{K}_{t}=\delta \hat{K}_{t-1}+\frac{\bar{I}}{\bar{K}}\hat{I}_{t}$
+
+$\hat{I}_{t}=\frac{1}{\bar{I}}\epsilon _{t}^{I}$
+
+$\hat{L}_{t}=\frac{1}{\bar{L}}\epsilon _{t}^{L}$
+
+$\hat{A}_{t}=\rho \hat{A}_{t-1}+\epsilon _{t}^{A}$
+
+ii) Compute the impulse response of output with respect to $\epsilon
+_{t}^{I},\epsilon _{t}^{L},\epsilon _{t}^{A},$ i.e., compute the derivatives 
+$E_{t}\frac{\partial Y_{t+j}}{\partial \epsilon _{t}^{i}}$ for all $j\geq 0$
+and $i=A,L,I.$
+
+Answer: Note that
+
+\[
+\hat{K}_{t}=\sum_{i=0}^{\infty }\delta ^{i}\hat{I}_{t-i}=\sum_{i=0}^{\infty
+}\delta ^{i}\frac{1}{\bar{I}}\epsilon _{t-i}^{I} 
+\]
+
+\[
+\hat{A}_{t}=\sum_{i=0}^{\infty }\rho ^{i}\epsilon _{t-i}^{A} 
+\]
+
+so that
+
+$\hat{Y}_{t}=\sum_{i=0}^{\infty }\rho ^{i}\epsilon _{t-i}^{A}+\alpha
+\sum_{i=0}^{\infty }\delta ^{i}\frac{1}{\bar{I}}\epsilon
+_{t-i}^{I}+(1-\alpha )\frac{1}{\bar{L}}\epsilon _{t}^{L}$
+
+so that
+
+$E_{t}\frac{\partial Y_{t+j}}{\partial \epsilon _{t}^{L}}=(1-\alpha )\frac{1%
+}{\bar{L}}$ for$j=0$, $E_{t}\frac{\partial Y_{t+j}}{\partial \epsilon
+_{t}^{L}}=0$ for $j>0$
+
+$E_{t}\frac{\partial Y_{t+j}}{\partial \epsilon _{t}^{I}}=\alpha \delta ^{i}%
+\frac{1}{\bar{I}}$ for $j\geq 0$
+
+$E_{t}\frac{\partial Y_{t+j}}{\partial \epsilon _{t}^{A}}=\rho ^{i}$ for $%
+j\geq 0$
+
+\textbf{Question 3: Determinacy and method of Blanchard and Kahn}
+
+Consider the following variation of the New Keynesian Model.
+
+There is an IS\ equation given by (where $x_{t}$ is the output gap, $\pi
+_{t} $ inflation, $\hat{\imath}_{t}$ the nominal interest rate and $\hat{r}%
+_{t}^{n}$ the natural rate of interest -- all expressed in percentage
+deviation from steady state).
+
+\[
+x_{t}=E_{t}x_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{n}) 
+\]
+
+where the coefficient $\sigma >0$
+
+There is a Old Keynesian Accelerationist Phillips curve, given by
+
+\[
+\pi _{t}=\kappa x_{t}+\lambda \pi _{t-1} 
+\]
+
+where $\kappa >0$ and $\lambda >0$
+
+Finally a Taylor rule with time-varying intercept given by
+
+\[
+\hat{\imath}_{t}=\hat{r}_{t}^{n}+\phi _{\pi }\pi _{t} 
+\]
+
+(i) Briefly describe the economic interpretation of each equation, and what
+you expect the sign of each coeffcient to be.
+
+\emph{Answer: Refer to your lecture notes }
+
+(ii) Under what condition about the coefficients $\kappa ,\lambda ,\sigma $
+or $\phi _{\pi }$ does there exist a unique bounded solution for each of the
+endogenous variables [Hint: To get a closed form solution, I\ found it to be
+easiest to combine the three equations into one dynamic relationship for $%
+E_{t}\pi _{t+1},\pi _{t}$ and $\pi _{t-1},$ i.e. a second order stochastic
+difference equation that can be put in the format of Blanchard and Kahn. If
+you cannot provide an analytic solution, at least set the system up and
+describe what conditions are in general required on the matrixes of your
+system for a unique bounded solution.]
+
+\emph{Answer: You can write the system as}
+
+$\left[ 
+\begin{array}{c}
+E_{t}\pi _{t+1} \\ 
+\pi _{t}%
+\end{array}%
+\right] \emph{=}\left[ 
+\begin{array}{cc}
+\frac{\kappa ^{-1}+\lambda \kappa ^{-1}+\sigma \phi _{\pi }}{\kappa
+^{-1}+\sigma } & -\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma } \\ 
+1 & 0%
+\end{array}%
+\right] \left[ 
+\begin{array}{c}
+\pi _{t} \\ 
+\pi _{t-1}%
+\end{array}%
+\right] \emph{=M}%
+\begin{array}{c}
+\pi _{t} \\ 
+\pi _{t-1}%
+\end{array}%
+$
+
+\emph{According to Blanchard of Kahn then we need one eigenvalue of M to be
+outside of the unit circle and one inside of it. The eigenvalues of M solve
+the polynomial (which is the determinant of M)}
+
+$L(\mu )=\mu ^{2}-\frac{\kappa ^{-1}+\lambda \kappa ^{-1}+\sigma \phi _{\pi }%
+}{\kappa ^{-1}+\sigma }\mu +\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma }
+$\emph{\ The roots of this polynomial are given by }$L(\mu )=0.$\emph{\
+Since this is a simpel quadratice equationm then if we can show that }$L(\mu
+=0)>0$\emph{\ and L(}$\mu =1)<0$\emph{\ we know that one of the root is
+between zero and 1 and one is grater than one (to see this just plot up the
+function }$L(\mu )$\emph{\ and evaluate it at those two points, with }$\mu $%
+\emph{\ on the }$x$\emph{\ axis and }$L(\mu )$\emph{\ on the }$y$\emph{\
+axis )}
+
+$\emph{L(0)=}\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma }\emph{>0}$
+
+$L(1)=1-\frac{\kappa ^{-1}+\lambda \kappa ^{-1}+\sigma \phi _{\pi }}{\kappa
+^{-1}+\sigma }+\frac{\lambda \kappa ^{-1}}{\kappa ^{-1}+\sigma }<0$\emph{\
+which is satisfied if }$\phi _{\pi }>1$
+
+(iii) Whether or not you obtained a solution in part ii), please address
+(very briefly) the following question: If you do not have a condition for
+unique bounded solution, what are the alternatives, and the associated
+conditions, and their economic interpretation?
+
+\emph{Answer: If both roots of }$\emph{L(}\mu )$\emph{\ are smaller than one
+there is indeterminacy, i.e. there is a continuum of bounded solution that
+solve the equation. If both roots are greater than one then then no solution
+exists.}
+
+\end{document}

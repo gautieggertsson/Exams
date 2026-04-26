@@ -1,0 +1,166 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{amsmath}
+
+\setcounter{MaxMatrixCols}{10}
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Wednesday, May 02, 2018 19:54:38}
+%TCIDATA{LastRevised=Monday, March 18, 2019 16:30:56}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Midterm, \textit{Advanced Macroeconomics, }
+
+\textit{Brown University}
+
+Gauti Eggertsson, 2019
+
+\bigskip
+
+\bigskip \textbf{Part I}
+
+This problem modifies the framework we saw in class, by considering wealth
+in the utility function (i.e. people derive direct utility from holding
+wealth). Consider an endowment economy where $Y_{t}$ is output and
+exogenously given. The household utility is given by
+
+\begin{equation*}
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (W_{t}))\xi
+_{t}
+\end{equation*}%
+where $C_{t}$ is real consumption, $W_{t}$ is real wealth and $\xi _{t}$ is
+an exogenous shock. $E_{t}$ is an expectation operator.
+
+For simplicity we assume that the only "real wealth" in this economy is
+one-period risk-free nominal debt, i.e. $W_{t}=\frac{B_{t}}{P_{t}}$ were $%
+B_{t}$ is one period risk-free debt, and $P_{t}$ is the price level so we
+can write
+
+\begin{equation*}
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (\frac{B_{t}%
+}{P_{t}}))\xi _{t}
+\end{equation*}%
+We assume $u(C)$ is increasing and concave (i.e. has negative second
+derivatives). We assume that $\chi _{b}(0)>0$ where $b$ denotes $b=\frac{B}{P%
+}.$ The budget constraint of the representative household is%
+\begin{equation*}
+B_{t}=(1+i_{t-1})B_{t-1}+P_{t}Y_{t}-P_{t}C_{t}-T_{t}
+\end{equation*}%
+where $i_{t}$ is one period risk-free interest on debt and $T_{t}$ is taxes.
+We are assuming a "cashless limit" as in Woodford (2003) so that we do not
+explicitly introduce money (if you don't know what a "cashless limit" is,
+don't worry, it's not important to solve the model!). We assume that the
+governement sets policy according to an interest rate policy rule%
+\begin{equation*}
+i_{t}=f(\frac{P_{t}}{P_{t-1}})
+\end{equation*}
+
+i) Write the first order conditions of the representative household
+maximization problem using a Lagrangian method.
+
+ii) Define a\textit{n equilibrium} in the model assuming that the government
+issues no debt and that there is no government spending and $T_{t}=0$ at all
+times so that $Y_{t}=C_{t}$. [Hint 1:\ as this is a representative agent
+economy, in equilibrium this means that $B_{t}=0.$ Recall that $\chi
+_{b}(0)>0).]$ [Hint 2: All I\ am asking for is the list of the endogenous
+variables to be determined, given the exogenous processes, as well as the
+constraint that need to be satified. You do not need to characterize the
+equilibrium beyond that].
+
+iii) Define the steady state (or a constant solution) of this economy in
+which $Y_{t}=\bar{Y}$ and $\xi _{t}=\bar{\xi}$ and by assuming that the
+policy rule is consisent with steady state gross inflation of $\frac{P_{t}}{%
+P_{t-1}}=1.$ What is it?
+
+\bigskip
+
+\textbf{Part II}
+
+The log linearization of the model yields
+
+\begin{equation}
+\hat{Y}_{t}=\delta E_{t}\hat{Y}_{t+1}-\sigma \delta (\hat{\imath}%
+_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})
+\end{equation}
+
+where
+
+$\delta \equiv \frac{\bar{u}_{c}-\bar{\chi}_{b}}{\bar{\chi}_{b}},\sigma
+\equiv -\frac{\bar{u}_{cc}Y}{\bar{u}_{c}},$ $r_{t}^{e}\equiv E_{t}\hat{\xi}%
+_{t+1}-\hat{\xi}_{t}$ where bar denotes that the function are evaluated at
+steady state and
+
+\begin{equation*}
+\hat{\imath}_{t}=\phi _{\pi }\pi _{t}
+\end{equation*}
+
+where $\phi _{\pi }\equiv f^{\prime }/(1+f).$
+
+i) Solve for $\pi _{t}$ as a function of the current and future expected
+values of $Y_{t}$ and $r_{t}^{e}.$ Under what condition on $\phi _{\pi }$ is
+there a unique bounded solution?
+
+ii) Consider the following process for $\hat{r}_{t}^{e}$ and $\hat{Y}_{t}$
+
+\begin{equation*}
+\hat{r}_{t}^{e}=\rho \hat{r}_{t-1}^{e}+v_{t}
+\end{equation*}
+
+\begin{equation*}
+\hat{Y}_{t}=\gamma \hat{Y}_{t-1}+\epsilon _{t}
+\end{equation*}
+
+where $\epsilon _{t}$ and v$_{t}$ are iid with a mean zero. What is the
+impulse response for $\pi _{t}$ to shocks?
+
+\bigskip
+
+\textbf{Part III}
+
+Consider the function
+
+\begin{equation*}
+f(x,y)=x^{2}+xy+\frac{1}{y}
+\end{equation*}
+
+Do a first order expansion of this function at the point $x,y=(1,1)$. What
+is a first order approximation of this function? Call the approximated
+function $\hat{f}(x,y).$ Evaluate the approximated function at the value $%
+x,y=(2,1)$ according to the approximated function $\hat{f}(.)$. Compare to
+the value according to true function $f(.)$. How good/bad is the
+approximation?
+
+\end{document}

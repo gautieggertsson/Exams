@@ -1,0 +1,186 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Sunday, May 01, 2016 15:39:35}
+%TCIDATA{LastRevised=Monday, May 02, 2016 11:50:16}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Exam for 2080 Macroeconomics, 
+
+Part 2, May 2cond, 2016, 
+
+Brown University
+
+Gauti B. Eggertsson
+
+\bigskip 
+
+\textbf{Question 1}
+
+Consider a model in which monopolistically competitive firms set nominal
+prices in staggered way, as in Calvo (1983) ,giving rise the New Keynesian
+Phillips curve 
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\beta E_{t}\pi _{t+1}  \label{PHIL}
+\end{equation}%
+where $\kappa >0$ and $0<\beta <1,$ $\pi _{t}$ is inflation and $\hat{Y}_{t}$
+output in percentage deviation from steady state.
+
+a. Explain briefly why current inflation depends on expectations of future
+inflation.
+
+b. Suppose the loss function of the government is%
+\begin{equation}
+L_{t}=-\frac{1}{2}\sum_{t=0}^{\infty }\beta ^{t}\{\pi _{t}^{2}+\lambda (\hat{%
+Y}_{t}-Y^{\ast })^{2}\}  \label{1}
+\end{equation}
+
+Show the first order conditions of the government problem assuming policy is
+set under discretion, that is, that the government maximizes (\ref{1})
+subject to (\ref{PHIL}), taking expectation as given. What is the
+equilibrium inflation rate? What is the "inflation bias"\ and why does this
+problem give rise to it?
+
+c. Now suppose there is an aggregate demand side given by 
+\begin{equation}
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (i_{t}-E_{t}\pi _{t+1}-r_{t}^{e})
+\label{3}
+\end{equation}%
+\begin{equation}
+i_{t}\geq 0.  \label{4}
+\end{equation}%
+where $i_{t}$ is the short term nominal interest rate in levels, $\sigma >0$
+and $r_{t}^{e}$ is an exogenous shock process with mean $\bar{r}$. Briefly
+describe -- \emph{but without explicitly deriving} -- the dynamic
+inconsistency problem that may arise due to the zero bound in (\ref{4}) (you
+need not to derive anything here) if there is large enough negative shock, $%
+r_{t}^{e}<0,$ to make the zero bound temporarily binding?
+
+\bigskip 
+
+\textbf{Question 2: Linarization and impulse responses}
+
+There is no economic in this question, I\ am only asking you to do a simple
+linearization and compute an impulse response. Consider the following simple
+economy, where $Y_{t}$ is output, $K_{t}$ capital, $A_{t}$ productivity, $%
+I_{t}$ investment, $L_{t}$ is labor.
+
+\[
+Y_{t}=A_{t}K_{t}^{\alpha }L_{t}^{1-\alpha } 
+\]
+
+\[
+K_{t}=\delta K_{t-1}+I_{t} 
+\]
+
+\[
+I_{t}=\bar{I}+\epsilon _{t}^{I} 
+\]
+
+\[
+L_{t}=\bar{L}+\epsilon _{t}^{L} 
+\]
+
+\[
+A_{t}=\rho A_{t-1}+\epsilon _{t}^{A}
+\]%
+where $0<\delta <1$ and $0<\rho <1$ and $0<\alpha <1.$ The shocks $\epsilon
+_{t}^{i}$ where $i=A,L,I$ are all iid with mean zero.
+
+i) Please do a linear approximation of this system around the constant
+solution $Y=\bar{Y}$, $K_{t}=\bar{K}$, $A_{t}=\bar{A}$, $I_{t}=\bar{I},L_{t}=%
+\bar{L}$. Define each variable in terms of percentage deviation from steady
+state, e.g. $\hat{K}_{t}=\frac{K_{t}-\bar{K}}{\bar{K}}$. Note that to a
+first order $\frac{K_{t}-\bar{K}}{\bar{K}}\approx \log K_{t}-\log \bar{K}$
+hence you may define the variables either in terms of percentage deviation
+from steady state or log deviations.
+
+ii) Compute the impulse response of output with respect to $\epsilon
+_{t}^{I},\epsilon _{t}^{L},\epsilon _{t}^{A},$ i.e., compute the derivatives 
+$E_{t}\frac{\partial Y_{t+j}}{\partial \epsilon _{t}^{i}}$ for all $j\geq 0$
+and $i=A,L,I.$
+
+\bigskip
+
+\textbf{Question 3: Determinacy and method of Blanchard and Kahn}
+
+Consider the following variation of the New Keynesian Model.
+
+There is an IS\ equation given by (where $x_{t}$ is the output gap, $\pi _{t}
+$ inflation, $\hat{\imath}_{t}$ the nominal interest rate and $\hat{r}%
+_{t}^{n}$ the natural rate of interest -- all expressed in percentage
+deviation from steady state).
+
+\[
+x_{t}=E_{t}x_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{n})
+\]
+
+where the coefficient $\sigma >0$
+
+There is a Old Keynesian Accelerationist Phillips curve, given by
+
+\[
+\pi _{t}=\kappa x_{t}+\lambda \pi _{t-1} 
+\]
+
+where $\kappa >0$ and $\lambda >0$
+
+Finally a Taylor rule with time-varying intercept given by
+
+\[
+\hat{\imath}_{t}=\hat{r}_{t}^{n}+\phi _{\pi }\pi _{t}
+\]
+
+(i) Briefly describe the economic interpretation of each equation, and what
+you expect the sign of each coeffcient to be.
+
+(ii) Under what condition about the coefficients $\kappa ,\lambda ,\sigma $
+or $\phi _{\pi }$ does there exist a unique bounded solution for each of the
+endogenous variables [Hint: To get a closed form solution, I\ found it to be
+easiest to combine the three equations into one dynamic relationship for $%
+E_{t}\pi _{t+1},\pi _{t}$ and $\pi _{t-1},$ i.e. a second order stochastic
+difference equation that can be put in the format of Blanchard and Kahn. If
+you cannot provide an analytic solution, at least set the system up and
+describe what conditions are in general required on the matrixes of your
+system for a unique bounded solution.]
+
+(iii) Whether or not you obtained a solution in part ii), please address
+(very briefly) the following question: If you do not have a condition for
+unique bounded solution, what are the alternatives, and the associated
+conditions, and their economic interpretation?
+
+\end{document}

@@ -1,0 +1,241 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 932
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{enumerate}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+
+\setcounter{MaxMatrixCols}{10}
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=932}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{LastRevised=Sunday, December 11, 2022 23:40:20}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+
+\newcounter{exercise}
+\newcounter{solution}
+\newcommand\Exercise{
+  \stepcounter{exercise}
+  \textbf{Exercise \theexercise}
+  \setcounter{solution}{0}
+}
+\newcommand\TheSolution{
+  \textbf{Solution:}\\
+}
+\newcommand\ASolution{
+  \stepcounter{solution}
+  \textbf{Solution \thesolution:}\\
+}
+\graphicspath{{/Users/georgeangelis/Desktop/latex/}}
+\parindent 0in
+\parskip 1em
+\input{tcilatex}
+\begin{document}
+
+
+\bigskip Final Examination for Macroeconomics 1225, Fall 2022
+
+\textbf{Due on by 19th of December by midnight}
+
+\bigskip Please email to Cosimo\_Petracchi@brown.edu
+
+{\LARGE Part I: Short questions (short answer are sufficient)\newline
+}
+
+\bigskip 
+
+(Please feel free to answer only four out of the six questions)
+
+\textbf{Question 1}
+
+1. Consider the following approximate economy. There is a Fisher equation 
+\begin{equation*}
+\hat{r}_{t}=\hat{\imath}_{t}-(E_{t}\hat{P}_{t+1}-\hat{P}_{t})
+\end{equation*}%
+that says that real interest rate, the \emph{exogenous sequence} $\{\hat{r}%
+_{t}\},$ is equal to the nominal interest rate, $\hat{\imath}_{t},$ minus
+expected inflation (all expressed as percentage deviation from steady
+state). There is a policy rule that is either a price level rule $\hat{\imath%
+}_{t}=\phi _{p}\hat{P}_{t}$ or a Taylor rule $\hat{\imath}_{t}=\phi _{\pi }(%
+\hat{P}_{t}-\hat{P}_{t-1}).$ What is the "Taylor principle" (i.e. the value
+of $\phi _{\pi }$ that ensures a unique bounded solution for the price
+level), and what is the corresponding principle for the price level rule? 
+\newline
+
+\bigskip \textbf{Question 2}
+
+In class we defined the natural interest rate. Define what it means in the
+context of the models we wrote. Why is it a useful concept? Why might a
+central bank be interested it in?
+
+\bigskip 
+
+\textbf{Question 3}
+
+In the last few classes we talked about the possibility of the natural rate
+of interest being negative. Once (and if) current inflation spike subsides
+do you think will become negative? Why? Why do you think it migth recently
+have fallen? Looking forward, where would you expect it to be in the next
+few years?
+
+\bigskip 
+
+\textbf{Question 4}
+
+Give me at least two possible economic theories of the Great Inflation of
+the 1970's\ in the US based on class discussions. Based upon those theories,
+how well do you think the current spike in inflation matches these theories?
+
+\textbf{Question 5}
+
+Suppose you have a strandard New Keynesian model we covered in class in
+which a central bank follows the policy rule 
+\begin{equation*}
+\hat{\imath}_{t}=\max (0,\hat{r}_{t}^{e}+\phi _{\pi }\pi _{t})
+\end{equation*}%
+were $\hat{\imath}_{t}$ is the nominal interest rate, $\hat{r}_{t}^{e}$ is
+an exogneous process that appears in the IS equation as in class, $\pi _{t}$
+inflation and $\phi _{\pi }>0.$ Suppose the government can increase
+aggregate spending at time $t$ by purchasing real goods and services $\hat{G}%
+_{t}$ that enter additive separately in the utility consumption of the
+household$.$ Would you expect this to have a bigger or smaller effect on
+output when $\hat{r}_{t}^{e}<0$ and the zero bound is binding than under
+regular circumstances? Why?
+
+\bigskip 
+
+\textbf{Question 6}
+
+We talked about the Great Depression in class. A key mechanism for the
+recovery we documented was that Roosevelt committed to inflating the price
+level. Through what mechanism, in the model we discussed, did this increase
+output in 1933-37.
+
+\bigskip 
+
+{\LARGE Part II: Longer Questions}
+
+\textbf{Question 1}
+
+This problem modifies the framework we saw in class, by considering wealth
+in the utility function (i.e. people derive direct utility from holding
+wealth). Consider an endowment economy where $Y_{t}$ is output and
+exogenously given. The household utility is given by
+
+\begin{equation*}
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (W_{t}))\xi
+_{t}
+\end{equation*}%
+where $C_{t}$ is real consumption, $W_{t}$ is real wealth and $\xi _{t}$ is
+an exogenous shock. $E_{t}$ is an expectation operator.
+
+For simplicity we assume that the only "real wealth" in this economy is
+one-period risk-free nominal debt, i.e. $W_{t}=\frac{B_{t}}{P_{t}}$ were $%
+B_{t}$ is one period risk-free debt, and $P_{t}$ is the price level so we
+can write
+
+\begin{equation*}
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (\frac{B_{t}%
+}{P_{t}}))\xi _{t}
+\end{equation*}%
+We assume $u(C)$ is increasing and concave (i.e. has negative second
+derivatives). We assume that $\chi _{b}(0)>0$ where $b$ denotes $b=\frac{B}{P%
+}.$ The budget constraint of the representative household is%
+\begin{equation*}
+B_{t}=(1+i_{t-1})B_{t-1}+P_{t}Y_{t}-P_{t}C_{t}-T_{t}
+\end{equation*}%
+where $i_{t}$ is one period risk-free interest on debt and $T_{t}$ is taxes.
+We are assuming a "cashless limit" as in Woodford (2003) so that we do not
+explicitly introduce money (if you don't know what a "cashless limit" is,
+don't worry, it's not important to solve the model!). We assume that the
+governement sets policy according to an interest rate policy rule%
+\begin{equation*}
+i_{t}=f(\frac{P_{t}}{P_{t-1}})
+\end{equation*}
+
+i) Write the first order conditions of the representative household
+maximization problem using a Lagrangian method.
+
+ii) Define a\textit{n equilibrium} in the model assuming that the government
+issues no debt and that there is no government spending and $T_{t}=0$ at all
+times so that $Y_{t}=C_{t}$. [Hint 1:\ as this is a representative agent
+economy, in equilibrium this means that $B_{t}=0.$ Recall that $\chi
+_{b}(0)>0).]$ [Hint 2: All I\ am asking for is the list of the endogenous
+variables to be determined, given the exogenous processes, as well as the
+constraint that need to be satified. You do not need to characterize the
+equilibrium beyond that].
+
+iii) Define the steady state (or a constant solution) of this economy in
+which $Y_{t}=\bar{Y}$ and $\xi _{t}=\bar{\xi}$ and by assuming that the
+policy rule is consisent with steady state gross inflation of $\frac{P_{t}}{%
+P_{t-1}}=1.$ What is the steady state of this model?
+
+\bigskip
+
+\textbf{Question 2}
+
+The log linearization of the model yields
+
+\begin{equation}
+\hat{Y}_{t}=\delta E_{t}\hat{Y}_{t+1}-\sigma \delta (\hat{\imath}%
+_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})  \label{is}
+\end{equation}
+
+where
+
+$\delta \equiv \frac{\bar{u}_{c}-\bar{\chi}_{b}}{\bar{\chi}_{b}},\sigma
+\equiv -\frac{\bar{u}_{cc}Y}{\bar{u}_{c}},$ $r_{t}^{e}\equiv E_{t}\hat{\xi}%
+_{t+1}-\hat{\xi}_{t}$ where bar denotes that the function are evaluated at
+steady state and
+
+\begin{equation*}
+\hat{\imath}_{t}=\phi _{\pi }\pi _{t}
+\end{equation*}
+
+where $\phi _{\pi }\equiv f^{\prime }/(1+f).$Solve for $\pi _{t}$ as a
+function of the current and future expected values of $Y_{t}$ and $r_{t}^{e}.
+$ Under what condition on $\phi _{\pi }$ is there a unique bounded solution?
+
+{\LARGE Part III: Additional Question for those that did not choose to do a
+presentation}
+
+\textbf{Question 1}
+
+Consider the following model
+
+\begin{equation*}
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{%
+r}_{t}^{n}) 
+\end{equation*}
+
+\begin{equation*}
+\pi _{t}=\kappa \hat{Y}_{t}+u_{t} 
+\end{equation*}
+
+\begin{equation*}
+\hat{\imath}_{t}=r_{t}^{n}+\phi _{y}\hat{Y}_{t} 
+\end{equation*}%
+where $\hat{Y}_{t}$ is output, $\pi _{t}$ inflation, $\hat{\imath}_{t}$ the
+nominal interest rate, all in deviation from steady state. The first
+equation is a linearized consumption Euler equation, the second a Phillips
+curve and the last a policy rule. $u_{t}$ and $r_{t}^{n}$ are exogenous
+processes given by%
+\begin{equation*}
+u_{t}=\rho u_{t-1}+\epsilon _{t}^{u} 
+\end{equation*}
+
+\begin{equation*}
+r_{t}^{n}=\gamma r_{t-1}^{n}+\epsilon _{t}^{r} 
+\end{equation*}
+
+where $0<\rho <1$ and $0<\gamma <1.$Under what condition on $\phi _{y}$ is
+there a unique bounded rational expectation solution to this model? Does
+this condition have an economic interpretation? Solve for equilibrium
+inflation and output as a function of the shocks.
+
+\end{document}

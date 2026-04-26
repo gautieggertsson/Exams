@@ -1,0 +1,359 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Sunday, April 30, 2017 18:20:53}
+%TCIDATA{LastRevised=Sunday, May 07, 2017 19:49:48}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Final Exam for Macroeconomics 2080, Eggertsson's Part
+
+May 1st 2017
+
+Brown University
+
+\bigskip
+
+\textbf{Question 1}
+
+Consider the following economy: The consumption Euler equation is (notation
+same as in class, i.e. $\hat{Y}_{t}$ is output, $\hat{\imath}_{t}$ nominal
+interest rate, $\pi _{t}$ inflation, $\hat{r}_{t}^{n}$ an exogenous process,
+all in deviation from steady state)%
+\[
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{%
+r}_{t}^{n}) 
+\]
+
+while the policy rule is%
+\[
+\hat{\imath}_{t}=\rho \hat{\imath}_{t-1}+\phi _{\pi }\pi _{t} 
+\]
+
+where $\rho >0.$ Assume $\hat{Y}_{t}$ is an exogenous iid endowment with
+zero mean so that $E_{t}\hat{Y}_{t+1}=0$.
+
+(a) Are there a values of \{$\rho $, $\phi _{\pi }$\} so that there is
+determinacy (i.e. such that there is a unique bounded solution)? If so what
+are they? What does the unique bounded solution look like? How does this
+result this compare to the Taylor rule studied in class? [Hint: It is useful
+to combine the equations in terms of interest rates only and forward the
+resulting equation].
+
+\bigskip 
+
+Answer:
+
+\emph{ANSWER}
+
+Combine the two equations to yield
+
+$\hat{\imath}_{t}=\frac{1}{\phi _{\pi }+\rho }E_{t}\hat{\imath}_{t+1}+\frac{%
+\phi _{\pi }}{\phi _{\pi }+\rho }(\hat{r}_{t}^{n}+\sigma ^{-1}\hat{Y}_{t})$
+
+which has a unique bounded solution when $\ |\frac{1}{\phi _{\pi }+\rho }|<1.
+$ Compared to the Taylor principle, which stipulated that $\phi _{\pi }>1$
+we can now have lower value of $\phi _{\pi }$ once we allow for $\rho >0$
+
+\bigskip 
+
+(b) How does you answer change if the policy rule is
+
+\[
+\hat{\imath}_{t}=\phi _{\pi }E_{t}\pi _{t+1}
+\]
+
+\emph{ANSWER}
+
+\[
+\phi _{\pi }E_{t}\pi _{t+1}=E_{t}\pi _{t+1}+\hat{r}_{t}^{n}-\sigma ^{-1}\hat{%
+Y}_{t}
+\]
+
+The solution is ideterminate. Example of a sunspot equilibria
+
+\[
+\pi _{t}=i_{t-1}-r_{t-1}^{n}+\epsilon _{t}
+\]
+
+where $\epsilon _{t}$ can have any distribution as long as $E_{t}\epsilon
+_{t+1}=0$
+
+(c) The price level, in deviation from steady state, is denoted by $\hat{P}%
+_{t}$ and $\pi _{t}=\hat{P}_{t}-\hat{P}_{t-1}.$ How does your answer change
+if the policy rule is 
+\[
+\hat{\imath}_{t}=\phi _{p}\hat{P}_{t} 
+\]
+
+\emph{ANSWER}
+
+Combine to yield
+
+\[
+\hat{P}_{t}=\frac{1}{1+\phi _{p}}E_{t}\hat{P}_{t+1}+\frac{1}{1+\phi _{p}}%
+\hat{r}_{t}^{n}-\frac{\sigma ^{-1}}{1+\phi _{p}}\hat{Y}_{t}
+\]
+
+which has a unique bounded solution when $|\frac{1}{1+\phi _{p}}|<1.$
+
+\textbf{Question 2:}
+
+There is a continuum of households of measure 1. The representative
+household maximize the following utility function%
+\[
+E_{t}\sum_{t=0}^{\infty }\beta ^{t}[\log C_{t}-\omega L_{t}] 
+\]
+
+s.t.%
+\[
+B_{t}=(1+i_{t-1})B_{t-1}+Z_{t}+W_{t}L_{t}-P_{t}C_{t} 
+\]%
+where $B_{t}$ is one period riskless bond, $i_{t}$ is the nominal interest
+rate, $Z_{t}$ is profit from the representative firm, $C_{t}$ is
+consumption, $P_{t}$ is the aggregate price level, $W_{t}$ is the nominal
+wage rate and $L_{t}$ is labor. $\omega >0$ is a parameter. The household
+takes $Z_{t},W_{t},P_{t}$ and $i_{t}$ as given and chooses the sequence $%
+\{C_{t},L_{t},B_{t}\}.$
+
+a) Show the first order conditions for the maximization problem of the
+household using a Lagrangian method. Simplify them to yield a consumption
+Euler equation and a labor supply relationship.
+
+\bigskip 
+
+\emph{ANSWER }
+
+\[
+\pounds _{t}=E_{t}\sum_{t=0}^{\infty }\beta ^{t}\{\log C_{t}-\omega
+L_{t}+\phi _{t}\{B_{t}-(1+i_{t-1})B_{t-1}-Z_{t}-W_{t}L_{t}+P_{t}C_{t}\} 
+\]
+
+\[
+\frac{\partial \pounds _{t}}{\partial C_{t}}=\beta ^{t}\frac{1}{C_{t}}+\beta
+^{t}\phi _{t}P_{t}=0 
+\]%
+\[
+\frac{\partial \pounds _{t}}{\partial L_{t}}=-\beta ^{t}\omega -\beta
+^{t}\phi _{t}W_{t}=0 
+\]
+
+\[
+\frac{\partial \pounds _{t}}{\partial B_{t}}=\beta ^{t}\phi _{t}-\beta
+^{t+1}(1+i_{t})E_{t}\phi _{t+1}=0 
+\]
+
+Simplify to yield Consumption Euler equation%
+\begin{equation}
+\frac{1}{C_{t}}=\beta (1+i_{t})E_{t}\frac{P_{t}}{P_{t+1}}\frac{1}{C_{t+1}}
+\label{ce}
+\end{equation}
+
+and a labor supply equation%
+\begin{equation}
+\frac{W_{t}}{P_{t}}=\omega C_{t}  \label{ls}
+\end{equation}
+
+\bigskip 
+
+b) Now let us suppose there is fixed number of firms of measure one. The
+representative firm has a production function $Y_{t}=A_{t}L_{t}^{\alpha }$
+where $A_{t}$ is an exogenous productivity shock$.$ The firm maximizes
+profits, taking prices $P_{t},$ and nominal wages, $W_{t},$ as given. Write
+down the maximization problem of the firm. Define an equilibrium in this
+economy (i.e. write down which endogenous variables are determined in
+equilibrium, what equations they much satisfy, given which exogenous
+shocks). In addition to the FOC\ of the firms and the household, what
+additional equation(s) are needed to close the model (i.e. pin down the
+price level)? Write it/them down. What does the steady state of this economy
+look like (you may assume a policy rule here which implies zero gross
+inflation. The exact form of the policy rule is up to you).
+
+\bigskip 
+
+\emph{ANSWER }%
+\[
+\max_{L_{t}}\emph{Z}_{t}\emph{=P}_{t}\emph{A}_{t}\emph{L}_{t}^{\alpha }\emph{%
+-W}_{t}\emph{L}_{t}
+\]
+
+FOC%
+\begin{equation}
+\frac{W_{t}}{P_{t}}=\alpha A_{t}L_{t}^{\alpha -1}  \label{ld}
+\end{equation}
+
+Let us write down a simple policy rule%
+\begin{equation}
+i_{t}=\bar{r}+\phi _{\pi }(\frac{P_{t}}{P_{t-1}}-1)  \label{PR}
+\end{equation}
+
+and recall the production function
+
+\begin{equation}
+Y_{t}=A_{t}L_{t}^{\alpha }  \label{PF}
+\end{equation}
+
+Finally let us assume that all production is consumed
+
+\begin{equation}
+Y_{t}=C_{t}  \label{RC}
+\end{equation}
+
+An equilibrium is a collection of six stochastic processes for $%
+\{P_{t},W_{t},Y_{t},C_{t},L_{t},i_{t}\}$ that satifies the six equation (\ref%
+{ce})-(\ref{RC}) given an exogenous process $\{A_{t}\}$ and an initial
+condition $P_{-1}.$ In steady state we have $L=(Y/A)^{1/\alpha }$ so steady
+state output is given by Y that solves
+
+\[
+\alpha AL^{\alpha -1}=\omega Y
+\]
+
+or 
+\begin{eqnarray*}
+\alpha A(Y/A)^{1/\alpha } &=&\omega Y \\
+&&
+\end{eqnarray*}
+
+or%
+\[
+Y^{1-1/\alpha }=\frac{\alpha }{\omega }A^{1-1/\alpha }
+\]
+
+c) Let us now assume that in period 2 the economy is going to be in the
+steady state you just derived in part b (so that $P_{2}=P_{1},$ i.e., gross
+inflation rate reaches its steady state). Let us assume that in period 1,
+then the nominal wage rate $W_{1}$ is exogenously given and the households
+will supply whatever labor is demanded at this wage rate. Determine
+aggregate output as a function of monetary policy (i.e. $i_{1}$) (list the
+equations that need to be satisfied)$.$ What is the effect of cutting
+interest rates? How would you define the natural rate of interest and output
+in this economy (give the list of equations that need to be satisfied).
+
+\bigskip 
+
+\emph{ANSWER }
+
+Output solves the Consumption Euler equation in period 1
+
+\begin{equation}
+Y_{1}=\frac{\beta ^{-1}}{1+i_{1}}\bar{Y}
+\end{equation}
+
+where $\bar{Y}$ is the steady state output. A cut in interest rate increases
+output. The natural rate of output and interest is the output and interest
+rate consistent with flexible prices and wages. Hence it is just the
+allocation defined in part b) of the question.
+
+d)\ Provide an expression for the linearized consumption Euler equation,
+along with the production function, in which each variables is defined in
+terms of percentage deviation from steady state. Does this allow you to
+obtain a closed form expression for $\hat{Y}_{1}$ as a function if $\hat{%
+\imath}_{1}$ and $\hat{A}_{1}$ under the assumptions made above? What is the
+interpretation of this relationship? Can you express output in terms of
+deviation from the natural rate of output?
+
+\bigskip 
+
+\emph{ANSWER}
+
+The consumption Euler equation is linearized as
+
+\[
+\hat{Y}_{1}=-\hat{\imath}_{1}^{{}}
+\]
+
+where $\hat{Y}_{t}\equiv \frac{Y_{t}-\bar{Y}}{\bar{Y}}.$ Note that here
+output is demand determined, and independent of productivity, so that the
+production function tells you how much labor the firms hire to supply this
+demand
+
+\[
+\hat{Y}_{1}=\hat{A}_{1}+\alpha \hat{L}_{1}
+\]
+
+What happens to prices? The firms need satisfy their FOC so that $\frac{W_{1}%
+}{P_{1}}=\alpha A_{1}L_{1}^{\alpha -1}$ which tells you how much the price
+level has to fall for output to be $Y_{1}.$ One can linearize this to obtain:
+
+\[
+\hat{P}_{1}=(1-\alpha )\hat{L}_{1}-\hat{A}_{1}
+\]
+
+Combinding the production function and this pricing equation one obtains a
+"Phillips curve"
+
+\[
+\hat{P}_{1}=\frac{1-\alpha }{\alpha }\hat{Y}_{1}-\frac{1}{\alpha }\hat{A}_{1}
+\]
+
+To obtain natural rate of output we equate labor demand to labor supply
+under flexible prices to obtain $\frac{\alpha }{\omega }A_{t}=\omega
+(Y_{t}^{n})^{1/\alpha }$ where $Y_{t}^{n}$ denotes the natural rate.
+Linearized this yields. 
+
+\[
+\hat{Y}_{t}^{n}=\frac{\alpha ^{2}}{\omega }\hat{A}_{t}
+\]
+
+The natural rate of interest is the real interest rate that solves the
+consumption Euler equation and is given by 
+
+\[
+\hat{r}_{t}^{n}=-\hat{Y}_{t}^{n}+E_{t}\hat{Y}_{t+1}
+\]
+
+Written in terms of gaps, the output gap is 
+
+\[
+\hat{Y}_{1}-\hat{Y}_{1}^{n}=-(\hat{\imath}_{1}-\hat{r}_{1}^{n})
+\]
+
+where $r_{1}^{n}=\frac{\alpha ^{2}}{\omega }\hat{A}_{1}$. One can write the
+"Phillips curve" in term of gaps, to obtain 
+
+\[
+\hat{P}_{1}=\frac{1-\alpha }{\alpha }(\hat{Y}_{1}-\hat{Y}_{1}^{n})+[(1-%
+\alpha )\alpha \omega -\alpha ^{-1}]\hat{A}_{1}
+\]
+
+which suggest that productivity shocks will have an effect on the price
+level in period 1%
+\begin{equation}
+\end{equation}
+
+\end{document}

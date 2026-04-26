@@ -1,0 +1,545 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, April 23, 2019 11:58:44}
+%TCIDATA{LastRevised=Saturday, May 04, 2019 19:15:40}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Final Exam, Advanced Macro, 1225, 2019
+
+Please turn in on Monday 29th, in my mailbox
+
+Gauti B. Eggertsson, Brown University
+
+I\ ask you to work independently on this.
+
+Most of the answer can be inferred by careful read of the notes
+
+You can pick three of the five problems and get full credit. Having said
+that, you will of course get extra credit by solving them all, with the best
+solution getting the highest weight!
+
+\bigskip
+
+\textbf{Question 1}
+
+Consider the following approximate economy. There is a Fisher equation 
+\[
+\hat{r}_{t}=\hat{\imath}_{t}-(E_{t}\hat{P}_{t+1}-\hat{P}_{t})
+\]%
+that says that real interest rate, the \emph{exogenous sequence} $\{\hat{r}%
+_{t}\},$ is equal to the nominal interest rate, $\hat{\imath}_{t},$ minus
+expected inflation (all expressed as percentage deviation from steady
+state). The policy rule is either a price level rule $\hat{\imath}_{t}=\phi
+_{p}\hat{P}_{t}$ or a Taylor rule $\hat{\imath}_{t}=\phi _{\pi }(\hat{P}_{t}-%
+\hat{P}_{t-1}).$ What is the "Taylor principle" (i.e. the value of $\phi
+_{\pi }$ that ensures a unique bounded solution for the price level), and
+what is the corresponding principle for the price level rule? In answering
+this question, please combine the policy rule with the Fischer equation and
+establish the condition for a unique bounded solution.
+
+\textbf{ANSWER.} The Taylor principle is that $\phi _{\pi }>1$ to insure a
+unique bounded solution. The corresponding condition for the price level
+rule is $\phi _{p}>0.$
+
+\begin{enumerate}
+\item To see this write $\pi _{t}=\hat{P}_{t}-\hat{P}_{t-1}$. Substituting
+the Taylor rule into the Fisher equation yields%
+\[
+\hat{r}_{t}=\phi _{\pi }\pi _{t}-E_{t}\pi _{t+1}
+\]%
+so that%
+\[
+\pi _{t}=\phi _{\pi }^{-1}E_{t}\pi _{t+1}+\hat{r}_{t}=(\frac{1}{\phi _{\pi }}%
+)^{T}E_{t}\pi _{t+T}+E_{t}\sum_{s=1}^{T}(\frac{1}{\phi _{\pi }})^{s-1}\hat{r}%
+_{t+s-1}
+\]%
+which has a unique boundes solution if $\phi _{\pi }>1$ since then $%
+lim_{T\rightarrow \infty }(\frac{1}{\phi _{\pi }})^{T}E_{t}\pi _{t+T}=0$ if $%
+\pi _{t+T}$ is bounded and we can write%
+\[
+\pi _{t}=E_{t}\sum_{s=1}^{\infty }(\frac{1}{\phi _{\pi }})^{s-1}\hat{r}%
+_{t+s-1}
+\]%
+and similarly you can solve for the price level target rule to yield%
+\[
+\hat{P}_{t}=(\frac{1}{1+\phi _{p}})^{T}E_{t}\hat{P}_{t+T}+E_{t}%
+\sum_{s=1}^{T}(\frac{1}{1+\phi _{p}})^{s-1}\hat{r}_{t+s-1}
+\]%
+which has a unique boundes solution if $\phi _{p}>0$ since then $%
+lim_{T\rightarrow \infty }^{T}(\frac{1}{1+\phi _{p}})^{T}E_{t}\hat{P}_{t+T}=0
+$ if $\hat{P}_{t+T}$ is bounded and we can write%
+\[
+\hat{P}_{t}=E_{t}\sum_{s=1}^{\infty }(\frac{1}{1+\phi _{p}})^{s-1}\hat{r}%
+_{t+s-1}
+\]
+\end{enumerate}
+
+\textbf{Question 2}
+
+Consider a model in which monopolistically competitive firms set nominal
+prices in staggered way, as in Calvo (1983) ,giving rise the New Keynesian
+Phillips curve 
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\beta E_{t}\pi _{t+1}  \label{PHIL}
+\end{equation}%
+where $\kappa >0$ and $0<\beta <1,$ $\pi _{t}$ is inflation and $\hat{Y}_{t}$
+output in percentage deviation from steady state.
+
+a. Explain briefly why current inflation depends on expectations of future
+inflation.
+
+b. Suppose the loss function of the government is%
+\begin{equation}
+L_{t}=-\frac{1}{2}\sum_{t=0}^{\infty }\beta ^{t}\{\pi _{t}^{2}+\lambda (\hat{%
+Y}_{t}-Y^{\ast })^{2}\}  \label{1}
+\end{equation}
+
+Show the first order conditions of the government problem assuming policy is
+set under discretion, that is, that the government maximizes (\ref{1})
+subject to (\ref{PHIL}), taking expectation as given. What is the
+equilibrium inflation rate? What is the "inflation bias"\ and why does this
+problem give rise to it?
+
+A\emph{NSWER}
+
+Under discretion then the government takes $E_{t}\pi _{t+1}=\pi ^{e}$\ as
+given. Hence it solves the static maximization problem
+
+$L=\frac{1}{2}\pi _{t}^{2}+\frac{1}{2}\lambda (\hat{Y}_{t}-Y^{\ast
+})^{2}+\phi _{t}(\pi _{t}-\kappa \hat{Y}_{t}-\beta \pi ^{e})$
+
+FOC
+
+\begin{equation}
+\pi _{t}+\phi _{t}=0  \label{i}
+\end{equation}
+
+\begin{equation}
+\lambda (\hat{Y}_{t}-Y^{\ast })-\kappa \phi _{t}=0  \label{ii}
+\end{equation}
+
+Since this is a is the same in all period, and there are no shock, then $\pi
+_{t}=E\pi _{t+1}=\bar{\pi}.$\ Hence 
+\[
+\mathbf{\bar{\pi}=}\frac{\lambda \kappa }{\kappa ^{2}+\lambda (1-\beta )}%
+\mathbf{Y}^{\ast } 
+\]
+
+This inflation is inefficient since there is very little gain in output.
+
+c. Now suppose there is an aggregate demand side given by 
+\begin{equation}
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (i_{t}-E_{t}\pi _{t+1}-r_{t}^{e})
+\label{3}
+\end{equation}%
+\begin{equation}
+i_{t}\geq 0.  \label{4}
+\end{equation}%
+where $i_{t}$ is the short term nominal interest rate in levels, $\sigma >0$
+and $r_{t}^{e}$ is an exogenous shock process with mean $\bar{r}$. Briefly
+describe -- \emph{but without explicitly deriving} -- the dynamic
+inconsistency problem that may arise due to the zero bound in (\ref{4}) (you
+need not to derive anything here) if there is large enough negative shock, $%
+r_{t}^{e}<0,$ to make the zero bound temporarily binding?
+
+\emph{ANSWER}
+
+If the shock is large enough so that the zero bound is binding, and expected
+to subside, it is optimal to commit to some inflation once the shock is over
+that may be higher than $\bar{\pi}$. At that time, however, the government
+faces different incentives, and in the absence of further shocks will simply
+choose $\bar{\pi}$\ given in part e).
+
+\textbf{Question 3}
+
+Consider the following model
+
+\[
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{%
+r}_{t}^{n}) 
+\]
+
+\[
+\pi _{t}=\kappa \hat{Y}_{t}+u_{t} 
+\]
+
+\[
+\hat{\imath}_{t}=r_{t}^{n}+\phi _{y}\hat{Y}_{t} 
+\]%
+where $\hat{Y}_{t}$ is output, $\pi _{t}$ inflation, $\hat{\imath}_{t}$ the
+nominal interest rate, all in deviation from steady state. The first
+equation is a linearized consumption Euler equation, the second a Phillips
+curve and the last a policy rule. $u_{t}$ and $r_{t}^{n}$ are exogenous
+processes given by%
+\[
+u_{t}=\rho u_{t-1}+\epsilon _{t}^{u} 
+\]
+
+\[
+r_{t}^{n}=\gamma r_{t-1}^{n}+\epsilon _{t}^{r} 
+\]
+
+where $0<\rho <1$ and $0<\gamma <1.$Under what condition on $\phi _{y}$ is
+there a unique bounded rational expectation solution to this model? Does
+this condition have an economic interpretation? Solve for equilibrium
+inflation and output as a function of the shocks.
+
+\emph{ANSWER\TEXTsymbol{\backslash}}
+
+\[
+\hat{Y}_{t}=(\frac{1+\sigma \kappa }{1+\sigma \phi _{y}})E_{t}\hat{Y}_{t+1}+%
+\frac{\sigma \rho }{1+\sigma \phi _{y}}u_{t} 
+\]%
+or for $T\geq 1$
+
+\[
+\hat{Y}_{t}=(\frac{1+\sigma \kappa }{1+\sigma \phi _{y}})^{T}E_{t}\hat{Y}%
+_{t+T}+\frac{\sigma \rho }{1+\sigma \phi _{y}}\sum_{s=0}^{T-1}E_{t}u_{t+s} 
+\]
+
+Hence for a unique bounded solution we need $|\frac{1+\sigma \kappa }{%
+1+\sigma \phi _{y}}|<1$\ in which case we can write%
+\[
+\hat{Y}_{t}=\frac{\sigma \rho }{1+\sigma \phi _{y}}\frac{1}{1-\rho \frac{%
+1+\sigma \kappa }{1+\sigma \phi _{y}}}u_{t}
+\]%
+and inflation is given by $\pi _{t}=\kappa Y_{t}.$\ Note that we could also
+substitute the Phillips curve into the policy rule  to obtain $%
+i_{t}=r_{t}^{n}+\frac{\phi _{y}}{\kappa }\pi _{t}-\frac{1}{\kappa }u_{t}$\
+in which case we see that this is really just a restatement of the Taylor
+principle that policy needs to respond more than one to one to inflation.
+
+\textbf{Problem 4}
+
+Time is discrete. There is a continuum of firms of measure 1 each one
+producing a good of variety $j$ and facing the demand function%
+\[
+y_{t}(j)=(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t} 
+\]%
+where $y_{t}(j)$ is the demand of firms j production, $p_{t}(j)$ its price, $%
+\theta >1,Y_{t}$ the Dixit-Stiglitz aggregate defined by 
+\begin{equation}
+Y_{t}\equiv (\int_{0}^{1}y_{t}(z)^{\frac{\theta -1}{\theta }}dz)^{\frac{%
+\theta }{\theta -1}}  \label{y}
+\end{equation}%
+and $P_{t}$ the Dixit-Stiglitz price index defined by 
+\begin{equation}
+P_{t}\equiv (\int_{0}^{1}p_{t}(z)^{1-\theta }dz)^{\frac{1}{1-\theta }}
+\label{p}
+\end{equation}%
+We assume that firms have the production function%
+\[
+y_{t}(j)=A_{t}h_{t}(j) 
+\]%
+with $0<\alpha <1$
+
+A fraction $\gamma $ of firms set their prices one period in advance (sticky
+prices), a fraction $1-\gamma $ set their prices freely in every period
+(flexible prices) i.e. after date $t$ market conditions are known, taking
+aggregate output and the aggregate price level as given. Each firm hires
+labor $h_{t}(j),$ facing common nominal wage rate $W_{t}$ that it takes as
+given$.$ Firms maximize profits, \textbf{using} the nominal stochastic
+discount factor 
+\[
+Q_{t,t+1}=\beta \frac{Y_{t}}{Y_{t+1}}\frac{P_{t}}{P_{t+1}} 
+\]%
+In equilibrium real wages are given by 
+\[
+\frac{W_{t}}{P_{t}}=\chi Y_{t}^{1+\omega }A_{t}^{-\omega } 
+\]%
+where $\omega ,\chi >0.$ Aggregate nominal spending (demand) is exogenous
+and given by%
+\begin{equation}
+D_{t}\equiv Y_{t}P_{t}  \label{def}
+\end{equation}
+
+\begin{enumerate}
+\item[a.] [20] Write down the first order condition of the optimal choice of
+price $p_{t}(j)$ for a given firm $j$ (i) under the assumption that prices
+are set at time $t$ (ii) under the assumption that the prices are set at
+time $t-1$. Use the assumptions above in order to express these first order
+conditions as relationship between $p_{t}(j),P_{t}$, $Y_{t}$ and $A_{t}.$%
+[They should be of the form
+\end{enumerate}
+
+\begin{equation}
+f(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{flexible}
+\end{equation}%
+\begin{equation}
+E_{t-1}g(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{fixed}
+\end{equation}%
+Hint: Under this pricing assumption you only need to consider the period
+profits for flexible prices, and one period in advance profits for the
+sticky prices]
+
+\begin{enumerate}
+\item[b.] [10] Let $p_{t}^{s}$ be the price charged in period $t$ for the
+sticky-price good and $p_{t}^{f}$ be the price charged for all flexible
+price goods. Using the result from part (a): (i) write a complete system of
+equilibrium conditions to determine $p_{t}^{s},p_{t}^{f},P_{t},$ and $Y_{t},$
+given the exogenous process for productivity, $A_{t},$ and $D_{t}.$[You may
+state the equilibrium in form of equations (\ref{flexible}) and (\ref{fixed}%
+) in case you did not complete (a)] and (ii) define the \textit{natural rate
+of output}.[Hint: Remember from class, and from notes, that to close the
+model you need to use the price index to close the model]
+
+\item[c.] [10] A first order approximation of the system around a steady
+state in which $\frac{P_{t}}{P_{t-1}}=1,$ $Y_{t}=\bar{Y}$ in (b) yields%
+\begin{equation}
+\pi _{t}=\kappa (\hat{Y}_{t}-\hat{Y}_{t}^{n})+E_{t-1}\pi _{t}  \label{AS}
+\end{equation}%
+from the pricing equations for the firms for $\kappa >0\ $where $\hat{Y}%
+_{t}\equiv \frac{Y_{t}-\bar{Y}}{\bar{Y}}$ denotes output in percentage
+deviation from steady state, $\hat{Y}_{t}^{n}$ the natural rate of output
+and $\pi _{t}$ inflation. Suppose that nominal demand follows the exogenous
+process%
+\begin{equation}
+\hat{D}_{t}=\rho \hat{D}_{t-1}+\epsilon _{t}  \label{AD}
+\end{equation}%
+where $\hat{D}_{t}$ is nominal demand, defined in (\ref{def}), in percentage
+deviation from steady state. Linearize equation \ref{def} and use the
+resulting equation, together with (\ref{AS}) and (\ref{AD}) to define an
+approximate equilibrium for $\{\pi _{t},\hat{Y}_{t},\hat{D}_{t}\}.$(i) How
+does a shock to nominal demand affect $E_{t}\hat{Y}_{t+j}?$ (ii) Without
+explicitly deriving the relevant expression (although you may do so) on what
+shocks does the natural rate of output depend upon? iii) How does the
+parameter $\kappa $ depend on the number of flexible prices (you can derive
+this or explain intuitively)?
+
+\textbf{ANSWER\ TO\ A\ SLIGHLTY\ MORE\ COMPLICATED\ VERSION}
+\end{enumerate}
+
+Time is discrete. There is a continuum of firms of measure 1 each one
+producing a good of variety $j$ and facing the demand function%
+\[
+y_{t}(j)=(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t} 
+\]%
+where $y_{t}(j)$ is the demand of firms j production, $p_{t}(j)$ its price, $%
+\theta >1,Y_{t}$ the Dixit-Stiglitz aggregate defined by 
+\begin{equation}
+Y_{t}\equiv (\int_{0}^{1}y_{t}(z)^{\frac{\theta -1}{\theta }}dz)^{\frac{%
+\theta }{\theta -1}}  \label{y}
+\end{equation}%
+and $P_{t}$ the Dixit-Stiglitz price index defined by 
+\begin{equation}
+P_{t}\equiv (\int_{0}^{1}p_{t}(z)^{1-\theta }dz)^{\frac{1}{1-\theta }}
+\label{p}
+\end{equation}%
+We assume that firms have the production function%
+\[
+y_{t}(j)=A_{t}h_{t}(j)^{\alpha } 
+\]%
+with $0<\alpha <1$
+
+A fraction $\gamma $ of firms set their prices one period in advance (sticky
+prices), a fraction $1-\gamma $ set their prices freely in every period
+(flexible prices) i.e. after date $t$ market conditions are known, taking
+aggregate output and the aggregate price level as given. Each firm hires
+labor $h_{t}(j),$ facing common nominal wage rate $W_{t}$ that it takes as
+given$.$ Firms maximize profits, \textbf{using} the nominal stochastic
+discount factor 
+\[
+Q_{t,t+1}=\beta \frac{Y_{t}}{Y_{t+1}}\frac{P_{t}}{P_{t+1}} 
+\]%
+In equilibrium real wages are given by 
+\[
+\frac{W_{t}}{P_{t}}=\chi Y_{t}^{1+\omega }A_{t}^{-\omega } 
+\]%
+where $\omega ,\chi >0.$ Aggregate nominal spending (demand) is exogenous
+and given by%
+\begin{equation}
+D_{t}\equiv Y_{t}P_{t}  \label{def}
+\end{equation}
+
+\begin{enumerate}
+\item[a.] [20] Write down the first order condition of the optimal choice of
+price $p_{t}(j)$ for a given firm $j$ (i) under the assumption that prices
+are set at time $t$ (ii) under the assumption that the prices are set at
+time $t-1$. Use the assumptions above in order to express these first order
+conditions as relationship between $p_{t}(j),P_{t}$, $Y_{t}$ and $A_{t}.$%
+[They should be of the form
+\end{enumerate}
+
+\begin{equation}
+f(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{flexible}
+\end{equation}%
+\begin{equation}
+E_{t-1}g(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{fixed}
+\end{equation}%
+Hint: Under this pricing assumption you only need to consider the period
+profits for flexible prices, and one period in advance profits for the
+sticky prices]
+
+\textbf{ANSWER. }Flexible price firms. Boils down to just period profits.
+Express in terms of prices only by substituting out for $h_{t}(i)$ and $%
+y_{t}(i)$%
+\begin{eqnarray*}
+\max_{p_{t}(i)}[y_{t}(i)p_{t}(i)-W_{t}h_{t}(i)] &=&\max_{p_{t}(i)}[(\frac{%
+p_{t}(i)}{P_{t}})^{-\theta }Y_{t}p_{t}(i)-W_{t}(\frac{y_{t}(i)}{A_{t}}%
+)^{1/\alpha }] \\
+&=&\max_{p_{t}(i)}[(p_{t}(i))^{1-\theta }P_{t}^{\theta }Y_{t}-W_{t}(\frac{(%
+\frac{p_{t}(i)}{P_{t}})^{-\theta }Y_{t}}{A_{t}})^{1/\alpha }]
+\end{eqnarray*}%
+First order condition%
+\[
+(1-\theta )p_{t}(j)^{-\theta }P_{t}^{\theta }Y_{t}+(1/\alpha )\theta W_{t}(%
+\frac{(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t}}{A_{t}})^{\frac{1}{\alpha} -1}%
+\frac{p_{t}(j)^{-\theta -1}P_{t}^{\theta }Y_{t}}{A_{t}}=0 
+\]%
+or%
+\begin{equation}
+(1-\theta )(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t}+\frac{\theta}{\alpha}
+\chi Y_{t}^{1+\omega }A_{t}^{-\omega }(\frac{(\frac{p_{t}(j)}{P_{t}}%
+)^{-\theta }Y_{t}}{A_{t}})^{\frac{1}{\alpha} -1}\frac{(\frac{p_{t}(j)}{P_{t}}%
+)^{-\theta -1}Y_{t}}{A_{t}}=0  \label{flex}
+\end{equation}
+
+Sticky price firms%
+\begin{eqnarray*}
+\max E_{t-1}[Q_{t-1,t}[y_{t}(i)p_{t}(i)-W_{t}h_{t}(i)]] &=&\max
+E_{t-1}Q_{t-1,t}[(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t}p_{t}(i)-W_{t}(%
+\frac{y_{t}(i)}{A_{t}})^{\frac{1}{\alpha} }] \\
+&=&\max E_{t-1}Q_{t-1,t}[(\frac{p_{t}(j)}{P_{t}})^{1-\theta }Y_{t}-W_{t}(%
+\frac{(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t}}{A_{t}})^{\frac{1}{\alpha} }]
+\end{eqnarray*}
+
+Substituting for the discount factor the first order condition is%
+\[
+E_{t-1}Y_{t}^{-1}P_{t}^{-1}[(1-\theta )(\frac{p_{t}(j)}{P_{t}})^{-\theta
+}Y_{t}+\frac{1}{\alpha} \theta \chi Y_{t}^{1+\omega }A_{t}^{-\omega }(\frac{(%
+\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t}}{A_{t}})^{\frac{1}{\alpha} -1}\frac{(%
+\frac{p_{t}(j)}{P_{t}})^{-\theta -1}Y_{t}}{A_{t}}]=0 
+\]
+
+\begin{enumerate}
+\item[b.] [10] Let $p_{t}^{s}$ be the price charged in period $t$ for the
+sticky-price good and $p_{t}^{f}$ be the price charged for all flexible
+price goods. Using the result from part (a): (i) write a complete system of
+equilibrium conditions to determine $p_{t}^{s},p_{t}^{f},P_{t},$ and $Y_{t},$
+given the exogenous process for productivity, $A_{t},$ and $D_{t}.$[You may
+state the equilibrium in form of equations (\ref{flexible}) and (\ref{fixed}%
+) in case you did not complete (a)] and (ii) define the \textit{natural rate
+of output}.
+\end{enumerate}
+
+\textbf{ANSWER. }%
+\[
+f(p^{f},P_{t},Y_{t,}A_{t})=0 
+\]%
+\[
+E_{t-1}g(p_{t}^{s},P_{t},Y_{t,}A_{t})=0 
+\]%
+\[
+Y_{t}P_{t}=D_{t} 
+\]%
+and then using (\ref{p})
+
+\[
+P_{t}^{1-\theta}=\gamma [p_{t}^{s}]^{1-\theta}+(1-\gamma
+)[p_{t}^{f}]^{1-\theta} 
+\]%
+These four equations complete the system of equilibrium conditions to
+determine $p_{t}^{s},p_{t}^{f},P_{t},$ and $Y_{t}$. \newline
+(ii). The natural rate of output is the output if all prices are flexible, $%
+\gamma =1,$ or the $Y_{t}$ that solves (\ref{flexible}) when $p_{t}^{f}=P_{t}
+$. Substituting $p_{t}^{f}=P_{t}$ in (\ref{flexible}), we get the following
+expression for natural rate of output: 
+\begin{equation}
+Y_t^n = \left[\frac{\theta-1}{\theta} \cdot \frac{\alpha}{\chi} \right] ^%
+\frac{\alpha}{1+\alpha \omega} A_t  \label{natural}
+\end{equation}
+
+\begin{enumerate}
+\item[c.] [10] A first order approximation of the system around a steady
+state in which $\frac{P_{t}}{P_{t-1}}=1,$ $Y_{t}=\bar{Y}$ in (b) yields%
+\begin{equation}
+\pi _{t}=\kappa (\hat{Y}_{t}-\hat{Y}_{t}^{n})+E_{t-1}\pi _{t}  \label{AS}
+\end{equation}%
+from the pricing equations for the firms for $\kappa >0\ $where $\hat{Y}%
+_{t}\equiv \frac{Y_{t}-\bar{Y}}{\bar{Y}}$ denotes output in percentage
+deviation from steady state, $\hat{Y}_{t}^{n}$ the natural rate of output
+and $\pi _{t}$ inflation. Suppose that nominal demand follows the exogenous
+process%
+\begin{equation}
+\hat{D}_{t}=\rho \hat{D}_{t-1}+\epsilon _{t}  \label{AD}
+\end{equation}%
+where $\hat{D}_{t}$ is nominal demand, defined in (\ref{def}), in percentage
+deviation from steady state. Linearize equation \ref{def} and use the
+resulting equation, together with (\ref{AS}) and (\ref{AD}) to define an
+approximate equilibrium for $\{\pi _{t},\hat{Y}_{t},\hat{D}_{t}\}.$(i) How
+does a shock to nominal demand affect $E_{t}\hat{Y}_{t+j}?$ (ii) Without
+explicitly deriving the relevant expression (although you may do so) on what
+shocks does the natural rate of output depend upon? iii) How does the
+parameter $\kappa $ depend on the number of flexible prices (you can derive
+this or explain intuitively)?
+\end{enumerate}
+
+\textbf{ANSWER. } We can linearize (\ref{def}) around the steady state to
+get 
+\[
+\hat{D}_{t}=\hat{P}_{t}+\hat{Y}_{t}
+\]%
+This can be rearranged (eliminating terms in $P_{t}$) to get 
+\begin{equation}
+\hat{D}_{t}=\hat{D}_{t-1}+\hat{Y}_{t}-\hat{Y}_{t-1}+\pi _{t}  \label{I}
+\end{equation}%
+An approximate equilibrium is a collection of stochastic processes for $%
+\{\pi _{t},\hat{Y}_{t},\hat{D}_{t}\}$ that solves (\ref{AS}), (\ref{AD}) and
+(\ref{I}). \newline
+$E_{t}Y_{t+j}=0$ for $j\geq 1$ so innovation to nominal demand have no
+output effect, only an effect of inflation. \newline
+The natural rate of output by (\ref{natural}) only depends upon $A_{t}.$%
+\newline
+$\kappa $ increases with the number of flexible prices $(1-\gamma )$.
+
+\textbf{Problem 5 (short answers are sufficient)}
+
+i) Define the "secular stagnation" hypothesis briefly
+
+ii) What caused the recession of 1937 in the United States and how could it
+have been avoided?
+
+iii) In light of the material of the class, how would you have advised the
+Federal Reserve and the US administration to conduct policy in the fall of
+2008?
+
+iv) If you want to increase inflation at the zero lower bound, how would you
+make an inflation program credible? How does that work in the models we
+covered?
+
+\end{document}

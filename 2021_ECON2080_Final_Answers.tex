@@ -1,0 +1,656 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 932
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{amsfonts}
+\usepackage{amsmath}
+
+\setcounter{MaxMatrixCols}{10}
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=932}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, April 20, 2021 20:23:31}
+%TCIDATA{LastRevised=Friday, April 23, 2021 19:55:55}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+
+\begin{document}
+
+
+\textbf{Final, Macroeconomics 2080}
+
+Spring 2021
+
+Return back to gauti\_eggertsson@brown.edu and cosimo\_petracchi@brown.edu
+by 10 am on Wednesday April 21.
+
+\bigskip 
+
+\textbf{Question 1}
+
+This problem modifies the framework we saw in class, by considering wealth
+in the utility function (i.e. people derive direct utility from holding
+wealth). Consider an endowment economy where $Y_{t}$ is output and
+exogenously given. The household utility is given by
+
+\begin{equation*}
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (W_{t}))\xi
+_{t}
+\end{equation*}%
+where $C_{t}$ is real consumption, $W_{t}$ is real wealth and $\xi _{t}$ is
+an exogenous shock. $E_{t}$ is an expectation operator.
+
+For simplicity we assume that the only "real wealth" in this economy is
+one-period risk-free nominal debt, i.e. $W_{t}=\frac{B_{t}}{P_{t}}$ were $%
+B_{t}$ is one period risk-free debt, and $P_{t}$ is the price level so we
+can write
+
+\begin{equation*}
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (\frac{B_{t}%
+}{P_{t}}))\xi _{t}
+\end{equation*}%
+We assume $u(C)$ is increasing and concave (i.e. has negative second
+derivatives). We assume that $\chi _{b}(0)>0$ where $b$ denotes $b=\frac{B}{P%
+}.$ The budget constraint of the representative household is%
+\begin{equation*}
+B_{t}=(1+i_{t-1})B_{t-1}+P_{t}Y_{t}-P_{t}C_{t}-T_{t}
+\end{equation*}%
+where $i_{t}$ is one period risk-free interest on debt and $T_{t}$ is taxes
+and $\hat{Y}_{t}$ is an exogenous endowment. We are assuming a "cashless
+limit" as in Woodford (2003) so that we do not explicitly introduce money
+(if you don't know what a "cashless limit" is, don't worry, it's not
+important to solve the model!). We assume that the government sets policy
+according to an interest rate policy rule%
+\begin{equation*}
+i_{t}=f(\frac{P_{t-1}}{P_{t-2}})
+\end{equation*}
+
+i) Write the first order conditions of the representative household
+maximization problem using a Lagrangian method.
+
+\begin{equation*}
+L_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}\{(u(C_{t})+\chi (\frac{%
+B_{t}}{P_{t}}))\xi _{t}+\phi
+_{t}(B_{t}-(1+i_{t-1})B_{t-1}-P_{t}Y_{t}+P_{t}C_{t}+T_{t})\}
+\end{equation*}
+
+\begin{equation*}
+\frac{\partial L}{\partial C_{t}}=\beta ^{t}u_{c}(C_{t})\xi _{t}+\phi
+_{t}P_{t}=0
+\end{equation*}
+
+\begin{equation*}
+\frac{\partial L}{\partial B_{t}}=\beta ^{t}\chi _{b}(\frac{B_{t}}{P_{t}})%
+\frac{1}{P_{t}}\xi _{t}+\beta ^{t}\phi _{t}-\beta ^{t+1}(1+i_{t})E_{t}\phi
+_{t+1}=0
+\end{equation*}
+
+These can be combined to yield
+
+\begin{equation*}
+u_{c}(C_{t})\frac{1}{P_{t}}\xi _{t}-\beta ^{t}\chi _{b}(\frac{B_{t}}{P_{t}})%
+\frac{1}{P_{t}}\xi _{t}=\beta (1+i_{t})E_{t}u_{c}(C_{t+1})\frac{1}{P_{t+1}}%
+\xi _{t+1}=0
+\end{equation*}
+
+The optimal plan also needs to satisfy a transversality condition (I\ am not
+expecting you to include that here):
+
+\begin{equation*}
+\lim_{T->\infty }E_{t}\beta ^{T}E_{t}u_{c}(C_{T})\frac{B_{T}}{P_{T}}\xi _{T}
+\end{equation*}
+
+ii) Define a\textit{n equilibrium} in the model assuming that the government
+issues no debt and that there is no government spending and $T_{t}=0$ at all
+times so that $Y_{t}=C_{t}$. [Hint 1:\ as this is a representative agent
+economy, in equilibrium this means that $B_{t}=0.$ Recall that $\chi
+_{b}(0)>0).]$ [Hint 2: All I\ am asking for is the list of the endogenous
+variables to be determined, given the exogenous processes, as well as the
+constraint that need to be satisfied. You do not need to characterize the
+equilibrium beyond that].
+
+In equilibrium then $Y_{t}=C_{t}$ and $B_{t}=0.$ We can thus write:%
+\begin{equation}
+u_{c}(Y_{t})-\chi _{b}(0)=\beta (1+i_{t})E_{t}u_{c}(Y_{t+1})\Pi _{t+1}^{-1}%
+\frac{\xi _{t+1}}{\xi _{t}}=0  \label{euler}
+\end{equation}
+
+and the policy rule as%
+\begin{equation}
+i_{t}=f(\Pi _{t-1})  \label{Taylor}
+\end{equation}
+
+Since $B_{t}=0$ the transversality conditions is alwasys satisfied. An
+equilbrium is defined a set of stochastic processes for $\{\Pi _{t},i_{t}\}$
+that satisfy (\ref{euler}) and (\ref{Taylor}), given exogenous processes $%
+\{Y_{t},\xi _{t}\}$ and an initial condition $\Pi _{t-1}.$
+
+iii) Define the steady state (or a constant solution) of this economy in
+which $Y_{t}=\bar{Y}$ and $\xi _{t}=\bar{\xi}$ and by assuming that the
+policy rule is consistent with steady state gross inflation of $\frac{P_{t}}{%
+P_{t-1}}=1.$ What is the steady state?
+
+\begin{equation*}
+\bar{\imath}=f(\bar{\Pi})
+\end{equation*}
+
+\begin{equation*}
+1+\bar{\imath}=\beta ^{-1}\frac{u(\bar{Y})-\bar{\chi}_{b}}{u(\bar{Y})}
+\end{equation*}
+
+\textbf{Question 2}
+
+The log linearization of the consumption Euler equation from last question,
+together with the resource constraint stipulating that $C_{t}=Y_{t}$ yields
+
+\begin{equation}
+\hat{Y}_{t}=\delta E_{t}\hat{Y}_{t+1}-\sigma \delta (\hat{\imath}%
+_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})  \label{is}
+\end{equation}
+
+where $\delta \equiv \frac{\bar{u}_{c}-\bar{\chi}_{b}}{\bar{\chi}_{b}}%
+,\sigma \equiv -\frac{\bar{u}_{cc}Y}{\bar{u}_{c}},$ $r_{t}^{e}\equiv E_{t}%
+\hat{\xi}_{t+1}-\hat{\xi}_{t}$ where bar denotes that the function are
+evaluated at steady state and
+
+\begin{equation*}
+\hat{\imath}_{t}=\phi _{\pi }\pi _{t-1}
+\end{equation*}
+
+where $\phi _{\pi }\equiv f^{\prime }/(1+f)>1$
+
+i) Solve for $\pi _{t}$ as a function of the current and future expected
+values of $\hat{Y}_{t}$ and $r_{t}^{e}.$ Under what condition on $\phi _{\pi
+}$ is there a unique bounded solution?
+
+\begin{equation*}
+\hat{Y}_{t}=\delta E_{t}\hat{Y}_{t+1}-\sigma \delta \phi _{\pi }\pi
+_{t-1}+\sigma \delta E_{t}\pi _{t+1}+\sigma \delta \hat{r}_{t}^{e}
+\end{equation*}
+
+or
+
+\begin{equation*}
+\pi _{t-1}=\frac{\sigma ^{-1}}{\phi _{\pi }}E_{t}\hat{Y}_{t+1}-\frac{\sigma
+^{-1}\delta ^{-1}}{\phi _{\pi }}Y_{t}+\frac{1}{\phi _{\pi }}E_{t}\pi _{t+1}+%
+\frac{1}{\phi _{\pi }}r_{t}^{e}
+\end{equation*}
+
+or
+
+$E_{t}\pi _{t+1}=\frac{\sigma ^{-1}}{\phi _{\pi }}E_{t}\hat{Y}_{t+3}-\frac{%
+\sigma ^{-1}\delta ^{-1}}{\phi _{\pi }}Y_{t+2}+\frac{1}{\phi _{\pi }}%
+E_{t}\pi _{t+3}+\frac{1}{\phi _{\pi }}r_{t+2}^{e}$
+
+Substitute this into the last equation to obtain
+
+\begin{equation*}
+\pi _{t-1}=\frac{\sigma ^{-1}}{\phi _{\pi }}E_{t}\hat{Y}_{t+1}-\frac{\sigma
+^{-1}\delta ^{-1}}{\phi _{\pi }}Y_{t}+\frac{1}{\phi _{\pi }}\{\frac{\sigma
+^{-1}}{\phi _{\pi }}E_{t}\hat{Y}_{t+3}-\frac{\sigma ^{-1}\delta ^{-1}}{\phi
+_{\pi }}Y_{t+2}+\frac{1}{\phi _{\pi }}E_{t}\pi _{t+3}+\frac{1}{\phi _{\pi }}%
+r_{t+2}^{e}\}+\frac{1}{\phi _{\pi }}r_{t}^{e}=\frac{\sigma ^{-1}}{\phi _{\pi
+}}E_{t}\hat{Y}_{t+1}-\frac{\sigma ^{-1}\delta ^{-1}}{\phi _{\pi }}Y_{t}+%
+\frac{1}{\phi _{\pi }}\{\frac{\sigma ^{-1}}{\phi _{\pi }}E_{t}\hat{Y}_{t+3}-%
+\frac{\sigma ^{-1}\delta ^{-1}}{\phi _{\pi }}Y_{t+1}\}+\frac{1}{\phi _{\pi }}%
+r_{t}^{e}+(\frac{1}{\phi _{\pi }})^{2}r_{t+2}^{e}+(\frac{1}{\phi _{\pi }}%
+)^{2}E_{t}\pi _{t+3}
+\end{equation*}
+
+repeat this to obtain
+
+\begin{equation}
+\pi _{t-1}=\frac{\sigma ^{-1}}{\phi _{\pi }}\dsum\limits_{i=0}(\frac{1}{\phi
+_{\pi }})^{i}E_{t}\hat{Y}_{t+1+2i}-\frac{\sigma ^{-1}\delta ^{-1}}{\phi
+_{\pi }}\dsum\limits_{i=0}(\frac{1}{\phi _{\pi }})^{i}E_{t}\hat{Y}_{t+2i}+%
+\frac{1}{\phi _{\pi }}\dsum\limits_{i=0}(\frac{1}{\phi _{\pi }}%
+)^{i}E_{t}r_{t+2i}^{e}  \label{pi(-1)}
+\end{equation}
+
+ii) Consider the following process for $\hat{r}_{t}^{e}$ and $\hat{Y}_{t}$
+
+\begin{equation}
+\hat{r}_{t}^{e}=\rho \hat{r}_{t-1}^{e}+v_{t}  \label{1}
+\end{equation}
+
+\begin{equation}
+\hat{Y}_{t}=\gamma \hat{Y}_{t-1}+\epsilon _{t}  \label{2}
+\end{equation}
+
+where $\epsilon _{t}$ and $v_{t}$ are iid with a mean zero. What is the
+impulse response for $\pi _{t}$ to $v_{t}$ and $\epsilon _{t}$?
+
+\bigskip 
+
+These processes imply that
+
+\begin{equation*}
+E_{t}\hat{r}_{t+j}=\rho ^{j}r_{t}^{e}
+\end{equation*}
+
+\begin{equation*}
+E_{t}\hat{Y}_{t+j}=\gamma ^{j}\hat{Y}_{t}
+\end{equation*}
+
+Substituting this into (\ref{pi(-1)}) we obtain%
+\begin{eqnarray*}
+\pi _{t-1} &=&-\sigma ^{-1}\frac{\rho }{\phi _{\pi }-\rho ^{2}}\{\frac{%
+1-\delta \rho }{\delta }\}Y_{t}+\frac{\rho }{\phi _{\pi }-\rho ^{2}}r_{t}^{e}
+\\
+&& \\
+&&
+\end{eqnarray*}
+
+or%
+\begin{eqnarray*}
+\pi _{t} &=&-\sigma ^{-1}\frac{\rho }{\phi _{\pi }-\rho ^{2}}\{\frac{%
+1-\delta \rho }{\delta }\}E_{t}Y_{t+1}+\frac{\rho }{\phi _{\pi }-\rho ^{2}}%
+E_{t}r_{t+1}^{e} \\
+&=&-\sigma ^{-1}\frac{\rho ^{2}}{\phi _{\pi }-\rho ^{2}}\{\frac{1-\delta
+\rho }{\delta }\}Y_{t}+\frac{\rho ^{2}}{\phi _{\pi }-\rho ^{2}}r_{t}^{e}
+\end{eqnarray*}
+
+iii) Now suppose that instead of output being exogenous as in (\ref{2}),
+then output is endogenous as in chapter 11, i.e:
+
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}  \label{PC}
+\end{equation}
+
+where $\kappa >0$ is a co-efficient.
+
+a) How does the interpretation of the IS equation (\ref{is}) change when
+output is endogenous, i.e. when we replace (\ref{2}) with (\ref{PC})
+
+Answer: Now this equation does not only determine prices, but also output.
+
+b) Please give and economic interpretation of (\ref{PC}), which was popular
+in the 1960's and 1970's in the economic literature.
+
+Classic Phillips curve, as inflation increased, so does output.
+
+c) In light of what evidence did the profession abandon this specification?
+
+Rise in both inflation and unemployment lead people to consider expectation
+augmented Phillips curves, whereby the inflation output tradoff can be
+shifted via variatiatins in inflation expectations 
+
+d) Answer part ii) using this specification
+
+Substituting we obtain
+
+\begin{equation}
+\kappa \pi _{t}=\delta \kappa E_{t}\pi _{t+1}-\sigma \delta (\phi _{\pi }\pi
+_{t-1}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})
+\end{equation}
+
+or
+
+\begin{equation*}
+E_{t}\pi _{t+1}=\frac{\kappa }{\delta (\kappa +\sigma )}\pi _{t}+\frac{\phi
+_{\pi }\sigma }{\kappa +\sigma }\pi _{t-1}-\frac{\sigma }{\kappa +\sigma }%
+\hat{r}_{t}^{e}
+\end{equation*}
+
+giving
+
+\begin{equation*}
+\left[ 
+\begin{array}{c}
+E_{t}\pi _{t+1} \\ 
+\pi _{t}%
+\end{array}%
+\right] =\left[ 
+\begin{array}{cc}
+\frac{\kappa }{\delta (\kappa +\sigma )} & \frac{\phi _{\pi }\sigma }{\kappa
++\sigma } \\ 
+1 & 0%
+\end{array}%
+\right] \left[ 
+\begin{array}{c}
+\pi _{t} \\ 
+\pi _{t-1}%
+\end{array}%
+\right] -\left[ 
+\begin{array}{c}
+\frac{\sigma }{\kappa +\sigma } \\ 
+0%
+\end{array}%
+\right] r_{t}^{e}
+\end{equation*}
+
+For a unique bounded solution we need one eigenvalue of $\left[ 
+\begin{array}{cc}
+\frac{\kappa }{\delta (\kappa +\sigma )} & \frac{\phi _{\pi }\sigma }{\kappa
++\sigma } \\ 
+1 & 0%
+\end{array}%
+\right] $ outside of the unit circle an one inside of it. The eigenvalue
+solve the characteristic equation
+
+\begin{equation*}
+L(\lambda )=(\frac{\kappa }{\delta (\kappa +\sigma )}-\lambda )(-\lambda )-%
+\frac{\phi _{\pi }\sigma }{\kappa +\sigma }=\lambda ^{2}-\frac{\kappa }{%
+\delta (\kappa +\sigma )}\lambda -\frac{\phi _{\pi }\sigma }{\kappa +\sigma }%
+=0
+\end{equation*}
+
+We have
+
+$L(\lambda =0)=-\frac{\phi _{\pi }\sigma }{\kappa +\sigma }<0$ since $\phi
+_{\pi }>1$
+
+Hence there are two cases in which the condition for a unique bounded
+solution is satisifed
+
+Case I
+
+If L($\lambda =-1)>0$ and $L(\lambda =1)<0$ then we know one root is less
+than 1 in absalute value and one greater than one.
+
+Similarly if
+
+Case II
+
+$L(\lambda =-1)<0$ and $L(\lambda =-1)>1$
+
+Case I
+
+$L(\lambda =-1)=1+\frac{\kappa }{\delta (\kappa +\sigma )}-\frac{\phi _{\pi
+}\sigma }{\kappa +\sigma }>0$ if $\phi _{\pi }<1+\sigma ^{-1}+\sigma ^{-1}%
+\frac{\kappa }{\delta }+\sigma ^{-1}\kappa $
+
+$L(\lambda =1)=1-\frac{\kappa }{\delta (\kappa +\sigma )}-\frac{\phi _{\pi
+}\sigma }{\kappa +\sigma }<0$ if $\phi _{\pi }>1-\sigma ^{-1}\kappa (\frac{%
+1-\delta }{\delta })$
+
+Hence there is a unique bounded solution if
+
+$1-\sigma ^{-1}\kappa (\frac{1-\delta }{\delta })<\phi _{\pi }<1+\sigma
+^{-1}+\sigma ^{-1}\kappa (\frac{1+\delta }{\delta })$
+
+Case II
+
+L($\lambda =-1)=1+\frac{\kappa }{\delta (\kappa +\sigma )}-\frac{\phi _{\pi
+}\sigma }{\kappa +\sigma }<0$ if $\phi _{\pi }>\sigma ^{-1}\kappa \frac{%
+1+\delta }{\delta }$
+
+L($\lambda =1)=1-\frac{\kappa }{\delta (\kappa +\sigma )}-\frac{\phi _{\pi
+}\sigma }{\kappa +\sigma }>0$ if $\phi _{\pi }<1-\sigma ^{-1}\kappa (\frac{%
+1-\delta }{\delta })$
+
+Hence for a unique bounded solution we need
+
+$\sigma ^{-1}\kappa \frac{1+\delta }{\delta }<\phi _{\pi }<1-\sigma
+^{-1}\kappa (\frac{1-\delta }{\delta })$
+
+Note that this can only be satisfied under the assumption that
+
+$\frac{1}{2}>\sigma ^{-1}\delta ^{-1}\kappa $
+
+To summarize: 
+
+The system has a unique bounded solution if 
+
+$1-\sigma ^{-1}\kappa (\frac{1-\delta }{\delta })<\phi _{\pi }<1+\sigma
+^{-1}+\sigma ^{-1}\kappa (\frac{1+\delta }{\delta })$
+
+or 
+
+$\sigma ^{-1}\kappa \frac{1+\delta }{\delta }<\phi _{\pi }<1-\sigma
+^{-1}\kappa (\frac{1-\delta }{\delta })$ if $\frac{1}{2}>\sigma ^{-1}\delta
+^{-1}\kappa $
+
+Form of solution:
+
+\begin{equation*}
+E_{t}\pi _{t+1}=\frac{\kappa }{\delta (\kappa +\sigma )}\pi _{t}+\frac{\phi
+_{\pi }\sigma }{\kappa +\sigma }\pi _{t-1}-\frac{\sigma }{\kappa +\sigma }%
+\hat{r}_{t}^{e}
+\end{equation*}
+
+The solution takes the form
+
+\begin{equation*}
+\pi _{t}=\pi ^{\pi }\pi _{t-1}+\pi ^{r}r_{t}^{e}
+\end{equation*}
+
+\begin{equation*}
+E_{t}\pi _{t+1}=\pi ^{\pi }\pi _{t}+\pi ^{r}E_{t}r_{t+1}^{e}=\pi ^{\pi }\pi
+_{t}+\pi ^{r}\rho r_{t}^{e}=(\pi ^{\pi })^{2}\pi _{t-1}+\pi ^{\pi }\pi
+^{r}r_{t}^{e}+\pi ^{r}\rho r_{t}^{e}
+\end{equation*}
+
+Substituting this we get%
+\begin{equation*}
+(\pi ^{\pi })^{2}\pi _{t-1}+\pi ^{\pi }\pi ^{r}r_{t}^{e}+\pi ^{r}\rho
+r_{t}^{e}=\frac{\kappa }{\delta (\kappa +\sigma )}\pi ^{\pi }\pi _{t-1}+%
+\frac{\kappa }{\delta (\kappa +\sigma )}\pi ^{r}r_{t}^{e}+\frac{\phi _{\pi
+}\sigma }{\kappa +\sigma }\pi _{t-1}-\frac{\sigma }{\kappa +\sigma }\hat{r}%
+_{t}^{e}
+\end{equation*}
+
+Matching coefficient we get
+
+\begin{equation*}
+(\pi ^{\pi })^{2}-\frac{\kappa }{\delta (\kappa +\sigma )}\pi ^{\pi }-\frac{%
+\phi _{\pi }\sigma }{\kappa +\sigma }=0
+\end{equation*}
+which you see is simply the characteristic equation
+
+or using the standard solution for a quadric equation (i.e. the root of $%
+ax^{2}+bx+c$ are $x=\frac{-b\pm \sqrt{b^{2}-4ac}}{2a}$).   
+\begin{equation*}
+\pi _{1}^{\pi }=\frac{\frac{\kappa }{\delta (\kappa +\sigma )}+\sqrt{(\frac{%
+\kappa }{\delta (\kappa +\sigma )})^{2}+4\frac{\phi _{\pi }\sigma }{\kappa
++\sigma }}}{2}
+\end{equation*}
+and 
+\begin{equation*}
+\pi _{2}^{\pi }=\frac{\frac{\kappa }{\delta (\kappa +\sigma )}-\sqrt{(\frac{%
+\kappa }{\delta (\kappa +\sigma )})^{2}+4\frac{\phi _{\pi }\sigma }{\kappa
++\sigma }}}{2}
+\end{equation*}
+
+Note that for case I then $\pi _{1}^{\pi }>1$ and $-1<\pi _{2}^{\pi }<1$
+while for case II then $0<\pi _{1}^{\pi }<1$ and $\pi _{2}^{2}<-1$
+
+Furthermore we obtain that 
+\begin{equation}
+\pi ^{r}=\frac{-\frac{\sigma }{\kappa +\sigma }}{\pi ^{\pi }+\rho -\frac{%
+\kappa }{\delta (\kappa +\sigma )}}  \label{pir}
+\end{equation}
+
+The unique bounded solution is thus
+
+\begin{equation*}
+\pi _{t}=\pi ^{\pi }\pi _{t-1}+\pi ^{r}r_{t}^{e}
+\end{equation*}
+
+where $\pi ^{\pi }$ is given by the $\pi _{1}^{\pi }$ or $\pi _{2}^{\pi }$
+depending the assumed value of $\phi _{\pi }$ where $\pi ^{r}$ is given by (%
+\ref{pir}).
+
+\textbf{Question 3}
+
+Let us now consider extend the model to consider government spending.
+Government spending enters additively separately in the utility of the
+household and is financed via lump sum taxation. Then equation (\ref{is}) is
+replaced with%
+\begin{equation}
+\hat{Y}_{t}-\hat{G}_{t}=\delta E_{t}\hat{Y}_{t+1}-\delta \hat{G}%
+_{t+1}-\sigma \delta (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})
+\label{is2}
+\end{equation}
+
+Let assume that the aggregate supply side is unchanged and given by (\ref{PC}%
+) but we now also add a shock so that%
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\omega _{t}  \label{as2}
+\end{equation}
+
+where $\omega _{t}$ is mean zero iid shock.
+
+Suppose that monetary policy is given by
+
+\begin{equation*}
+\hat{\imath}_{t}=\max (i^{elb},r_{t}^{e}+\phi _{\pi }\pi _{t})
+\end{equation*}
+
+where $i^{elb}$ is the effective lower bound on the nominal interest rate
+and $\phi _{\pi }>1$
+
+a) Let us assume that at time $t=0$ there is a shock $\hat{r}_{t}^{e}=\hat{r}%
+_{L}^{e}<0$ that reverts back to steady state, i.e. $\hat{r}_{t}^{e}=0$ at
+time 1. For what value of $\hat{r}_{L}^{e}$ is the effective lower bound
+binding? (Hint: To solve for an equilibrium, start by solving the model from
+period 1 onwards when the ELB\ is not binding. You can show find that from $%
+t>0$ then $\pi _{t}=\hat{Y}_{t}=0.$ Plugging this solution into (\ref{is2})
+and (\ref{as2}) to solve for the equilibrium in period 0, assuming either
+the ZLB\ is binding or not). 
+
+Answer:
+
+At time t\TEXTsymbol{>}0 then $\pi _{t}=\hat{Y}_{t}=0$
+
+At time 0 if ZLB\ not binding we have
+
+$\hat{Y}_{0}=\hat{G}_{0}-\sigma \delta \phi _{\pi }\pi _{0}$
+
+and 
+
+$\pi _{0}=\kappa \hat{Y}_{0}$
+
+or
+
+\begin{equation}
+\hat{Y}_{0}=\frac{1}{1+\sigma \delta \phi _{\pi }}\hat{G}_{0}  \label{no-elb}
+\end{equation}
+
+and 
+\begin{equation*}
+i_{0}=\hat{r}_{0}^{e}+\phi _{\pi }\pi _{0}
+\end{equation*}%
+Hence, if $\hat{G}_{0}=0$ then the ELB is binding if $r_{L}^{e}<i^{elb}.$
+
+\bigskip 
+
+If $r_{L}^{e}<i^{elb}$ then the ELB is binding and the solution is
+
+\begin{equation}
+\hat{Y}_{0}=\hat{G}_{0}-\sigma \delta i^{elb}+\sigma \delta \hat{r}_{L}^{e}
+\label{elb}
+\end{equation}
+
+b) What is the effect on output of an increase in $\hat{G}_{0}$ assuming
+that $\hat{G}_{t}=0$ for $t\geq 1$? How does the result depend on if the
+ELB\ is binding?
+
+Using the expression above then
+
+$\frac{\partial \hat{Y}_{0}}{\partial G_{0}}=\frac{1}{1+\sigma \delta \phi
+_{\pi }}$ if the elb is not binding and
+
+$\frac{\partial \hat{Y}_{0}}{\partial G_{0}}=1$ if the elb is binding 
+
+c) What is the effect on output of an increase in $\omega _{0}$ assuming $%
+\omega _{t}=0$ for all $t>0.$ How about if there is a permanent increase in $%
+\omega _{t}?$ Is there an economic interpretation for your result?
+
+Consider first the temporary shocks.
+
+With no ELB then
+
+$\hat{Y}_{0}=\hat{G}_{0}-\sigma \delta \phi _{\pi }\pi _{0}=\hat{G}%
+_{0}-\sigma \delta \phi _{\pi }\kappa \hat{Y}_{0}-\sigma \delta \phi _{\pi
+}\omega _{0}$
+
+or
+
+$\hat{Y}_{0}=\frac{1}{1+\sigma \delta \phi _{\pi }\kappa }\hat{G}_{0}-\frac{%
+\sigma \delta \phi _{\pi }}{1+\sigma \delta \phi _{\pi }\kappa }\omega _{0}$
+
+so the shock has a negative effect.
+
+Now consider ZLB. Then
+
+$\hat{Y}_{0}=\hat{G}_{0}-\sigma \delta i^{elb}+\sigma \delta \hat{r}_{L}^{e}$
+
+and 
+
+$\pi _{0}=\kappa \hat{G}_{0}-\kappa \sigma \delta i^{elb}+\kappa \sigma
+\delta \hat{r}_{L}^{e}+\omega _{0}$
+
+so the shock only has an effect on inflation, but no effect on output. 
+
+Consider now a permament shock.
+
+In period $t\geq 1$. Output is given by
+
+$\hat{Y}_{t}=-\frac{\sigma \delta (\phi _{\pi }-1)}{1-\delta +\sigma \delta
+\kappa (\phi _{\pi }-1)}\omega $
+
+and inflation by 
+
+$\pi _{t}=-\frac{\kappa \sigma \delta (\phi _{\pi }-1)}{1-\delta +\sigma
+\delta \kappa (\phi _{\pi }-1)}\omega +\omega =\omega \{1-\frac{\kappa
+\sigma \delta (\phi _{\pi }-1)}{1-\delta +\sigma \delta \kappa (\phi _{\pi
+}-1)}\}=\frac{1-\delta }{1-\delta +\sigma \delta \kappa (\phi _{\pi }-1)}%
+\omega $
+
+Consider now output in period 0 when the ZLB is binding and when it is now.
+
+If ZLB not binding then again
+
+$\hat{Y}_{0}=-\frac{\sigma \delta (\phi _{\pi }-1)}{1-\delta +\sigma \delta
+\kappa (\phi _{\pi }-1)}\omega $
+
+If ZLB\ binding then
+
+\begin{eqnarray}
+\hat{Y}_{0} &=&-\delta \frac{\sigma \delta (\phi _{\pi }-1)}{1-\delta
++\sigma \delta \kappa (\phi _{\pi }-1)}\omega +\sigma \delta \frac{1-\delta 
+}{1-\delta +\sigma \delta \kappa (\phi _{\pi }-1)}\omega +\sigma \delta (%
+\hat{r}_{0}^{e}-i^{elb}) \\
+&=&\sigma \delta \frac{1-\delta -\delta (\phi _{\pi }-1)}{1-\delta +\sigma
+\delta \kappa (\phi _{\pi }-1)}\omega +\sigma \delta (\hat{r}%
+_{0}^{e}-i^{elb})
+\end{eqnarray}
+
+Thus the a permanent cost push shock increases output if 
+
+\begin{equation*}
+\frac{1}{\delta }>\phi _{\pi }
+\end{equation*}
+
+The logic is the same as in the paradox of toil. 
+
+\end{document}

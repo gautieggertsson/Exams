@@ -1,0 +1,486 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, April 23, 2019 11:58:44}
+%TCIDATA{LastRevised=Friday, April 16, 2021 17:38:43}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Final Exam, Advanced Macro, 1225, 2019
+
+Please turn in on Monday 29th, in my mailbox
+
+Gauti B. Eggertsson, Brown University
+
+I\ ask you to work independently on this.
+
+Most of the answer can be inferred by careful read of the notes
+
+You can pick three of the five problems and get full credit. Having said
+that, you will of course get extra credit by solving them all, with the best
+solution getting the highest weight!
+
+\bigskip
+
+\textbf{Question 1}
+
+Consider the following approximate economy. There is a Fisher equation 
+\[
+\hat{r}_{t}=\hat{\imath}_{t}-(E_{t}\hat{P}_{t+1}-\hat{P}_{t}) 
+\]%
+that says that real interest rate, the \emph{exogenous sequence} $\{\hat{r}%
+_{t}\},$ is equal to the nominal interest rate, $\hat{\imath}_{t},$ minus
+expected inflation (all expressed as percentage deviation from steady
+state). The policy rule is either a price level rule $\hat{\imath}_{t}=\phi
+_{p}\hat{P}_{t}$ or a Taylor rule $\hat{\imath}_{t}=\phi _{\pi }(\hat{P}_{t}-%
+\hat{P}_{t-1}).$ What is the "Taylor principle" (i.e. the value of $\phi
+_{\pi }$ that ensures a unique bounded solution for the price level), and
+what is the corresponding principle for the price level rule? In answering
+this question, please combine the policy rule with the Fischer equation and
+establish the condition for a unique bounded solution.
+
+\textbf{Question 2}
+
+Consider a model in which monopolistically competitive firms set nominal
+prices in staggered way, as in Calvo (1983) ,giving rise the New Keynesian
+Phillips curve 
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\beta E_{t}\pi _{t+1}  \label{PHIL}
+\end{equation}%
+where $\kappa >0$ and $0<\beta <1,$ $\pi _{t}$ is inflation and $\hat{Y}_{t}$
+output in percentage deviation from steady state.
+
+a. Explain briefly why current inflation depends on expectations of future
+inflation.
+
+b. Suppose the loss function of the government is%
+\begin{equation}
+L_{t}=-\frac{1}{2}\sum_{t=0}^{\infty }\beta ^{t}\{\pi _{t}^{2}+\lambda (\hat{%
+Y}_{t}-Y^{\ast })^{2}\}  \label{1}
+\end{equation}
+
+Show the first order conditions of the government problem assuming policy is
+set under discretion, that is, that the government maximizes (\ref{1})
+subject to (\ref{PHIL}), taking expectation as given. What is the
+equilibrium inflation rate? What is the "inflation bias"\ and why does this
+problem give rise to it?
+
+c. Now suppose there is an aggregate demand side given by 
+\begin{equation}
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (i_{t}-E_{t}\pi _{t+1}-r_{t}^{e})
+\label{3}
+\end{equation}%
+\begin{equation}
+i_{t}\geq 0.  \label{4}
+\end{equation}%
+where $i_{t}$ is the short term nominal interest rate in levels, $\sigma >0$
+and $r_{t}^{e}$ is an exogenous shock process with mean $\bar{r}$. Briefly
+describe -- \emph{but without explicitly deriving} -- the dynamic
+inconsistency problem that may arise due to the zero bound in (\ref{4}) (you
+need not to derive anything here) if there is large enough negative shock, $%
+r_{t}^{e}<0,$ to make the zero bound temporarily binding?
+
+\textbf{Question 3}
+
+Consider the following model
+
+\[
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{%
+r}_{t}^{n}) 
+\]
+
+\[
+\pi _{t}=\kappa \hat{Y}_{t}+u_{t} 
+\]
+
+\[
+\hat{\imath}_{t}=r_{t}^{n}+\phi _{y}\hat{Y}_{t} 
+\]%
+where $\hat{Y}_{t}$ is output, $\pi _{t}$ inflation, $\hat{\imath}_{t}$ the
+nominal interest rate, all in deviation from steady state. The first
+equation is a linearized consumption Euler equation, the second a Phillips
+curve and the last a policy rule. $u_{t}$ and $r_{t}^{n}$ are exogenous
+processes given by%
+\[
+u_{t}=\rho u_{t-1}+\epsilon _{t}^{u} 
+\]
+
+\[
+r_{t}^{n}=\gamma r_{t-1}^{n}+\epsilon _{t}^{r} 
+\]
+
+where $0<\rho <1$ and $0<\gamma <1.$Under what condition on $\phi _{y}$ is
+there a unique bounded rational expectation solution to this model? Does
+this condition have an economic interpretation? Solve for equilibrium
+inflation and output as a function of the shocks.
+
+\textbf{Problem 4}
+
+Time is discrete. There is a continuum of firms of measure 1 each one
+producing a good of variety $j$ and facing the demand function%
+\[
+y_{t}(j)=(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t} 
+\]%
+where $y_{t}(j)$ is the demand of firms j production, $p_{t}(j)$ its price, $%
+\theta >1,Y_{t}$ the Dixit-Stiglitz aggregate defined by 
+\begin{equation}
+Y_{t}\equiv (\int_{0}^{1}y_{t}(z)^{\frac{\theta -1}{\theta }}dz)^{\frac{%
+\theta }{\theta -1}}  \label{y}
+\end{equation}%
+and $P_{t}$ the Dixit-Stiglitz price index defined by 
+\begin{equation}
+P_{t}\equiv (\int_{0}^{1}p_{t}(z)^{1-\theta }dz)^{\frac{1}{1-\theta }}
+\label{p}
+\end{equation}%
+We assume that firms have the production function%
+\[
+y_{t}(j)=A_{t}h_{t}(j) 
+\]%
+with $0<\alpha <1$
+
+A fraction $\gamma $ of firms set their prices one period in advance (sticky
+prices), a fraction $1-\gamma $ set their prices freely in every period
+(flexible prices) i.e. after date $t$ market conditions are known, taking
+aggregate output and the aggregate price level as given. Each firm hires
+labor $h_{t}(j),$ facing common nominal wage rate $W_{t}$ that it takes as
+given$.$ Firms maximize profits, \textbf{using} the nominal stochastic
+discount factor 
+\[
+Q_{t,t+1}=\beta \frac{Y_{t}}{Y_{t+1}}\frac{P_{t}}{P_{t+1}} 
+\]%
+In equilibrium real wages are given by 
+\[
+\frac{W_{t}}{P_{t}}=\chi Y_{t}^{1+\omega }A_{t}^{-\omega } 
+\]%
+where $\omega ,\chi >0.$ Aggregate nominal spending (demand) is exogenous
+and given by%
+\begin{equation}
+D_{t}\equiv Y_{t}P_{t}  \label{def}
+\end{equation}
+
+\begin{enumerate}
+\item[a.] [20] Write down the first order condition of the optimal choice of
+price $p_{t}(j)$ for a given firm $j$ (i) under the assumption that prices
+are set at time $t$ (ii) under the assumption that the prices are set at
+time $t-1$. Use the assumptions above in order to express these first order
+conditions as relationship between $p_{t}(j),P_{t}$, $Y_{t}$ and $A_{t}.$%
+[They should be of the form
+\end{enumerate}
+
+\begin{equation}
+f(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{flexible}
+\end{equation}%
+\begin{equation}
+E_{t-1}g(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{fixed}
+\end{equation}%
+Hint: Under this pricing assumption you only need to consider the period
+profits for flexible prices, and one period in advance profits for the
+sticky prices]
+
+\begin{enumerate}
+\item[b.] [10] Let $p_{t}^{s}$ be the price charged in period $t$ for the
+sticky-price good and $p_{t}^{f}$ be the price charged for all flexible
+price goods. Using the result from part (a): (i) write a complete system of
+equilibrium conditions to determine $p_{t}^{s},p_{t}^{f},P_{t},$ and $Y_{t},$
+given the exogenous process for productivity, $A_{t},$ and $D_{t}.$[You may
+state the equilibrium in form of equations (\ref{flexible}) and (\ref{fixed}%
+) in case you did not complete (a)] and (ii) define the \textit{natural rate
+of output}.[Hint: Remember from class, and from notes, that to close the
+model you need to use the price index to close the model]
+
+\item[c.] [10] A first order approximation of the system around a steady
+state in which $\frac{P_{t}}{P_{t-1}}=1,$ $Y_{t}=\bar{Y}$ in (b) yields%
+\begin{equation}
+\pi _{t}=\kappa (\hat{Y}_{t}-\hat{Y}_{t}^{n})+E_{t-1}\pi _{t}  \label{AS}
+\end{equation}%
+from the pricing equations for the firms for $\kappa >0\ $where $\hat{Y}%
+_{t}\equiv \frac{Y_{t}-\bar{Y}}{\bar{Y}}$ denotes output in percentage
+deviation from steady state, $\hat{Y}_{t}^{n}$ the natural rate of output
+and $\pi _{t}$ inflation. Suppose that nominal demand follows the exogenous
+process%
+\begin{equation}
+\hat{D}_{t}=\rho \hat{D}_{t-1}+\epsilon _{t}  \label{AD}
+\end{equation}%
+where $\hat{D}_{t}$ is nominal demand, defined in (\ref{def}), in percentage
+deviation from steady state. Linearize equation \ref{def} and use the
+resulting equation, together with (\ref{AS}) and (\ref{AD}) to define an
+approximate equilibrium for $\{\pi _{t},\hat{Y}_{t},\hat{D}_{t}\}.$(i) How
+does a shock to nominal demand affect $E_{t}\hat{Y}_{t+j}?$ (ii) Without
+explicitly deriving the relevant expression (although you may do so) on what
+shocks does the natural rate of output depend upon? iii) How does the
+parameter $\kappa $ depend on the number of flexible prices (you can derive
+this or explain intuitively)?
+\end{enumerate}
+
+\textbf{Problem 5 (short answers are sufficient)}
+
+i) Define the "secular stagnation" hypothesis briefly
+
+ii) What caused the recession of 1937 in the United States and how could it
+have been avoided?
+
+iii) In light of the material of the class, how would you have advised the
+Federal Reserve and the US administration to conduct policy in the fall of
+2008?
+
+iv) If you want to increase inflation at the zero lower bound, how would you
+make an inflation program credible? How does that work in the models we
+covered?
+
+\bigskip 
+
+\bigskip 
+
+\bigskip \textbf{Part I}
+
+This problem modifies the framework we saw in class, by considering wealth
+in the utility function (i.e. people derive direct utility from holding
+wealth). Consider an endowment economy where $Y_{t}$ is output and
+exogenously given. The household utility is given by
+
+\[
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (W_{t}))\xi
+_{t}
+\]%
+where $C_{t}$ is real consumption, $W_{t}$ is real wealth and $\xi _{t}$ is
+an exogenous shock. $E_{t}$ is an expectation operator.
+
+For simplicity we assume that the only "real wealth" in this economy is
+one-period risk-free nominal debt, i.e. $W_{t}=\frac{B_{t}}{P_{t}}$ were $%
+B_{t}$ is one period risk-free debt, and $P_{t}$ is the price level so we
+can write
+
+\[
+U_{t}=E_{t}\dsum\limits_{t=0}^{\infty }\beta ^{t}(u(C_{t})+\chi (\frac{B_{t}%
+}{P_{t}}))\xi _{t}
+\]%
+We assume $u(C)$ is increasing and concave (i.e. has negative second
+derivatives). We assume that $\chi _{b}(0)>0$ where $b$ denotes $b=\frac{B}{P%
+}.$ The budget constraint of the representative household is%
+\[
+B_{t}=(1+i_{t-1})B_{t-1}+P_{t}Y_{t}-P_{t}C_{t}-T_{t}
+\]%
+where $i_{t}$ is one period risk-free interest on debt and $T_{t}$ is taxes.
+We are assuming a "cashless limit" as in Woodford (2003) so that we do not
+explicitly introduce money (if you don't know what a "cashless limit" is,
+don't worry, it's not important to solve the model!). We assume that the
+governement sets policy according to an interest rate policy rule%
+\[
+i_{t}=f(\frac{P_{t}}{P_{t-1}})
+\]
+
+i) Write the first order conditions of the representative household
+maximization problem using a Lagrangian method.
+
+ii) Define a\textit{n equilibrium} in the model assuming that the government
+issues no debt and that there is no government spending and $T_{t}=0$ at all
+times so that $Y_{t}=C_{t}$. [Hint 1:\ as this is a representative agent
+economy, in equilibrium this means that $B_{t}=0.$ Recall that $\chi
+_{b}(0)>0).]$ [Hint 2: All I\ am asking for is the list of the endogenous
+variables to be determined, given the exogenous processes, as well as the
+constraint that need to be satified. You do not need to characterize the
+equilibrium beyond that].
+
+iii) Define the steady state (or a constant solution) of this economy in
+which $Y_{t}=\bar{Y}$ and $\xi _{t}=\bar{\xi}$ and by assuming that the
+policy rule is consisent with steady state gross inflation of $\frac{P_{t}}{%
+P_{t-1}}=1.$ What is it?
+
+\bigskip
+
+\textbf{Part II}
+
+The log linearization of the model yields
+
+\begin{equation}
+\hat{Y}_{t}=\delta E_{t}\hat{Y}_{t+1}-\sigma \delta (\hat{\imath}%
+_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{e})
+\end{equation}
+
+where
+
+$\delta \equiv \frac{\bar{u}_{c}-\bar{\chi}_{b}}{\bar{\chi}_{b}},\sigma
+\equiv -\frac{\bar{u}_{cc}Y}{\bar{u}_{c}},$ $r_{t}^{e}\equiv E_{t}\hat{\xi}%
+_{t+1}-\hat{\xi}_{t}$ where bar denotes that the function are evaluated at
+steady state and
+
+\[
+\hat{\imath}_{t}=\phi _{\pi }\pi _{t}
+\]
+
+where $\phi _{\pi }\equiv f^{\prime }/(1+f).$
+
+i) Solve for $\pi _{t}$ as a function of the current and future expected
+values of $Y_{t}$ and $r_{t}^{e}.$ Under what condition on $\phi _{\pi }$ is
+there a unique bounded solution?
+
+ii) Consider the following process for $\hat{r}_{t}^{e}$ and $\hat{Y}_{t}$
+
+\[
+\hat{r}_{t}^{e}=\rho \hat{r}_{t-1}^{e}+v_{t}
+\]
+
+\[
+\hat{Y}_{t}=\gamma \hat{Y}_{t-1}+\epsilon _{t}
+\]
+
+where $\epsilon _{t}$ and v$_{t}$ are iid with a mean zero. What is the
+impulse response for $\pi _{t}$ to shocks?
+
+\bigskip
+
+\textbf{Part III}
+
+Consider the function
+
+\[
+f(x,y)=x^{2}+xy+\frac{1}{y}
+\]
+
+Do a first order expansion of this function at the point $x,y=(1,1)$. What
+is a first order approximation of this function? Call the approximated
+function $\hat{f}(x,y).$ Evaluate the approximated function at the value $%
+x,y=(2,1)$ according to the approximated function $\hat{f}(.)$. Compare to
+the value according to true function $f(.)$. How good/bad is the
+approximation?
+
+\bigskip 
+
+\bigskip 
+
+\bigskip 
+
+\textbf{Question 1}
+
+Consider a model in which monopolistically competitive firms set nominal
+prices in staggered way, as in Calvo (1983) ,giving rise the New Keynesian
+Phillips curve 
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\beta E_{t}\pi _{t+1}  \label{PHIL}
+\end{equation}%
+where $\kappa >0$ and $0<\beta <1,$ $\pi _{t}$ is inflation and $\hat{Y}_{t}$
+output in deviation from steady state.
+
+a. Explain briefly, why current inflation depends on expectations of future
+inflation.
+
+b. Suppose the loss function of the government is%
+\begin{equation}
+L_{t}=-\frac{1}{2}\sum_{t=0}^{\infty }\beta ^{t}\{\pi _{t}^{2}+\lambda (\hat{%
+Y}_{t}-Y^{\ast })^{2}\}  \label{1}
+\end{equation}
+
+Show the first order conditions of the government problem assuming policy is
+set under discretion, that is, that the government maximizes (\ref{1})
+subject to (\ref{PHIL}), taking expectation as given. What is the
+equilibrium inflation rate? What is the "inflation bias"\ and why does this
+problem give rise to it?
+
+c. Now suppose there is an aggregate demand side given by 
+\begin{equation}
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi
+_{t+1}-r_{t}^{e})  \label{3}
+\end{equation}%
+\begin{equation}
+i_{t}\geq 0.  \label{4}
+\end{equation}%
+where $i_{t}$ is the short term nominal interest rate where $\sigma >0$ and $%
+r_{t}^{e}$ is an exogenous shock process. Briefly describe, without
+explicitly deriving, the dynamic inconsistency problem that may arise due to
+the zero bound in (\ref{4}) (you need not to derive anything here) if there
+is large enough negative shock, $r_{t}^{e}<0,$ that is expected to subside?
+
+d. What is the "stabilization"\ bias of discretionary policy derived in
+class? How does it arize in this model?
+
+\textbf{Question 2.}
+
+In the presence of partial price indexation by firms the New Keynesian
+Phillips curve takes the form%
+\[
+\pi _{t}-\gamma \pi _{t-1}=\kappa x_{t}+E_{t}\{(\pi _{t+1}-\gamma \pi
+_{t})\}+u_{t} 
+\]
+
+where $\pi _{t}$ is inflation, $x_{t}$ output gap, $E_{t}$ an expectation
+operator, $0\leq \gamma <1,$ and $u_{t}$ iid cost-push shock.
+
+The IS equation is%
+\[
+x_{t}=E_{t}x_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{r}_{t}^{n}) 
+\]
+
+where $\hat{r}_{t}^{n}$ is iid.
+
+Under the assumption of partial price indexation by firms, it can be shown
+that a second-order approximation to the household's welfare losses takes
+the form%
+\[
+\frac{1}{2}E_{0}\sum_{t=0}^{\infty }\beta ^{t}\{(\pi _{t}-\gamma \pi
+_{t-1})^{2}+\lambda _{x}x_{t}^{2}\} 
+\]
+
+\qquad i) Write down the conditions for optimal policy under commitment,
+assuming the zero bound is never binding [Hint: To find the first order
+condition of the government's maximization problem you do not need to
+explicitly take account of the nominal interest rate. Note I'm not asking
+you to explicitly solve for the equilibrium, just asking for the list of
+conditions that need to be satisfied].
+
+\qquad ii) [Bonus points: You may ignore] How do you compute optimal policy
+under discretion, i.e. the Markov Perfect Equilibrium? Can you write out the
+relevant equilibrium conditions?
+
+\textbf{Question 3 (short questions)}
+
+Very \emph{short} answers are sufficient here (your answer should not
+require much calculations):.
+
+Suppose you have a strandard New Keynesian model we covered in class in
+which a central bank follows the policy rule 
+\[
+\hat{\imath}_{t}=\max (0,\hat{r}_{t}^{e}+\phi _{\pi }\pi _{t})
+\]%
+were $\hat{\imath}_{t}$ is the nominal interest rate, $\hat{r}_{t}^{e}$ is
+an exogneous process that appears in the IS equation as in class, $\pi _{t}$
+inflation and $\phi _{\pi }>0.$ Suppose the government can increase
+aggregate spending at time $t$ by purchasing real goods and services $\hat{G}%
+_{t}$ that enter additive separately in the utility consumption of the
+household$.$ Would you expect this to have a bigger or smaller effect on
+output when $\hat{r}_{t}^{e}<0$ and the zero bound is binding than under
+regular circumstances? Why?
+
+\end{document}

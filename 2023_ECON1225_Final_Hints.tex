@@ -1,0 +1,354 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+\usepackage{amsmath}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Saturday, December 09, 2023 03:09:48}
+%TCIDATA{LastRevised=Monday, December 18, 2023 19:53:52}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Exam 1225
+
+Brown University, December 11, 2023
+
+Some HINTS!
+
+\textbf{Question 1}
+
+Consider the following representative household. It maximizes the following
+utility function:%
+\[
+E_{0}\sum_{t=0}^{\infty }\beta ^{t}U(C_{t},L_{t},\xi
+_{t})=E_{0}\sum_{t=0}^{\infty }\beta ^{t}\frac{(C_{t}-\frac{L_{t}^{1+\omega }%
+}{1+\omega }+\Psi _{t})^{1-\sigma }}{1-\sigma }\xi _{t}
+\]
+
+subject to%
+\[
+B_{t}=(1+i_{t-1})B_{t-1}+W_{t}L_{t}-P_{t}C_{t}-T_{t}+\int_{0}^{1}Z_{t}(i)di
+\]%
+where $C_{t}$ is aggregate consumption, $W_{t}$ is the nominal wage of the
+household (where was a typo here saying which wrote the budget constraint in
+terms of the real wage $w_{t}$ in which case it should have been multiplied
+by $P_{t})$, $L_{t}$ is the labor supply, $i_{t}$ is the nominal interest
+rate, $B_{t}$ is one period risk free nominal bond, $T_{t}$ is taxes and $%
+Z_{t}(i)$ is profit. The variable $\Psi _{t}$ is an exogenous habit
+parameter which the household takes as being outside of its control.
+
+i) Derive the first order condition of the household optimal consumption and
+labor choices using the method of Lagrange. You do not need to derive the
+transversality condition which is given by%
+\begin{equation}
+\lim_{T->\infty }E_{t}U_{c}(C_{T},L_{T})\frac{B_{T}}{P_{T}}\xi _{T}=0
+\label{Trans}
+\end{equation}
+
+Please simplify the first order conditions to yield a Consumption Eule
+Equation and Optimal Labor Supply.
+
+\begin{quotation}
+\{\textbf{Hint 1}: You can follow exactly the same approach as on the top of
+page 6 in chapter 13. The Lagrangian is 
+
+\[
+\tciLaplace _{0}=E_{0}\sum_{t=0}^{\infty }\beta ^{t}\left\{ \frac{(C_{t}-%
+\frac{L_{t}^{1+\omega }}{1+\omega }+\Psi _{t})^{1-\sigma }}{1-\sigma }\xi
+_{t}+\phi
+_{t}\{B_{t}-0(1+i_{t-1})B_{t-1}-W_{t}L_{t}+P_{t}C_{t}+T_{t}-%
+\int_{0}^{1}Z_{t}(i)di\right\} 
+\]
+
+You job is now to derive the first order conditions of this Lagrangian which
+will take a very similar form as those on top of page 6. In other words, you
+want to show the following three partial derivatives:%
+\begin{equation}
+\frac{\partial \tciLaplace _{0}}{\partial C_{t}}=..=0  \label{c}
+\end{equation}
+
+\begin{equation}
+\frac{\partial \tciLaplace _{0}}{\partial L_{t}}=..=0  \label{l}
+\end{equation}
+
+\begin{subequations}
+\begin{equation}
+\frac{\partial \tciLaplace _{0}}{\partial B_{t}}=..=0  \label{b}
+\end{equation}
+
+\textbf{Hint 2:}
+
+Consumption Euler equation. I\ now want you to combine these first order
+conditions into consumption Euler equation. To derive the consumption Euler
+equation, then you use (\ref{c}) to obtain an expression for the Lagrange
+multiplier $\phi _{t}$. You can also forwards this expression and take
+conditional expectations $E_{t}$ to obtain and expression for $E_{t}\phi
+_{t+1}$. Use these expressions to substitute into equation (\ref{b}) to
+obtain the consumption Euler equation. The resulting expression is a little
+bit more clunky than the one you see on page 6 in Chapter 13. The reason for
+this is that in Chapter 6 the marginal utility of consumption, i.e. the
+partial derivative of the period utility function $U(.)$ is $%
+U_{C}=C_{t}^{-\sigma }$ while in the example above, you can see that it is
+instead $U_{C}=(C_{t}-\frac{L_{t}^{1+\omega }}{1+\omega }+\Psi
+_{t})^{-\sigma }$ which does not look as pretty.
+
+\textbf{Hint 3:} 
+
+The equation for optimal labor supply is obtained by combining (\ref{C}) and
+(\ref{L}). To do this solve each for $\phi _{t}$ and equate the two. The
+result is actually slightly simpler than on page 6 in chapter 13. Why?
+Observe that  
+\end{subequations}
+\[
+U_{L}=-(C_{t}-\frac{L_{t}^{1+\omega }}{1+\omega }+\Psi _{t})^{-\sigma
+}L_{t}^{\omega }
+\]
+
+while%
+\[
+U_{C}=(C_{t}-\frac{L_{t}^{1+\omega }}{1+\omega }+\Psi _{t})^{-\sigma }
+\]
+
+Define $X_{t}\equiv C_{t}-\frac{L_{t}^{1+\omega }}{1+\omega }+\Psi _{t}$ so
+that we see that $U_{L}=(X_{t})^{-\sigma }L_{t}^{\omega }$ and $%
+U_{C}=(X_{t})^{-\sigma }.$ You will see when you derive the optimal labor
+supply that the term $(X_{t})^{-\sigma }$ cancels out making the optimal
+labor supply having a simpler expression. 
+
+\textbf{Bottom-line:} Using these hints above you should be able to solve
+for the consumption Euler equation and the optimal labor supply following
+the same steps as p. 6 in chapter 13, the only difference is that we do not
+include money in the model, and the utility function is slightly different.\}
+\end{quotation}
+
+ii) Let us now suppose that aggregate consumption is given by 
+\[
+C_{t}\equiv \left[ \dint\limits_{0}^{1}c_{t}(i)^{\frac{\theta -1}{\theta }}di%
+\right] ^{\frac{\theta }{\theta -1}} 
+\]%
+where $c_{t}(i)$ is the consumption of good variety $c_{t}(i).$ Suppose for
+every consumption good variety there is a single firm. Suppose that all
+production is consumed. We showed in class that this results in the demand
+for each firms product given by%
+\[
+y_{t}(i)=(\frac{p_{t}(i)}{P_{t}})^{-\theta }Y_{t} 
+\]
+
+where $y_{t}(i)$ is production of firm $i$ of good $i$, and $P_{t}$ is the
+price index%
+\begin{equation}
+P_{t}\equiv \left[ \dint\limits_{0}^{1}p_{t}(i)^{1-\theta }di\right] ^{\frac{%
+1}{1-\theta }}  \label{P}
+\end{equation}
+
+Suppose that production is given by the production function
+
+\[
+y_{t}(i)=L_{t}(i) 
+\]
+
+Write down the profit function of a firm that sets its prices flexibly at
+all times and express its relative price, $\frac{p_{t}^{flex}}{P_{t}},$ as a
+function of the real wage rate.
+
+\begin{quotation}
+\{HINT: Please refer to the derivation in Chapter 13, subsection 13.2.2. You
+can follow exactly the same steps. This production function is a special
+case of the more general one considered there on page 7  $A_{t}=1$ and $%
+\alpha =0$ and should thus follow directly\}
+\end{quotation}
+
+iii) Let us now suppose that while there is a fraction, $\gamma ,$ of firms
+that set their prices flexibly, a fraction $1-\gamma $ do so one period in
+advance. We assume, however, that in setting their price, $p_{t}^{index},$
+they make their forecast about the prices in period $t$ as follows
+
+\begin{equation}
+p_{t}^{index}=P_{t-1}\Pi _{t}^{e}  \label{Pind}
+\end{equation}%
+where $\Pi _{t}^{e}$ represents the forecast of the firms at time $t-1$
+which may or may not be rational. We make an assumption about that shortly.
+Next use the price index (\ref{P}) to obtain an expression relating the
+aggregate price level and $p_{t}^{index}$ and $p_{t}^{flex}$.
+
+\begin{quotation}
+\{Hint: The derivation here is almost identical as the derivation in chapter
+14. The difference is that the utility function is slightly different and
+optimal labor supply is different. 
+
+Step 1. You derive%
+\[
+\frac{p_{t}^{flex}}{P_{t}}=...
+\]
+
+This follows the same steps as on page 6 in Chapter 14. In case you were
+unable to derive the optimal labor supply in part (i) you can use the
+following expression of the optimal labor supply%
+\[
+\frac{W_{t}}{P_{t}}=L_{t}^{\omega }
+\]
+
+which allow you to obtain an expression like to 15.5.
+
+Step 2. I already gave you and expression for $p_{t}^{index}$ which is 
+\[
+p_{t}^{index}=P_{t-1}\Pi _{t}^{e}
+\]
+
+Step 3: Using exactly the same logic as in chapter 15 you obtain equation
+15.7%
+\begin{equation}
+P_{t}^{1-\theta }=\gamma (p_{t}^{flex})^{1-\theta }+(1-\gamma
+)(p_{t}^{index})^{1-\theta }  \label{PP}
+\end{equation}
+
+Notice furthermore that $Y_{t}=N_{t}.$ Substitute the expression you derived
+for $p_{t}^{flex}$ and $p_{t}^{index}$ into (\ref{PP}). The resulting
+equation is a non-linear Phillips curve.\}
+\end{quotation}
+
+iv) Let us suppose that there is no government spending so that $G_{t}=0$
+and 
+\[
+Y_{t}=C_{t} 
+\]
+
+Let us suppose that fiscal policy, given by the function $T(.)$ is
+sustainable, so that the transversality condition (\ref{Trans}) is satisfied
+at all time. To simplify the consumption Euler Equation we assume that in
+equilibrium then%
+\begin{equation}
+\Psi _{t}=\frac{L_{t}^{1+\omega }}{1+\omega }  \label{CEASS}
+\end{equation}
+
+We furthermore suppose that%
+\[
+\Pi _{t}^{e}=\Pi _{t-1}
+\]%
+so people form expectation about inflation tomorrow, but the current
+inflation rate. Suppose that monetary policy is given by the interest rate
+reaction function is 
+\begin{equation}
+1+i_{t}=\beta ^{-1}\Pi ^{\ast }(\frac{\Pi _{t}}{\Pi ^{\ast }})^{\phi _{\pi }}
+\label{Taylor}
+\end{equation}%
+where $\Pi ^{\ast }$ is the inflation target of of the central bank. Define
+the the equilibrium in the non-linear model. 
+
+\begin{quotation}
+\{Hint 1: Assumption (\ref{CEASS}) implies that the consumption Euler
+equation in this model is the same as e.g. the one stated in chapter 13.
+
+Hint 2: When I\ say "define an equilibrium"\ I\ just mean this. List up what
+are the endogenous variables and then the exogenous variables, and list the
+equations that need to be satisfied. An example of a definition of this kind
+is Definition 1 on page 8 in chapter 13. In other words: All I\ want is that
+you list the number of equations that need to be satisfied).\}
+\end{quotation}
+
+v) Does the time path of taxes matter for the equilibrium you defined? Can
+you show why it does or does not?
+
+\begin{quotation}
+\{Hint: Use the same strategy as used to prove Proposition 3 in Chapter 9.
+This question was more challenging that I\ intended it to be. If you cannot
+show this analytically, just describe the intuition for why Ricardian
+Equivalence holds in the model, you can use the language following
+proposition 3 in chapter 9.
+\end{quotation}
+
+vi) Find the steady state of the model around the inflation target $\Pi
+^{\ast }$. Do a (log)-linear approximation of the model when $\Pi ^{\ast }=1$
+and define the approximate equilibrium.
+
+\begin{quotation}
+\{Hint 1: Remember that a steady state is just a constant solution that
+solves the model in the absence of shocks. You see an example of how it is
+derived in Chapter 9.
+
+Hint 2: In Chapter 3 I\ added a section "Linearization done quickly". This
+should allow you to linearize at least several of the equations with very
+little effort by taking logs. Don't fuss about getting everything right,
+just do you best on all of the equations, so we can at least give you
+credit. Take for example (\ref{Taylor}). How to log-linearize? Just take log
+of both sides, using the rules of logs I\ remind you of in Chapter 3. Then
+take log of the same equation when evaluated in steady state. Subtract one
+from the other and you are done!\}
+\end{quotation}
+
+\textbf{Question }
+
+We now make the simplifying assumption that $\Pi ^{e}=\Pi ^{\ast }.$ The
+approximated model can be summarized as%
+\[
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma ^{-1}(\hat{\imath}_{t}-E_{t}\pi _{t+1}-%
+\hat{\xi}_{t}+E_{t}\hat{\xi}_{t+1}) 
+\]
+
+\[
+\pi _{t}-\pi ^{\ast }=\kappa \hat{Y}_{t}+u_{t} 
+\]
+
+\[
+\hat{\imath}_{t}=\pi ^{\ast }+\phi _{\pi }(\pi _{t}-\pi ^{\ast })
+\]%
+where each variable correspond to a log-linearized value of the variable in
+last section and $u_{t}$ is a cost push shock. Observe that while the system
+is approximated at zero inflation target, I\ allow for a positive inflation
+target in the policy rule $\pi ^{\ast }.$
+
+\begin{quotation}
+\{Hint: See discussion at the end of Chapter 15. It describes the economic
+intuition I am asking for, but put it in your own words!\}
+\end{quotation}
+
+iv) Some people say: How can you say increasing interest rate reduces
+inflation. Look at the picture below. Countries with high inflation have
+high interest rate! Can you use the model to reconcile this figure with the
+theoretical conclusion that increasing interest rate stabilizes inflation? 
+\FRAME{ftbpF}{6.2751in}{2.7492in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 6.2751in;height 2.7492in;depth
+0pt;original-width 9.0183in;original-height 3.9288in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";tempfilename
+'S5VOLS00.bmp';tempfile-properties "XPR";}}
+
+\begin{quotation}
+\{Hint: Correlation does not imply causation! Best answer shows the unique
+bounded solution of the system and that it is equal to $\pi ^{\ast }$\}
+\end{quotation}
+
+\end{document}

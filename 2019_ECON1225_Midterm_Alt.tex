@@ -1,0 +1,258 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, April 08, 2014 08:53:22}
+%TCIDATA{LastRevised=Tuesday, February 27, 2018 20:10:17}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+\textbf{Problem Set 5}
+
+Economics 1225
+
+Brown University, Fall 2016
+
+Gauti B. Eggertsson
+
+Due on Monday\ Nov 14 in class
+
+\bigskip
+
+\bigskip
+
+\textbf{Problem 1}
+
+1. Consider the following approximate economy. There is a Fisher equation 
+\[
+\hat{r}_{t}=\hat{\imath}_{t}-(E_{t}\hat{P}_{t+1}-\hat{P}_{t}) 
+\]%
+that says that real interest rate, the \emph{exogenous sequence} $\{\hat{r}%
+_{t}\},$ is equal to the nominal interest rate, $\hat{\imath}_{t},$ minus
+expected inflation (all expressed as percentage deviation from steady
+state). There is a policy rule that is either a price level rule $\hat{\imath%
+}_{t}=\phi _{p}\hat{P}_{t}$ or a Taylor rule $\hat{\imath}_{t}=\phi _{\pi }(%
+\hat{P}_{t}-\hat{P}_{t-1}).$ What is the "Taylor principle" (i.e. the value
+of $\phi _{\pi }$ that ensures a unique bounded solution for the price
+level), and what is the corresponding principle for the price level rule?
+
+\bigskip
+
+2. Consider a model in which monopolistically competitive firms set nominal
+prices in staggered way, giving rise the New Keynesian Phillips curve 
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\beta E_{t}\pi _{t+1}  \label{PHIL}
+\end{equation}%
+where $\kappa >0$ and $0<\beta <1,$ $\pi _{t}$ is inflation and $\hat{Y}_{t}$
+output in deviation from steady state. What are strategic complementarities
+in price setting and how do they impact $\kappa $?
+
+\bigskip
+
+3. Each firm faces a demand for its product, $y_{t}(i),$ given by $y_{t}(i)=(%
+\frac{p_{t}(i)}{P_{t}})^{-\theta }Y_{t}$ were $\theta >1,$ $Y_{t}$ is
+aggregate output and $P_{t}$ the aggregate price level. The firm produces
+using a production function $y_{t}(i)=h_{t}(i)$ where $h_{t}(i)$ is labor it
+hires from a common labor market. The firm hires labor at a nominal wage
+rate $W_{t}$ per hour. What is the markup the firm charges for each each
+unit of the good it produces, i.e. how much does it charge for the product,
+in excess of what it costs it to produce that same unit? [HINT: To find the
+markup, write up the profit of the firm, find the optimal price, and then
+you have the expression for the markup since you can express the price of
+the good as a function of the wage rate, i.e. $\frac{p_{t}(i)}{P_{t}}=\Gamma 
+\frac{W_{t}}{P_{t}}$ so that $\Gamma $ is the markup.].\bigskip
+
+\textbf{Problem 2}
+
+Consider a linear macro model consisting of the following equations:
+
+\begin{equation}
+\hat{m}_{t}-\hat{p}_{t}=\eta _{y}\hat{y}_{t}-\eta _{i}\hat{\imath}_{t}
+\label{1}
+\end{equation}
+
+\begin{equation}
+\hat{y}_{t}=E_{t}\hat{y}_{t+1}-\chi (\hat{\imath}_{t}-E_{t}(\hat{p}_{t+1}-%
+\hat{p}_{t}))+\hat{\delta}_{t}  \label{2}
+\end{equation}
+
+\begin{equation}
+E_{t}\hat{y}_{t+1}=0  \label{3}
+\end{equation}
+
+In these equations $\hat{m}_{t}$ represents money supply, $\hat{p}_{t}$ the
+price level, $\hat{y}_{t},$ output, $\hat{\imath}_{t}$ the nominal interest
+rate which $\hat{\delta}_{t}$ is an iid random disturbance with mean zero. T$%
+\eta _{y},\eta _{i}$ and $\chi \ $coefficients$.$ All variables are
+expressed in percentage deviation from steady state. This set of equation is
+derived from a micro-founded model in which all prices are set one period in
+advance. That assumption implies that%
+\begin{equation}
+E_{t}\hat{p}_{t+1}=\hat{p}_{t+1}  \label{4}
+\end{equation}%
+We assume that money supply is set by the central bank so that%
+\begin{equation}
+\hat{m}_{t}=\gamma \hat{m}_{t-1}+\psi \hat{\delta}_{t-1}  \label{5}
+\end{equation}%
+where $0<\gamma <1$ and $\psi $ is a policy parameter.
+
+(a) Briefly explain the economic interpretation of equations (\ref{1})-(\ref%
+{3}) in term of an optimizing model in which goods prices are fixed one
+period in advance. Explain the economic significance of parameters $\eta
+_{y,}\eta _{i}$ and $\chi $ and what sign you would expect them to have (and
+why)?
+
+(b) Show that there is a unique bounded rational expectation solution to the
+system above.
+
+[Hint: 1)\ First solve the policy rule (\ref{5}) to obtain and expression
+for $E_{t}\hat{m}_{t+j}$ for $j>0$ as a function of $m_{t}$ and $\delta _{t}$%
+. 2)Then combine (\ref{1})-(\ref{4}) to solve for the unique bounded
+solution for $\hat{p}_{t+1}$ (which is determined at time t by (\ref{4})),
+as a function of current and expected future values of $\hat{m}_{t+j}$. To
+do this, note that you can forward (\ref{2}) and (\ref{1}) on period, take
+conditional expectation $E_{t}$, and use (\ref{4}) to obtain a difference
+equation in only $p_{t+1}$, $E_{t}\hat{p}_{t+2}$ and $E_{t}\hat{m}_{t+1}$,
+without any reference to $\hat{y}_{t}$ Then use your solution from part 1)
+of the Hint to obtain an expression of $\hat{p}_{t},\hat{y}_{t},\hat{\imath}%
+_{t}$]
+
+(c) Show how the response of output to the disturbance $\hat{\delta}_{t}$
+depends on the central bank's choice of $\psi .$ Given that the central bank
+is assumed not to be able to respond to the shock until the following period
+(it is $\hat{m}_{t+1,}$ and not $\hat{m}_{t},$ that responds to $\hat{\delta}%
+_{t})$ and that prices in the economy are able to adjust by that time, why
+doesn't rational expectation by the price setters imply that price
+adjustment eliminates the real effect of monetary policy? What value of $%
+\psi $ creates the smallest variability in output?
+
+\textbf{Problem 3 }
+
+Time is discrete. There is a continuum of firms of measure 1 each one
+producing a good of variety $j$ and facing the demand function%
+\[
+y_{t}(j)=(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t} 
+\]%
+where $y_{t}(j)$ is the demand of firms j production, $p_{t}(j)$ its price, $%
+\theta >1,Y_{t}$ the Dixit-Stiglitz aggregate defined by 
+\begin{equation}
+Y_{t}\equiv (\int_{0}^{1}y_{t}(z)^{\frac{\theta -1}{\theta }}dz)^{\frac{%
+\theta }{\theta -1}}  \label{y}
+\end{equation}%
+and $P_{t}$ the Dixit-Stiglitz price index defined by 
+\begin{equation}
+P_{t}\equiv (\int_{0}^{1}p_{t}(z)^{1-\theta }dz)^{\frac{1}{1-\theta }}
+\label{p}
+\end{equation}%
+We assume that firms have the production function%
+\[
+y_{t}(j)=A_{t}h_{t}(j)^{\alpha } 
+\]%
+with $0<\alpha <1$
+
+A fraction $\gamma $ of firms set their prices one period in advance (sticky
+prices), a fraction $1-\gamma $ set their prices freely in every period
+(flexible prices) i.e. after date $t$ market conditions are known, taking
+aggregate output and the aggregate price level as given. Each firm hires
+labor $h_{t}(j),$ facing common nominal wage rate $W_{t}$ that it takes as
+given$.$ Firms maximize profits, \textbf{using} the nominal stochastic
+discount factor 
+\[
+Q_{t,t+1}=\beta \frac{Y_{t}}{Y_{t+1}}\frac{P_{t}}{P_{t+1}} 
+\]%
+In equilibrium real wages are given by 
+\[
+\frac{W_{t}}{P_{t}}=\chi Y_{t}^{1+\omega }A_{t}^{-\omega } 
+\]%
+where $\omega ,\chi >0.$ Aggregate nominal spending (demand) is exogenous
+and given by%
+\begin{equation}
+D_{t}\equiv Y_{t}P_{t}  \label{def}
+\end{equation}
+
+\begin{enumerate}
+\item[a.] Write down the first order condition of the optimal choice of
+price $p_{t}(j)$ for a given firm $j$ (i) under the assumption that prices
+are set at time $t$ (ii) under the assumption that the prices are set at
+time $t-1$. Use the assumptions above in order to express these first order
+conditions as relationship between $p_{t}(j),P_{t}$, $Y_{t}$ and $A_{t}.$%
+[They should be of the form
+\end{enumerate}
+
+\begin{equation}
+f(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{flexible}
+\end{equation}%
+\begin{equation}
+E_{t-1}g(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{fixed}
+\end{equation}%
+Hint: Under this pricing assumption you only need to consider the period
+profits for flexible prices, and one period in advance profits for the
+sticky prices]
+
+\begin{enumerate}
+\item[b.] Let $p_{t}^{s}$ be the price charged in period $t$ for the
+sticky-price good and $p_{t}^{f}$ be the price charged for all flexible
+price goods. Using the result from part (a): (i) write a complete system of
+equilibrium conditions to determine $p_{t}^{s},p_{t}^{f},P_{t},$ and $Y_{t},$
+given the exogenous process for productivity, $A_{t},$ and $D_{t}.$[You may
+state the equilibrium in form of equations (\ref{flexible}) and (\ref{fixed}%
+) in case you did not complete (a)] and (ii) define the \textit{natural rate
+of output}.
+
+\item[c.] A first order approximation of the system around a steady state in
+which $\frac{P_{t}}{P_{t-1}}=1,$ $Y_{t}=\bar{Y}$ in (b) yields%
+\begin{equation}
+\pi _{t}=\kappa (\hat{Y}_{t}-\hat{Y}_{t}^{n})+E_{t-1}\pi _{t}  \label{AS}
+\end{equation}%
+from the pricing equations for the firms for $\kappa >0\ $where $\hat{Y}%
+_{t}\equiv \frac{Y_{t}-\bar{Y}}{\bar{Y}}$ denotes output in percentage
+deviation from steady state, $\hat{Y}_{t}^{n}$ the natural rate of output
+and $\pi _{t}$ inflation. Suppose that nominal demand follows the exogenous
+process%
+\begin{equation}
+\hat{D}_{t}=\rho \hat{D}_{t-1}+\epsilon _{t}  \label{AD}
+\end{equation}%
+where $\hat{D}_{t}$ is nominal demand, defined in (\ref{def}), in percentage
+deviation from steady state. Linearize equation \ref{def} and use the
+resulting equation, together with (\ref{AS}) and (\ref{AD}) to define an
+approximate equilibrium for $\{\pi _{t},\hat{Y}_{t},\hat{D}_{t}\}.$(i) How
+does a shock to nominal demand affect $E_{t}\hat{Y}_{t+j}?$ (ii) Without
+explicitly deriving the relevant expression (although you may do so) on what
+shocks does the natural rate of output depend upon? iii) How does the
+parameter $\kappa $ depend on the number of flexible prices (you can derive
+this or explain intuitively)?
+\end{enumerate}
+
+\end{document}

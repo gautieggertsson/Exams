@@ -1,0 +1,470 @@
+\documentclass{article}
+\usepackage{enumerate}
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{mathtools}
+\usepackage{graphicx}
+\newcounter{exercise}
+\newcounter{solution}
+
+\newcommand\Exercise{
+  \stepcounter{exercise}
+  \textbf{Exercise \theexercise}
+  \setcounter{solution}{0}
+}
+
+\newcommand\TheSolution{
+  \textbf{Solution:}\\
+}
+
+\newcommand\ASolution{
+  \stepcounter{solution}
+  \textbf{Solution \thesolution:}\\
+}
+
+\graphicspath{{/Users/georgeangelis/Desktop/latex/}}
+
+\parindent 0in
+\parskip 1em
+\begin{document}
+\textbf{Midterm}\\
+Brown University\\
+Gauti Eggertsson\\
+ECON 1225 - Advanced Macroeconomics\\
+Due date: Monday November 14th in class
+\\
+\\
+\textbf{Problem 1}
+\\
+Short questions (short answers are sufficient):
+\\
+1. Consider the following approximate economy. There is a Fisher equation 
+\[
+\hat{r}_{t}=\hat{\imath}_{t}-(E_{t}\hat{P}_{t+1}-\hat{P}_{t}) 
+\]%
+that says that real interest rate, the \emph{exogenous sequence} $\{\hat{r}%
+_{t}\},$ is equal to the nominal interest rate, $\hat{\imath}_{t},$ minus
+expected inflation (all expressed as percentage deviation from steady
+state). There is a policy rule that is either a price level rule $\hat{\imath%
+}_{t}=\phi _{p}\hat{P}_{t}$ or a Taylor rule $\hat{\imath}_{t}=\phi _{\pi }(%
+\hat{P}_{t}-\hat{P}_{t-1}).$ What is the "Taylor principle" (i.e. the value
+of $\phi _{\pi }$ that ensures a unique bounded solution for the price
+level), and what is the corresponding principle for the price level rule?
+\\
+\\
+\TheSolution
+(a) Price level rule, $\hat{i}_{t}=\phi _{p}\hat{P}_{t}$:
+\\
+Plugging in the policy rule to the Fisher equation:
+\begin{align*}
+r_t &= \phi_p P_t - E_t P_{t+1} + P_t \Rightarrow\\
+P_t &= (1+\phi_p)^{-1} r_t + (1+\phi_p)^{-1} E_t P_{t+1}
+\end{align*}
+We iterate forward once, take the expectation at time $t$ and plug in the above to get:
+\begin{align*}
+P_t &= (1+\phi_p)^{-1} r_t + (1+\phi_p)^{-2} E_t r_{t+1}+ (1+\phi_p)^{-2} E_t E_{t+1}P_{t+2}\\
+	&= (1+\phi_p)^{-1} r_t + (1+\phi_p)^{-2} E_t r_{t+1}+ (1+\phi_p)^{-2} E_t P_{t+2}
+\end{align*}
+The last line following from the law of iterated expectations. By proceeding inductively, i.e. keep iterating forward, we get:
+\begin{align*}
+P_t &= \sum_{j=0}^{T}\left(\frac{1}{1+\phi_p}\right)^{j+1} E_t r_{t+j} + \left(\frac{1}{1+\phi_p}\right)^{T} E_t P_{t+T}
+\end{align*}
+For $\phi_p > 0$ the above equation converges as $T \to \infty$, and hence there is a unique bounded solution.
+\\
+\\
+(b) Taylor rule $\hat{\i}_{t}=\phi _{\pi }(\hat{P}_{t}-\hat{P}_{t-1})$:
+\\
+We define $\tilde{\pi}_t \equiv \hat{P}_{t} - \hat{P}_{t-1}$. We then proceed identically to before, only instead of price levels, we solve for $\tilde{\pi}_t$ (differences of price levels) to get:
+\begin{align*}
+\tilde{\pi}_t &= \sum_{j=0}^{T}\left(\frac{1}{\phi_p}\right)^{j+1} E_t r_{t+j} + \left(\frac{1}{\phi_p}\right)^{T} E_t \tilde{\pi}_{t+T}
+\end{align*}
+For $\phi_p > 1$ the above equation converges as $T \to \infty$, and hence there is a unique bounded solution.
+\\
+\\
+2. Consider a model in which monopolistically competitive firms set nominal
+prices in staggered way, giving rise the New Keynesian Phillips curve 
+\begin{equation}
+\pi _{t}=\kappa \hat{Y}_{t}+\beta E_{t}\pi _{t+1}  \label{PHIL}
+\end{equation}%
+where $\kappa >0$ and $0<\beta <1,$ $\pi _{t}$ is inflation and $\hat{Y}_{t}$
+output in deviation from steady state. What are strategic complementarities
+in price setting and how do they impact $\kappa $?
+\\
+\\
+\TheSolution TBA
+\\
+\\
+3. Each firm faces a demand for its product, $y_{t}(i),$ given by $y_{t}(i)=(%
+\frac{p_{t}(i)}{P_{t}})^{-\theta }Y_{t}$ were $\theta >1,$ $Y_{t}$ is
+aggregate output and $P_{t}$ the aggregate price level. The firm produces
+using a production function $y_{t}(i)=h_{t}(i)$ where $h_{t}(i)$ is labor it
+hires from a common labor market. The firm hires labor at a nominal wage
+rate $W_{t}$ per hour. What is the markup the firm charges for each each
+unit of the good it produces, i.e. how much does it charge for the product,
+in excess of what it costs it to produce that same unit? [HINT: To find the
+markup, write up the profit of the firm, find the optimal price, and then
+you have the expression for the markup since you can express the price of
+the good as a function of the wage rate, i.e. $\frac{p_{t}(i)}{P_{t}}=\Gamma 
+\frac{W_{t}}{P_{t}}$ so that $\Gamma $ is the markup.].
+\\
+\TheSolution
+Firm profits are: 
+\begin{align*}
+Z_t(i) &\equiv p_t(i)y_t(i) - W_t h_t(i) = \\
+		&= p_t(i)y_t(i) - W_t y_t(i) = \\
+		&= P_t^\theta p_t(i)^{1-\theta} Y_t - W_t P_t^\theta p_t(i)^{-\theta}Y_t
+\end{align*}
+FOC: 
+\begin{align*}
+\frac{\partial Z_t(i)}{\partial p_t(i )} &= 0 \Leftrightarrow\\
+(1-\theta)P_t^\theta p_t(i)^{-\theta} Y_t +\theta W_t P_t^\theta p_t(i)^{-\theta-1}Y_t &= 0 \Leftrightarrow\\
+(1 - \theta) + \theta W_t p_t(i)^{- 1} &= 0 \Leftrightarrow\\
+p_t(i) &= \frac{\theta}{\theta -1} W_t
+\end{align*}
+$\frac{\theta}{\theta -1}$ is the markup, which the monopolistic charges on top of his marginal (nominal) cost of production $W_t$.
+\\
+To go from the 2nd to the 3rd line we cancel out the strictly positive terms that can be factored out.
+\\
+\\
+\textbf{Problem 2}
+\\
+Consider a linear macro model consisting of the following equations:
+\begin{equation}
+\hat{m}_{t}-\hat{p}_{t}=\eta _{y}\hat{y}_{t}-\eta _{i}\hat{\imath}_{t}
+\label{1}
+\end{equation}
+
+\begin{equation}
+\hat{y}_{t}=E_{t}\hat{y}_{t+1}-\chi (\hat{\imath}_{t}-E_{t}(\hat{p}_{t+1}-%
+\hat{p}_{t}))+\hat{\delta}_{t}  \label{2}
+\end{equation}
+
+\begin{equation}
+E_{t}\hat{y}_{t+1}=0  \label{3}
+\end{equation}
+
+In these equations $\hat{m}_{t}$ represents money supply, $\hat{p}_{t}$ the
+price level, $\hat{y}_{t},$ output, $\hat{\imath}_{t}$ the nominal interest
+rate which $\hat{\delta}_{t}$ is an iid random disturbance with mean zero. T$%
+\eta _{y},\eta _{i}$ and $\chi \ $coefficients$.$ All variables are
+expressed in percentage deviation from steady state. This set of equation is
+derived from a micro-founded model in which all prices are set one period in
+advance. That assumption implies that%
+\begin{equation}
+E_{t}\hat{p}_{t+1}=\hat{p}_{t+1}  \label{4}
+\end{equation}%
+We assume that money supply is set by the central bank so that%
+\begin{equation}
+\hat{m}_{t}=\gamma \hat{m}_{t-1}+\psi \hat{\delta}_{t-1}  \label{5}
+\end{equation}%
+where $0<\gamma <1$ and $\psi $ is a policy parameter.
+
+(a) Briefly explain the economic interpretation of equations (\ref{1})-(\ref%
+{3}) in term of an optimizing model in which goods prices are fixed one
+period in advance. Explain the economic significance of parameters $\eta
+_{y,}\eta _{i}$ and $\chi $ and what sign you would expect them to have (and
+why)?
+\\
+\\
+\TheSolution
+\begin{itemize}
+\item (2) is an LM equation. It relates (real) money demand\footnote{The ``linearized analog'' of real money balances $M/P$ is $\hat{m} - \hat{p}$.} to output and nominal interest rate at time $t$. $\eta_y, \eta_i$ capture how money demand changes w.r.t a change in output and the interest rate respectively. We expect $\eta_y >0, \eta_i >0$ as we \textit{assume} that money demand is positively correlated with output (more money needed for more transactions), and negatively correlated with the interest rate (opportunity cost of holding money.)
+\item (3) is an (expectations augmented) IS curve. It says that output today is positively correlated to output tomorrow (better times in the future induce higher economic activity today), and negatively correlated to the real interest rate (nominal interest rate - inflation in linearized terms). For the latter reason we would expect $\chi > 0$.
+\item (4) says that at each time $t$, output is expected to be at its steady state level ``tomorrow''. This is an assumption applicable to the ``medium run''.
+\item (5) is a ``perfect foresight'' condition, that is agents always anticipate correctly tomorrow's prices.
+\end{itemize}
+(b) Show that there is a unique bounded rational expectation solution to the
+system above.
+[Hint: 1)\ First solve the policy rule (\ref{5}) to obtain and expression
+for $E_{t}\hat{m}_{t+j}$ for $j>0$ as a function of $m_{t}$ and $\delta _{t}$%
+. 2)Then combine (\ref{1})-(\ref{4}) to solve for the unique bounded
+solution for $\hat{p}_{t+1}$ (which is determined at time t by (\ref{4})),
+as a function of current and expected future values of $\hat{m}_{t+j}$. To
+do this, note that you can forward (\ref{2}) and (\ref{1}) on period, take
+conditional expectation $E_{t}$, and use (\ref{4}) to obtain a difference
+equation in only $p_{t+1}$, $E_{t}\hat{p}_{t+2}$ and $E_{t}\hat{m}_{t+1}$,
+without any reference to $\hat{y}_{t}$ Then use your solution from part 1)
+of the Hint to obtain an expression of $\hat{p}_{t},\hat{y}_{t},\hat{\imath}%
+_{t}$]
+\\
+\\
+\TheSolution
+Following the hint, let's first establish an ``auxiliary result'' for $m_t$. From (6) we have
+\begin{align*}
+m_{t+1} &= \gamma m_t + \psi \delta_t\\
+m_{t+2} &= \gamma m_{t+1} + \psi \delta_{t+1} \Rightarrow\\
+		&= \gamma^2 m_{t} + \psi (\gamma \delta_t + \delta_{t+1})
+\end{align*}
+Proceeding inductively, we get
+\begin{align*}
+m_{t+j} &= \gamma^{j} m_{t} + \psi \sum_{k=0}^{j-1} (\gamma^{j-1-k} \delta_{t+k})
+\end{align*}
+Taking expectation at time $t$ in both sides, and using the fact the $\delta_t$ is $0$-mean, we get
+\begin{align*}
+E_t m_{t+j} &= \gamma^{j} m_{t} + \psi \gamma^{j-1} \delta_{t}\\
+			&= \gamma^{j-1} (\gamma m_t + \psi \delta_t)\\
+			&=  \gamma^{j-1} m_{t+1}
+\end{align*}
+
+Now, start from equation (3), iterate it forward once, and take expectation at time $t$ to get:
+\begin{align*}
+E_t y_{t+1} &= E_t E_{t+1} y_{t+2} - \chi E_t(i_{t+1} - E_{t+1}(p_{t+2} - p_{t+1})) + E_t \delta_{t+1}
+\end{align*}
+using the law of iterated expectation, the fact that $\delta_t$ is $0$-mean, together with (4) and (5), we get:
+\begin{align*}
+E_t i_{t+1} &= p_{t+2} - p_{t+1} \tag{*}
+\end{align*}
+We iterate equation (2) once forward to get:
+\begin{align*}
+m_{t+1} - p_{t+1} &= \eta_y y_{t+1} - \eta_i i_{t+1}
+\end{align*}
+Taking expectation at time $t$ and using (4), (5) we get:
+\begin{align*}
+E_t m_{t+1} - p_{t+1} &= - \eta_i E_t i_{t+1}
+\end{align*}
+Plugging in (*) and re-arranging, we get:
+\begin{align*}
+p_{t+1} &= \frac{\eta_i}{1+\eta_i}p_{t+2} + \frac{1}{1+\eta_i} E_t m_{t+1}
+\end{align*}
+Iterating forward, and using (5) we get:
+\begin{align*}
+p_{t+1} &= \left(\frac{\eta_i}{1+\eta_i}\right)^{T-1} p_{t+T} + \sum_{j=1}^{T} \frac{\eta_i^{j-1}}{(1+\eta_i)^j} E_t m_{t+j}
+\end{align*}
+Because $\frac{\eta_i}{1+\eta_i} < 1$, the above converges for $T \to \infty$. Using our ``auxiliary result'', the above expression simplifies to
+\begin{align*}
+p_{t+1} &= \sum_{j=1}^{\infty} \frac{(\eta_i \gamma)^{j-1}}{(1+\eta_i)^j} m_{t+1} \\
+		&= \frac{1}{1+\eta_i} m_{t+1} \sum_{j=0}^{\infty} \left( \frac{\eta_i \gamma}{1+\eta_i}\right)^j \\
+		&= \frac{1}{1+\eta_i}\frac{1}{1- \frac{\eta_i \gamma}{1+\eta_i}} m_{t+1}\\
+		&= \frac{1}{1+ \eta_i - \eta_i \gamma} m_{t+1}
+\end{align*}
+This is our solution for $p_t$. 
+Now, (2) and (3) are 2 equations with 2 unknowns ($y_t, i_t$), hence, in combination with the solution to $p_t$ we have the solution of the system:
+\begin{align*}
+p_t &= \frac{1}{1+ \eta_i - \eta_i \gamma} m_{t} \tag{A}\\
+y_t &= \frac{\eta_i}{\chi \eta_y + \eta_i}\left( \frac{1+\eta_i (1-\gamma) +\psi \chi}{1+\eta_i (1-\gamma)}\right) \delta_t  \tag{B}\\
+i_t &= \frac{\eta_y}{\chi \eta_y + \eta_i}\left( \frac{1+\eta_i (1-\gamma) +\psi \chi}{1+\eta_i (1-\gamma)}\right) \delta_t + \frac{\gamma - 1}{1+\eta_i (1-\gamma)} m_t \tag{C}
+\end{align*}
+where $m_t, \delta_t$ are both known processes.
+%i_t &= (\chi \eta_y + \eta_i)^{-1}[(1- \chi \eta_y)p_t + \chi \eta_y p_{t+1} + \eta_y \delta_t - m_t] \tag{B}\\
+%y_t &= (1+ \chi \eta_y \eta_i^{-1})^{-1}[\chi \eta_i^{-1} m_t - \chi (1+\eta_i^{-1}) p_t + \chi p_{t+1} + \delta_t] \tag{C} 
+\\
+\\
+(c) Show how the response of output to the disturbance $\hat{\delta}_{t}$
+depends on the central bank's choice of $\psi .$ Given that the central bank
+is assumed not to be able to respond to the shock until the following period
+(it is $\hat{m}_{t+1,}$ and not $\hat{m}_{t},$ that responds to $\hat{\delta}%
+_{t})$ and that prices in the economy are able to adjust by that time, why
+doesn't rational expectation by the price setters imply that price
+adjustment eliminates the real effect of monetary policy? What value of $%
+\psi $ creates the smallest variability in output?
+\\
+\\
+\TheSolution
+From (B) we have:
+\begin{align*}
+\frac{\partial y_t}{\partial \delta_t} &= \frac{\eta_i}{\chi \eta_y + \eta_i} \frac{1+\eta_i (1-\gamma) +\psi \chi}{1+\eta_i (1-\gamma)}
+\end{align*}
+which becomes $0$, for 
+\begin{align*}
+\psi &= - \chi^{-1} (1+\eta_i(1 -\gamma))
+\end{align*}
+We say monetary policy has a ``real'' effect, when it affects ``real'' variables such as output, instead of affecting only prices.
+\\
+Starring at the solution to our system, eq. (A)-(C) we see that monetary policy, $m_t$ affects the price level (eq. A), affects the nominal interest rate (eq. C), but does not affect output (eq. B). 
+\\
+However we notice that both the policy parameters, $\psi, \gamma$ enter the equilibrium relation of $y_t$. This means, depending on how the monetary authority chooses these parameters, the effect on output, i.e. the real effect of monetary policy will differ. 
+\\
+$\gamma$ controls the ``persistence'' of monetary policy. $\psi$ how much the policy maker responds tomorrow to today's shock, thus affecting tomorrow's price level, as seen from (A). 
+\\
+\\
+\textbf{Problem 3}
+\\
+Time is discrete. There is a continuum of firms of measure 1 each one
+producing a good of variety $j$ and facing the demand function%
+\[
+y_{t}(j)=(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t} 
+\]%
+where $y_{t}(j)$ is the demand of firms j production, $p_{t}(j)$ its price, $%
+\theta >1,Y_{t}$ the Dixit-Stiglitz aggregate defined by 
+\begin{equation}
+Y_{t}\equiv (\int_{0}^{1}y_{t}(z)^{\frac{\theta -1}{\theta }}dz)^{\frac{%
+\theta }{\theta -1}}  \label{y}
+\end{equation}%
+and $P_{t}$ the Dixit-Stiglitz price index defined by 
+\begin{equation}
+P_{t}\equiv (\int_{0}^{1}p_{t}(z)^{1-\theta }dz)^{\frac{1}{1-\theta }}
+\label{p}
+\end{equation}%
+We assume that firms have the production function%
+\[
+y_{t}(j)=A_{t}h_{t}(j)^{\alpha } 
+\]%
+with $0<\alpha <1$
+
+A fraction $\gamma $ of firms set their prices one period in advance (sticky
+prices), a fraction $1-\gamma $ set their prices freely in every period
+(flexible prices) i.e. after date $t$ market conditions are known, taking
+aggregate output and the aggregate price level as given. Each firm hires
+labor $h_{t}(j),$ facing common nominal wage rate $W_{t}$ that it takes as
+given$.$ Firms maximize profits, \textbf{using} the nominal stochastic
+discount factor 
+\[
+Q_{t,t+1}=\beta \frac{Y_{t}}{Y_{t+1}}\frac{P_{t}}{P_{t+1}} 
+\]%
+In equilibrium real wages are given by 
+\[
+\frac{W_{t}}{P_{t}}=\chi Y_{t}^{1+\omega }A_{t}^{-\omega } 
+\]%
+where $\omega ,\chi >0.$ Aggregate nominal spending (demand) is exogenous
+and given by%
+\begin{equation}
+D_{t}\equiv Y_{t}P_{t}  \label{def}
+\end{equation}
+
+
+(a) Write down the first order condition of the optimal choice of
+price $p_{t}(j)$ for a given firm $j$ (i) under the assumption that prices
+are set at time $t$ (ii) under the assumption that the prices are set at
+time $t-1$. Use the assumptions above in order to express these first order
+conditions as relationship between $p_{t}(j),P_{t}$, $Y_{t}$ and $A_{t}.$%
+[They should be of the form
+
+\begin{equation}
+f(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{flexible}
+\end{equation}%
+\begin{equation}
+E_{t-1}g(p_{t}(j),P_{t},Y_{t,}A_{t})=0  \label{fixed}
+\end{equation}%
+Hint: Under this pricing assumption you only need to consider the period
+profits for flexible prices, and one period in advance profits for the
+sticky prices]$ $
+\\
+\\
+\TheSolution
+Firm profits each period are:
+\[
+Z_t(i) \equiv p_t(i)y_t(i) - W_t h_t(i)
+\]
+Plugging the demand, and production functions profit function becomes:
+\[
+Z_t(i) \equiv p_t(i)^{1-\theta} P_t^\theta Y_t - W_t \left( \frac{p_t(i)^{-\theta} P_t^\theta Y_t}{A_t}\right)^{1/\alpha}
+\]
+Under flexible prices, firms optimize current profits, i.e. the FOC determining $p_t(i)$ is:
+\begin{align*}
+\frac{\partial Z_t(i)}{\partial p_t(i)} = 0
+\end{align*} 
+Under sticky prices, firms optimize expected profits of next period, i.e. the FOC determining $p_t(i)$ is: 
+\begin{align*}
+\frac{\partial E_{t-1}[Q_{t-1, t} Z_t(i)]}{\partial p_t(i)} = 0
+\end{align*}
+We verify that given our expression of profits, the given expression for the stochastic discount factor, and the given condition for equilibrium real wages, the two FOC's are of the general form specified in (10), (11).
+\\
+\\
+(b) Let $p_{t}^{s}$ be the price charged in period $t$ for the
+sticky-price good and $p_{t}^{f}$ be the price charged for all flexible
+price goods. Using the result from part (a): (i) write a complete system of
+equilibrium conditions to determine $p_{t}^{s},p_{t}^{f},P_{t},$ and $Y_{t},$
+given the exogenous process for productivity, $A_{t},$ and $D_{t}.$[You may
+state the equilibrium in form of equations (\ref{flexible}) and (\ref{fixed}%
+) in case you did not complete (a)] and (ii) define the \textit{natural rate
+of output}.
+\\
+\\
+\TheSolution
+\begin{align*}
+\scalebox{0.8}{$0$} &= \scalebox{0.8}{$(1-\theta)(p_t^f)^{-\theta} P_t^\theta Y_t + \frac{\theta}{\alpha}\chi (p_t^f)^{-\theta/\alpha -1} P_t^{\theta/\alpha +1} Y_t^{1+\omega + 1/\alpha} A_t^{-(\alpha\omega+1)/\alpha}$} \tag{D}\\
+\scalebox{0.8}{$0$} &= \scalebox{0.8}{$E_{t-1}\left[ \beta\frac{Y_{t-1}}{Y_t}\frac{P_{t-1}}{P_t} \left( (1-\theta)(p_t^s)^{-\theta} P_t^\theta Y_t + \frac{\theta}{\alpha}\chi (p_t^s)^{-\theta/\alpha -1} P_t^{\theta/\alpha +1} Y_t^{1+\omega + 1/\alpha} A_t^{-(\alpha\omega+1)/\alpha}\right)\right]$} \tag{E}\\
+\scalebox{0.8}{$P_t$} &= \scalebox{0.8}{$\left(\gamma (p_t^s)^{1-\theta} + (1-\gamma)(p_t^f)^{1-\theta}\right)^{1/(1-\theta)}$} \tag{F}\\
+\scalebox{0.8}{$Y_t$} &= \scalebox{0.8}{$\frac{D_t}{P_t}$} \tag{G}
+\end{align*}
+$p_t^f, p_t^s, P_t, Y_t$ are determined by the above system of 4 equations. $D_t, A_t$ are exogenous.
+\\
+The natural rate of output is the output when all prices are set flexibly. In this case, $p_t^f = P_t$ (from 3), and the natural rate of output is found from (1) to be:
+\[
+Y_t^n = \left( \frac{\alpha (\theta -1)}{\chi \theta}A_t^{\omega + 1/\alpha} \right)^{\alpha/(1+\omega\alpha)}
+\]
+\\
+\\
+(c) A first order approximation of the system around a steady state in
+which $\frac{P_{t}}{P_{t-1}}=1,$ $Y_{t}=\bar{Y}$ in (b) yields%
+\begin{equation}
+\pi _{t}=\kappa (\hat{Y}_{t}-\hat{Y}_{t}^{n})+E_{t-1}\pi _{t}  \label{AS}
+\end{equation}%
+from the pricing equations for the firms for $\kappa >0\ $where $\hat{Y}%
+_{t}\equiv \frac{Y_{t}-\bar{Y}}{\bar{Y}}$ denotes output in percentage
+deviation from steady state, $\hat{Y}_{t}^{n}$ the natural rate of output
+and $\pi _{t}$ inflation. Suppose that nominal demand follows the exogenous
+process%
+\begin{equation}
+\hat{D}_{t}=\rho \hat{D}_{t-1}+\epsilon _{t}  \label{AD}
+\end{equation}%
+where $\hat{D}_{t}$ is nominal demand, defined in (\ref{def}), in percentage
+deviation from steady state. Linearize equation \ref{def} and use the
+resulting equation, together with (\ref{AS}) and (\ref{AD}) to define an
+approximate equilibrium for $\{\pi _{t},\hat{Y}_{t},\hat{D}_{t}\}.$(i) How
+does a shock to nominal demand affect $E_{t}\hat{Y}_{t+j}?$ (ii) Without
+explicitly deriving the relevant expression (although you may do so) on what
+shocks does the natural rate of output depend upon? iii) How does the
+parameter $\kappa $ depend on the number of flexible prices (you can derive
+this or explain intuitively)?
+\\
+\\
+\TheSolution
+\begin{align*}
+D_t &= Y_t P_t \Rightarrow\\
+\frac{D_t}{D_{t-1}} &= \frac{Y_t}{Y_{t-1}} \frac{P_t}{P_{t-1}} \Rightarrow\\
+\tilde{D}_t &= \tilde{Y}_t\cdot \Pi_t \xRightarrow{Linearize}\\
+d\tilde{D}_t &= 1\cdot d\tilde{Y}_t + 1\cdot d\Pi_t \Rightarrow\\
+\hat{D}_t &= \hat{Y}_t + \pi_t \tag{H}
+\end{align*}
+where $\Pi_t \equiv \frac{P_t}{P_{t-1}}, \tilde{D}_t \equiv \frac{D_t}{D_{t-1}}, \tilde{Y}_t \equiv \frac{Y_t}{Y_{t-1}}, \pi_t \equiv d\Pi_t$ %\footnote{Sorry, we didn't give the definition of $\pi_t$ and this may have caused some confusion.}
+%\begin{align*}
+%D_t &= Y_t P_t \Rightarrow\\
+%\frac{D_t}{D_{t-1}} &= \frac{Y_t}{Y_{t-1}} \frac{P_t}{P_{t-1}} \Rightarrow\\
+%dD_t &= \bar{Y}dP_t + \bar{P}dY_t \Rightarrow\\
+%\frac{dD_t}{\bar{D}} &= \frac{\bar{Y}dP_t}{\bar{Y}\bar{P}} + \frac{\bar{P}dY_t}{\bar{Y}\bar{P}} \Rightarrow\\
+%\hat{D}_t &= \hat{Y}_t + \pi_t %\Rightarrow\\
+%%\hat{D}_t - \hat{D}_{t-1} &= \hat{Y}_t - \hat{Y}_{t-1}+ \hat{P}_t - \hat{P}_{t-1} 
+%\end{align*}
+%Using the definition of (linearized) inflation ($\pi_t \equiv \hat{P}_t - \hat{P}_{t-1}$),
+%\begin{align*}
+%\hat{D}_t - \hat{D}_{t-1} &= \hat{Y}_t - \hat{Y}_{t-1}+ \pi_t \tag{14}
+%\end{align*}
+%\hat{Y}_t &= \hat{Y}_{t-1} + \hat{D}_t - \hat{D}_{t-1} - \pi_t
+\\
+(12), (13), and (H) characterize an (approximate) equilibrium of the linearized variables $\pi_t, \hat{Y}_t, \hat{D}_t$.
+\\
+\\
+(i) A shock to nominal demand $\epsilon_t$ will have no effect on $E_t \hat{Y}_{t+j}$. To see this apply $E_{t-1}$ on both sides in (12) to get
+\[
+E_{t-1}Y_t = E_{t-1}Y_t^n
+\]
+Then, because the natural level of output does not depend on the demand shock, $E_{t}Y_{t+j}$ does not depend on the demand shock either.
+\\
+\\
+(ii) The natural level of output will be the linearized version of the expression we derived in (b), and hence depends \textit{only} on $A_t$. For the sticky-price equilibrium, the natural level of output is a structural parameter; it hence does \textit{not} depend on $\epsilon_t$.
+\\
+\\
+(iii) From the notes we have 
+\[
+\kappa \equiv \frac{1-\gamma}{\gamma}\zeta
+\]
+We re-arrange (12) in:
+\[
+\pi_t - E_{t-1}\pi_t = \kappa (Y_t - Y_t^n)
+\]
+One polar case is relatively straightforward: As $\gamma \to 1$, all firms set prices 1 period in advance, $\kappa \to 0$ and (12) reduces to 
+\[
+\pi_t = E_{t-1}\pi_t
+\]
+i.e. inflation at time $t$ is correctly anticipated at $t-1$ (as in Problem 2).
+\\
+\\
+The other polar case is not as straightforward, as we get an indeterminancy in (12): As $\gamma \to 0$, all firms set prices contemporaneously, $\kappa \to \infty$, and $Y_t \to Y_t^n$ ($0\cdot \infty$). However, because firms reset prices each period, we know that firms will be solving the same problem each period, and hence inflation will be $0$ (as will the output gap be). 
+\\
+\\
+Overall, the interpretation of the equation is that, the un-expected part of inflation and the output gap are positively and linearly related. The lower $\gamma$ is, i.e. the more firms are setting prices contemporaneously, the higher $\kappa$ is. The higher $\kappa$ is, the same output gap is related to higher un-expected inflation, or the same level of inflation is related to a lower output gap.
+\\
+We cannot make any further interpretations regarding the ``channel'' or the direction of the effect in the above relation.  
+%In the polar case where all firms set prices flexibly, the two are equal (both being $0$).
+\end{document}

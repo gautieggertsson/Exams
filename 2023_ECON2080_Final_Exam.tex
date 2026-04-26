@@ -1,0 +1,267 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Monday, May 08, 2023 23:10:10}
+%TCIDATA{LastRevised=Tuesday, May 09, 2023 11:33:57}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+
+\begin{document}
+
+
+{\LARGE Final for 2080}
+
+May 9th 2023
+
+Gauti Eggertsson
+
+\textbf{Consumer Warning: }This Exam is a bit on the long side. So don't
+worry if you do not finish in the 3 hours allocated. It will be graded
+generously.
+
+\bigskip 
+
+The total number of points you can earn is 120 points.
+
+I\ have, however, added bonus questions amounting to 80 points. But you will
+never get mor than 120 points. So if you get 80 points on the regular
+questoins, and 40 out of the bonus questions, you have scored 120 points. So
+answering the bonus question can only be to your advantage, but if you
+already have 120 you do not gain anything for doing thim apart from any joy
+you may derived from this. I added the bonus question, since each question
+depends a bit on the other, so if you go off the wrong track in the first
+question I\ want to give you an opportunity to make up for it.
+
+This is an open book exam and you have 3 hours to finish it. I\ ask you to
+use your computers to consult your notes, but not to communicate with other
+classmates, or search the internet, even if I\ think searching the internet
+will be of limited value.
+
+Consider the following model. A representative household maximizes%
+\[
+\max_{C_{t},B_{t}}E_{t}\dsum\limits_{t=0}^{\infty }\frac{(C_{t}-\chi \frac{%
+L_{t}}{1+\alpha })}{1-\rho }^{1-\rho }\xi _{t}
+\]
+
+s.t.%
+\[
+\frac{B_{t}}{1+i_{t}}=B_{t-1}+W_{t}L_{t}+\int_{0}^{1}Z_{t}(i)di-P_{t}C_{t}
+\]
+
+Here $C_{t}$ is consumption, $L_{t}$ is labor,  $\alpha >0$, $\rho >0$, $%
+\chi >0$ are parameters.$\chi ,$ while $\xi _{t}$ is a preference shock
+which takes value 1 in steady state.
+
+Here $i_{t}$ is the nominal interest rate determined at time $t$, $B_{t-1}$
+represent a one period risk-free  and the quantity $B_{t-1}$ represents how
+much this assets pays out (inclusive of interest payments) at time $t$. $%
+W_{t}$ is the nominal wage rate, $P_{t}$ is the aggregate price level, $%
+Z_{t}(i)$ represents profits paid out by firm $i$.
+
+\bigskip 
+
+\textbf{Question 1 (20 points)}
+
+Using the Method of Lagrange, write out necessary condition for the
+household optimization problem. Note: You can omit stating the
+transversality condition. Combine these conditions to represent i)\ the
+optimal labor supply and ii) consumption Euler Equation. Describe (very
+briefly) the economic interpretation of each. 
+
+\bigskip 
+
+\textbf{Bonus Question A (20 points)}: In the model we used in class we used
+the period utility $U_{t}=\frac{C_{t}^{1-\sigma }}{1-\sigma }-\chi \frac{%
+L_{t}^{1+\omega }}{1+\omega }$and obtained the optimal labor supply%
+\[
+\frac{W_{t}}{P_{t}}=\frac{L_{t}^{\omega }}{C_{t}^{-\sigma }}
+\]
+
+while the Consumption Euler Equation was
+
+\[
+C_{t}^{-\sigma }=\beta (1+i_{t})E_{t}C_{t+1}^{-\sigma }\Pi _{t+1}^{-1}
+\]
+
+Comment on briefly on how the result assumption of this preferences changes
+these condition. Provide an economic intuition -- if you have one. What
+model is more reasonble?
+
+\bigskip 
+
+\textbf{Question 2 (20 points)}
+
+There is a continuum of firms $i$ distributed on the unit interval each one
+producing a single good variety. We assume that $C_{t}$ represents
+Dixit-Stiglitz aggregator of goods varieties given by $C_{t}\equiv \lbrack
+\int_{0}^{1}c_{t}(i)^{\frac{\epsilon -1}{\epsilon }}]^{\frac{\epsilon }{%
+\epsilon -1}}$ which as we showed in class implies that, assuming all
+production is consumed, that each firm $i$ firm faces the demand function $%
+y_{t}(i)=(\frac{p_{t}(i)}{P_{t}})^{-\epsilon }$ where $P_{t}\equiv \lbrack
+\int_{0}^{1}p_{t}(i)^{1-\epsilon }]^{\frac{1}{1-\epsilon }}.$ Suppose that
+production is linear in labor so that $y_{t}(i)=L_{t}(i)$ where $L_{t}(i)$
+represents the labor hired by the firm $i$. 
+
+Suppose that a fraction $\gamma $ of firms sets their prices flexibly in
+each and every period taking wages as given, as well as the demand for their
+good along with their production function. What is their optimal relative
+price, i.e. $\frac{p_{t}{}^{flex}}{P_{t}}?$
+
+\bigskip 
+
+\textbf{Question 3 (20 points)}
+
+Let us now suppose that the remaining firms $(1-\gamma )$ follow the
+following pricing rule: They set their current price, relative to last
+periods one, to match yesterday's inflation, i.e.%
+\[
+\frac{p_{t}(i)}{P_{t-1}}=\frac{P_{t-1}}{P_{t-2}}
+\]
+
+Observe that all these remaining firms charge the same price so you can
+write $p_{t}(i)=p_{t}^{index}$ for the $(1-\gamma )$ firms that index their
+price.
+
+Use this expression, as well as your solution from last question, to write
+down the implied Non-Linear Phillips Curve, by which I\ mean an relationship
+that relates together gross inflation $\Pi _{t}$ and $\Pi _{t-1}$ to $L_{t}$%
+. [Hint: To do this first write out the price index in terms of the price $%
+\frac{p_{t}^{flex}}{P_{t}}$ and $\frac{p_{t}^{index}}{P_{t}}$ and then
+substitute out for $\frac{W_{t}}{P_{t}}$ using the optimal labor supply.]
+
+\bigskip 
+
+\textbf{Question 4 (20 points)}
+
+Monetary policy sets the nominal interest rate and follows the following rule%
+\[
+1+i_{t}=(1+i_{t-1})\Pi _{t}^{\phi }
+\]
+
+We abstract from fiscal policy. Define the equilibrium in the nonlinear
+model (this means just writing down the non-linear equilibrium conditions
+you have defined and checking that the number of endogenous variables
+corresponds to the number of equations)
+
+In equilibrium we CAN ASSUME that 
+\[
+Y_{t}=C_{t}=L_{t}
+\]
+
+Note that it is NOT true that%
+\[
+L_{t}=\int_{0}^{1}L_{t}(i)di=Y_{t}
+\]%
+but I\ am making this assumption to simplify your calculation and save you
+time.
+
+\bigskip 
+
+\textbf{Bonus question B (20 bonus points)}: Why is this in general not
+true? Define the non-linear equilibrium correctly.
+
+\bigskip 
+
+\textbf{Bonus question C (20 bonus points)}: Define the natural rate of
+output in the nonlinear model (hint: You can do so by the appropriate choice
+of $\gamma $)
+
+\bigskip 
+
+\textbf{Question 5 (20 points)}
+
+Write down the steady state assuming no shock and gross inflation of $\Pi =1.
+$ Do a (log)-linear approximation of the model. Define the Approximate
+equilibrium.
+
+HINT: [To approximate the Consumption Euler Equation I\ find it easiest to
+first define the variable $X_{t}\equiv C_{t}-\chi \frac{L_{t}}{1+\alpha }.$
+The you have a consumption Euler equation in exponential form where you can
+take logs of both sides in and output of steady state. Subtract one from the
+other and you have a log linear approximation in terms of $\hat{X}_{t}$ etc$.
+$ Then do a linear approximation of $X_{t}$ where I\ find it easiest to
+approximate in absolute deviation from steady state, i.e. in terms of the
+variable $\hat{X}_{t}=\frac{X_{t}-\bar{X}}{\bar{X}}\approx \log X_{t}-\log 
+\bar{X}.$ But feel free to do in any way you think is quickest for you.]
+
+\bigskip 
+
+\textbf{Question 6 (20 points)}
+
+Regardless of whatever answers you derived before consider the following
+linear model (which should match you previous derivation.%
+\[
+\pi _{t}-\pi _{t-1}=\kappa \hat{Y}_{t}
+\]
+
+where $\kappa >0$ which is called the Accelerationist Phillips Curve.
+
+The Consumption Euler Equation is%
+\[
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi _{t+1}-\hat{%
+r}_{t}^{e})
+\]
+
+Suppose the Federal Reserve sets policy so that it increases the real rate
+in response to inflation increasing, that is%
+\[
+\hat{\imath}_{t}-E_{t}\pi _{t+1}=\phi _{\pi }(\pi _{t}-\pi _{t-1})
+\]
+
+Under what condition about $\phi _{\pi }$ is there a unique bounded
+solution? You should be able to obtain a closed form solution.
+
+Assume now that instead monetary policy is a we had specified it earlier, so
+in linear form we obtain.%
+\[
+\hat{\imath}_{t}=\rho \hat{\imath}_{t-1}+\phi _{\pi }\pi _{t}
+\]
+
+Without solving explicitly show how you would set up the system using the
+method of Blanchard and Khan to determine if there is a unique bounded
+solution. Discuss the interpretation of different cases you would find, were
+you to program this, i.e. the economic interpretation depending on the
+number eigenvalues outside of the unit circle of the matrix you will define
+when setting up this problem.
+
+\bigskip 
+
+\textbf{Bonus Question D (20 points)}
+
+Describe in words the economics of each of the linearised equation in last
+section. Why do intrest rate cuts increase spending? Why is ther a positive
+relationships between the growth rate of inflation and output?
+
+\end{document}

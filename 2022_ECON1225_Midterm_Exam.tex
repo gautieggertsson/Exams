@@ -1,0 +1,171 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 932
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=932}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Monday, November 14, 2022 19:21:21}
+%TCIDATA{LastRevised=Sunday, November 20, 2022 16:50:52}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+\textbf{\bigskip Macroeconomics 1225}
+
+Midterm, Gauti B. Eggertsson
+
+Please send your solutions to cosimo\_petracchi@brown.edu by midnight Sunday
+November 20th, 2022
+
+\bigskip Send any clarification questions to Gauti\_Eggertsson@brown.edu
+
+\textbf{Question 1}
+
+Consider the following economy
+
+\[
+\hat{\imath}_{t}=\hat{r}_{t}+E_{t}\pi _{t+1}+\epsilon _{t} 
+\]%
+where $\hat{\imath}_{t}$ is nominal interest rate in deviation from steady
+state, $\pi _{t}$ is inflation and $E_{t}$ is an expectation operator. $%
+\epsilon _{t}$ is an exogenous iid process with zero mean, while $\hat{r}%
+_{t} $ is an exogenous process that follows
+
+\[
+\hat{r}_{t}=\gamma \hat{r}_{t-1}+u_{t}
+\]%
+where $\gamma $ is a coefficient satisfying $0<\gamma <1$ and $u_{t}$ 
+\textbf{is iid zero mean}.
+
+Consider the following Policy Rule for interest rate
+
+\[
+\hat{\imath}_{t}=\rho \hat{\imath}_{t-1}+\phi _{\pi }\pi _{t}+v_{t} 
+\]
+
+where $\rho $ and $\phi _{\pi }$ are policy coefficient that are both
+greater than 0 and $v_{t}$ is zero mean iid.
+
+i) Under what conditions on $\rho $ and $\phi _{\pi }$ does this model have
+a unique bounded solution? (Hint: You do not need to do any matrix algebra
+to solve this. Just forward the policy rule by one period. Then take
+conditional expectations of both sides of the resulting equation. Isolate
+for $E_{t}\pi _{t+1}$ and substitute out for expected inflation in the first
+equation. Then you have a forward looking equation involving only interest
+rates that you can solve forward and obtain the condition needed for a
+unique bounded solution for the interest rate. Using that solution, you can
+use the policy rule to have a solution for inflation.)
+
+ii) How do the condition on $\rho $ and $\phi _{\pi }$ compare to the Taylor
+principle $\phi _{\pi }>1$. Do do you have any intuition for it (if you have
+not clear intiuition, that is fine, I\ am just curious to hear your thoughts
+on this or finding an intuitive way of describing it).
+
+iii) Compute the impulse response function of $\hat{\imath}_{t}$ and $\pi
+_{t}$ to $v_{t}$ and $u_{t}.$
+
+iv) Open ended question (bonus point): You have shown conditions for\
+aunique bounded solutions. Is there any good reason to exclude unbounded
+solutions? There is no right or wrong answers here, peoples view differ.
+
+\bigskip
+
+\bigskip \textbf{Question 2}
+
+Consider the model we derived in the last two lectures. Below $\hat{Y}_{t}$
+is output deviation from steady state, $\hat{\imath}_{t}$ is \textbf{%
+interest rate} in deviation from steady state, $\pi _{t}$ is inflation, $%
+r_{t}^{n}$ is the natural rate of interest we assume to be exogenous.
+
+The IS equation is
+
+\[
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma (\hat{\imath}_{t}-E_{t}\pi
+_{t+1}-r_{t}^{n}) 
+\]
+
+The Phillips curve is
+
+\[
+\pi _{t}=\kappa \hat{Y}_{t}+u_{t} 
+\]
+
+and the policy rule is
+
+\[
+\hat{\imath}_{t}=r_{t}^{n}+\phi _{\pi }\pi _{t}+\phi _{y}\hat{Y}%
+_{t}+\epsilon _{t} 
+\]
+
+Here $\sigma >0$ and $\kappa >0$ are coeffients and $\phi _{\pi }$and $\phi
+_{y}$ parameters in policy rule chosen by the Fed, $u_{t}$ and $\epsilon
+_{t} $ are iid mean zero shock.
+
+i) Please describe briefly the economics behind each equation.
+
+ii) Under what conditions about $\phi _{\pi }$ and $\phi _{y}$ does the
+model have a unique bounded solution. [HINT: Probably the easiest way to
+solve is the following: First, forward the Phillips curve by one period,
+take expectations, and eliminate expected inflation in the first equation so
+your first does not include expected inflation. Second, use the Phillips
+curve to eliminat inflation from the third equation, i.e. the policy rule.
+Third, substitute the policy rule into the first equation which then will
+only involve a "forward looking"\ equation in output only. This equation can
+now be solved forward].
+
+iii) Compute impulse response of output and inflation in response to
+monetary policy shocks $u_{t}$ and $\epsilon _{t}.$ You can do this
+analytically, or assume that $\sigma =1$, $\kappa =0.1,\phi _{\pi }=1.5$ and 
+$\phi _{y}=0.5.$ Do these impulse responses look plausible to you?
+
+iv). If you were a policy maker, what do you think would be good values for $%
+\phi _{\pi }$ and $\phi _{y}?$ What would be your considerations for this
+choice?Can you suggest a criteria? (no right or wrong answer to the last
+question)
+
+\bigskip
+
+\textbf{Question 3}
+
+Each firm faces a demand for its product, $y_{t}(i),$ given by $y_{t}(i)=(%
+\frac{p_{t}(i)}{P_{t}})^{-\gamma }Y_{t}$ were $\gamma >1$ (\textbf{there was
+type here before saying} $\theta >1$)$,$ $Y_{t}$ is aggregate output and $%
+P_{t}$ the aggregate price level. The firm produces using a production
+function $y_{t}(i)=h_{t}(i)^{1/2}$ where $h_{t}(i)$ is labor it hires from a
+common labor market. The firm hires labor at a nominal wage rate $W_{t}$ per
+hour. What is the markup the firm charges for each each unit of the good it
+produces, i.e. how much does it charge for the product, in excess of what it
+costs to produce that unit? [HINT: To find the markup, write up the profit
+of the firm, find the optimal price, and then you have the expression for
+the markup.
+
+\end{document}

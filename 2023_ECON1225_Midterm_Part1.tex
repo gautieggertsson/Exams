@@ -1,0 +1,189 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Wednesday, February 27, 2013 11:09:52}
+%TCIDATA{LastRevised=Sunday, November 12, 2023 15:44:17}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+\textbf{Advanced Macroeconomics}
+
+Brown University, 1225, 2023
+
+Gauti Eggertsson
+
+\bigskip 
+
+\textbf{Midterm: Question 1}
+
+Consider the model we went through in class, where the consumption Euler
+Equation is summarized by the so-called Fisher equation
+
+\[
+\hat{\imath}_{t}=\hat{r}_{t}+E_{t}\pi _{t+1} 
+\]
+
+In class we showed that if the government sets and exogenous interest rate $%
+\{\hat{\imath}_{t}\}$ there is an infinite number of solutions. One solution
+to this problem was the one suggested by McCallum (1983)\ that the interest
+rate responds to inflation which resulted in a unique bounded solution.
+Consider a slightly modified rule relative to what was in class%
+\[
+\hat{\imath}_{t}=\hat{r}_{t}+\phi _{\pi }\pi _{t}
+\]
+
+which also results in a unique bounded solution. Suppose that $\hat{r}_{t}$
+is mean zero $iid$. 
+
+(i) following the same steps as before, under what conditions does this
+result in a unique bounded solution? Compare this to the policy rule studied
+in class%
+\[
+\hat{\imath}_{t}=\phi _{\pi }\pi _{t}
+\]%
+Which one performs better and why? Which one do you think better describes
+Fed Policy?
+
+(ii) Now consider the following policy rule%
+\[
+\hat{\imath}_{t}=\rho \hat{\imath}_{t-1}+\phi _{\pi }\pi _{t}
+\]%
+which is called a inertial policy rule. People often advocate for this rule
+because it can generate the same inflation outcome but with lower volatility
+of interest rate (although this may or may not be the case here!).
+
+iii) Is there a unique bounded solution in this case? (Hint: To solve the
+model, without having to use matrix algebra, you can forward the policy
+rule, take expectation of both sides, and substitute into the Fisher
+equation and solve forward for $\hat{\imath}_{t}$)
+
+iv) Compare the volatility of inflation and interest rate across the all
+three policy rules. You can do this by computing impulse response functions
+or the variance of inflation and interest rates. How do they depend on $\rho 
+$ and $\phi _{\pi }$?
+
+v) Some people suggest that the Fed should use market forecast of inflation
+in formulating its interest rate policy. Yet other people argue that this
+may lead to problems because if the Fed targets the expectations of the
+market, this could lead to indeterminacy. Evaluate this debate by
+considering the following policy rule. Can you provide any intuition? [Hint:
+It leads to indeterminacy!]
+
+\[
+\hat{\imath}_{t}=\phi _{\pi }E_{t}\pi _{t+1}
+\]
+
+Additional Hint: Recall that we showed in class (see chapter 11) that the
+solution for inflation was indeterminate if the path of interest rate
+follows an exogenous sequence%
+\begin{equation}
+\{\hat{\imath}_{t}\}  \label{it}
+\end{equation}%
+which is just some sequence of numbers (suppose e.g. the central bank holds
+interest rate constant at 2\% forever) En equilibrium is defined by that the
+two processes $\{\hat{\imath}_{t},\pi _{t}\}$ that satisfy (\ref{it}) and
+the "Fisher Equation":%
+\begin{equation}
+\hat{\imath}_{t}=\hat{r}_{t}+E_{t}\pi _{t+1}  \label{Fisher}
+\end{equation}%
+for a given exogenous sequence $\{\hat{r}_{t}\}.$ To show that there could
+be infinite number of equilibria we first rearranged the Fisher Equation:%
+\begin{equation}
+E_{t}\pi _{t+1}=\hat{\imath}_{t}-\hat{r}_{t}  \label{res1}
+\end{equation}
+
+Observe that this equation only imposes restriction on expected inflation,
+as function of the two exogenous processes $\hat{r}_{t}$ and $\hat{\imath}%
+_{t}.$ What this means in term of economics is that anything can happen to $%
+\pi _{t}$ as long as its expectation at time $t-1$ is given by $\hat{\imath}%
+_{t-1}-\hat{r}_{t-1}.$ In class, we gave the the following example of a
+possible equilibria 
+\begin{equation}
+\pi _{t}=\hat{\imath}_{t-1}-\hat{r}_{t-1}+\omega _{t}  \label{pi}
+\end{equation}%
+where $\omega _{t}$ has the property that 
+\begin{equation}
+E_{t}\omega _{t+1}=0  \label{w}
+\end{equation}%
+However, $\omega _{t}$ is completely arbitrary variable and can take on any
+value as long as $E_{t}\omega _{t+1}=0$. So if this is in fact a legimate
+equilibrium solution we have showed that it is "indetermine", namely there
+can be infinitely many solutions. But how do we verify that it is a
+legitimate equilibria? We just have to confirm that (\ref{pi}) satisfies our
+definition of equilibria above, i.e. a set processes $\{\hat{\imath}_{t},\pi
+_{t}\}$ satisfy (\ref{it}) and (\ref{Fisher}) for a given process $\{\hat{r}%
+_{t}\}.$ How do you verify it. We just forwarded (\ref{pi}) by one period to
+get%
+\[
+\pi _{t+1}=\hat{\imath}_{t}-\hat{r}_{t}+\omega _{t+1}
+\]
+
+Now take expectation of both sides and apply (\ref{w}) and you have shown
+that the equilibrium satisfies (\ref{Fisher}). But (\ref{it}) is also
+satisfies since equation (\ref{Fisher}) imposes no restrictions on it. You
+can use the same approach here. The two equations that need to be satisfied
+are: 
+\[
+\hat{\imath}_{t}=\phi _{\pi }E_{t}\pi _{t+1}
+\]
+
+\[
+\hat{\imath}_{t}=\hat{r}_{t}+E_{t}\pi _{t+1}
+\]
+
+Combine them to yield:%
+\begin{equation}
+E_{t}\pi _{t+1}=\frac{1}{\phi _{\pi }-1}\hat{r}_{t}  \label{res2}
+\end{equation}
+
+Compare (\ref{res1}) to (\ref{res2}). By looking at this equation you should
+be able to similarly construct a candidate equilibria analogues to (\ref{ref}%
+) with an arbitrary variable $\omega _{t}$ and show that once you take
+expectations of your candidate equilibria it satisfies (\ref{res2}) and
+accordingly you have established there can be infinite number of solutions
+to the model.
+
+\textbf{\ Question 2:}
+
+Read Chapter 6 of the manuscript posted on canvass. Briefly describe what
+you think is the single most compelling evidence that monetary policy has
+real effect. [Hint: There is no correct answer to this question. You are
+under no obligation of using the evidence I\ discuss in Chapter 6. I'm just
+curious to hear about your view on this. But I'm not asking for an essay.
+Just something like 2-300 words summarizing your view.]
+
+\end{document}

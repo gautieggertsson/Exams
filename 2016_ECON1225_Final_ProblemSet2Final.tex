@@ -1,0 +1,146 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 932
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=932}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Monday, October 03, 2016 11:38:15}
+%TCIDATA{LastRevised=Tuesday, October 11, 2016 08:26:11}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+\emph{Problem Set 2}
+
+Return on Monday October 17th.
+
+Gauti B. Eggertsson, Brown University
+
+Economics 1225
+
+\bigskip 
+
+Here is a simple IS-LM\ model.
+
+Consumption
+
+$\hat{C}_{t}=a(\hat{Y}_{t}-\hat{T}_{t})+\xi _{t}^{c}$
+
+Investment
+
+$\hat{I}_{t}=-b\hat{r}_{t}+\xi _{t}^{I}$
+
+Output
+
+$\hat{Y}_{t}=\gamma _{C}\hat{C}_{t}+\gamma _{I}\hat{I}_{t}+\gamma _{G}\hat{G}%
+_{t}$
+
+LM\ curve
+
+$\hat{M}_{t}=c\hat{Y}_{t}-d\hat{\imath}_{t}$ when $\hat{\imath}_{t}>0$
+
+$\hat{M}_{t}\geq c\hat{Y}_{t}$ when $\hat{\imath}_{t}=0$
+
+\bigskip 
+
+a) Let us define full employment as the case in which $\hat{Y}_{t}=0,$ i.e
+,this is the case in which output is at it natural rate of output$.$ Define
+the natural or full employment interest rate and call it $\hat{r}_{t}^{n}.$
+First, derive the IS\ equation and write it in terms of this variable.
+
+\bigskip 
+
+b) Plot the IS equation you just derived together with the LM equation. Show
+the condition under which the two curves cut each other on the flat region
+of the LM\ curve and when the cut each other at positive interest rates.
+
+\bigskip 
+
+c) Let us define the variables $X_{t}\equiv \frac{1}{\gamma _{I}b}[\gamma
+_{C}\xi _{t}^{c}+\gamma _{I}\xi _{t}^{I}].$ Assume that this variable
+follows and AR(1)\ process as follows:
+
+\[
+X_{t}=\rho X_{t-1}+\epsilon _{t} 
+\]
+
+Compute the impulse response function of output to this shock when positive,
+i.e. a positive innovation in $\epsilon _{t}.$ Now compute the impulse
+response function to a negative shock to $\epsilon _{t}.$ [Hint: Note that
+for a positive innovation you are on the upward sloping part of the LM\
+curve, while for a negative one you are on the flat one]
+
+\bigskip 
+
+d) Crisis.
+
+i) Now we are going to consider an economic crisis and it is your job to
+come up with a stimulus.\ We will intepret each period as a year. Suppose
+that at time 0 there is a shock so that $X_{0}$ takes on the value $-5\%$ or
+more in the units of the model $-0.05.$ Plot the predicted evolution of
+output in this case. You may assume the following parameters. $%
+a=0.65,b=3,c=1,d=0.1$ and $\gamma _{C}=0.6,\gamma _{G}=0.2,$ $\gamma _{I}=0.2
+$ and $\rho =0.7.$
+
+\bigskip 
+
+ii) Compute the time path of government spending required to offset this.
+Alternatively compute the value of taxes. How much many dollars of output
+does every dollar used in increase spending create in term of GDP? What
+about taxes? (Note that variabels are expressed in devation from steady
+state. In our example the size of the government is 20\% of GDP)
+
+\bigskip 
+
+iii) What does a permanent increase of money supply of 100 percent do in
+this economy? Do you think this is a realistic feature of the model? Does it
+matter if the increase is permanent or not? Why?
+
+iv) Imagine now that everybody tries to save more in response to the shock
+so that instead of a=0.65, now people will only consume half of their income
+so that a=0.5. What is the effect on aggregate savings (which is equal to
+investment).
+
+v) Finally do the same experiment as in v) i.e. people want to save more so
+that $a=0.5$ instead of $a=0.65$. But now, instead of $X_{0}=-0.05,$ assume
+that $X_{0}=0.05.$ What is the effect on aggregate savings? Can you explain
+the intuition for why your answer changes from (iv)?
+
+\bigskip 
+
+vi) For the sake of full transparancy. I\ have choosen the numbers for the
+parameters of the model somewhat randomly. Do you think they make sense? Is
+there a parameteriztion you think is more plausible (feel free to consult
+any literature on this you think may be helpful). How would this alternative
+parameterization change your results?
+
+\end{document}

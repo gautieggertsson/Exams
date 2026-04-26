@@ -1,0 +1,176 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Thursday, November 02, 2023 18:34:55}
+%TCIDATA{LastRevised=Thursday, November 09, 2023 20:44:04}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+
+\begin{document}
+
+
+\textbf{Midterm Part 2}
+
+\textbf{Advanced Macroeconomics}
+
+Brown University, 1225, Fall 2023
+
+Gauti Eggertsson
+
+The questions below should follow almost exactly from the derivation in
+class. You should be able to answer to the last question, but the solution
+will be even more clear after class on Tuesday next week.
+
+\bigskip 
+
+\textbf{Questions 1}
+
+The purpose of this problem is that you convince yourself of a claim I\ made
+in class: We assumed that consumption was given by Dixit-Stiglits
+consumption index 
+
+\[
+C_{t}=\int_{0}^{1}[c(i)^{\frac{\theta -1}{\theta }}]^{\frac{\theta }{\theta
+-1}}di
+\]
+
+This looks a little weird. The number of goods is "normalized at 1". We are
+indexing the number of goods by the real line. Alas, as I\ told you, this is
+just a mathematical gimmick. I am asking you to confirm that here. The steps
+you need to follow are exactly the same as we did in class with more
+detailed in Chapter 13. This is not a trick question!  
+
+Consumers utility of a basket of goods is described by the preferences:%
+\begin{equation}
+C=[\dsum\limits_{i=0}^{N}c(i)^{\frac{\theta -1}{\theta }}]^{\frac{\theta }{%
+\theta -1}}  \label{C}
+\end{equation}
+
+Consider the following budget constraint:%
+\[
+E=\dsum\limits_{i=1}^{N}p(i)c(i)
+\]
+
+i) Following the same steps as we did in class (see Chapter 13) set up the
+Lagrangian for this problem
+
+ii) Show the first order condition for the consumption of each good $i$
+
+iii) Express $c(i)$ as a function of the relative price of good $i$ and $j$
+as well as the demand for good $j$.
+
+iv) Substitute this into expression (\ref{C}) and derive the demand of good $%
+c(i)$ as a function of $(\frac{p(i)}{P_{t}})$ and aggregate output where the
+price index is defined as 
+\[
+P_{t}\equiv \lbrack \dsum\limits_{i=0}^{N}p(i)^{1-\theta }]^{\frac{1}{%
+1-\theta }}
+\]
+
+\bigskip 
+
+\textbf{Question 2}
+
+Each firm faces a demand for its product, $y_{t}(i)$, given by $y_{t}(i)=(%
+\frac{p_{t}(i)}{P_{t}})^{-\theta }Y_{t}$, where $\theta >1$, $Y_{t}$ is
+aggregate output and $P_{t}$ is the aggregate price level. Each firm
+produces using a production function 
+\[
+y_{t}(i)=\log (L_{t}^{\alpha })
+\]
+where $L_{t}$ is labor and $\alpha $ is a parameter. Each firm hires labor
+at a nominal wage rate $W_{t}$ per hour. 
+
+i) Write out the profit function of the firm.
+
+ii) For a given wage $W_{t}$, aggregate demand $Y_{t},$ and price level $%
+P_{t},$ derive the optimal price the firm charges as a function of the
+things it takes as given (the derivation follows the same steps as Chapter
+13)
+
+iii) What is the marginal cost of the firms production in equilibrium? What
+markup does it charge for each unit of good it produces, i.e. how much does
+it charge for the product in excess of the marginal cost of production?
+
+\bigskip 
+
+\textbf{Question 3}
+
+The consumption Euler Equation studied in class (see e.g. Chapter 13) in its
+linearized form is given by%
+\begin{equation}
+\hat{Y}_{t}-\hat{G}_{t}=E_{t}\hat{Y}_{t+1}-E_{t}\hat{G}_{t+1}-\sigma
+_{c}^{-1}(\hat{\imath}_{t}-E_{t}\pi _{t+1}+\hat{\xi}_{t}-E_{t}\hat{\xi}%
+_{t+1})  \label{IS1}
+\end{equation}
+
+We considered first (in chapter 11) the determination of prices when $\hat{Y}%
+_{t}$ was "exogenous", i.e. determined outside of the model. For this reason
+we sometimes re-wrote it as 
+
+\begin{equation}
+\hat{\imath}_{t}=\hat{r}_{t}+E_{t}\pi _{t+1}  \label{IS2}
+\end{equation}%
+where $\hat{r}_{t}$ was exogenous and determined outside the model (i.e.
+some random process). 
+
+i) From the perspective of general equilibrium in the economy, how does the
+assumption that prices are rigid (e.g. fixed in equilibrium like in Chapter
+13) so that output is not determined inside the model, change the
+interpretation of (\ref{IS1})?
+
+ii)\ I\ now make the assumption that $\hat{\xi}_{t}$ is mean zero iid, and
+that $\hat{G}_{t}=0$ at all times. This, then, simplifies equation (\ref{IS1}%
+) to 
+\begin{equation}
+\hat{Y}_{t}=E_{t}\hat{Y}_{t+1}-\sigma _{c}^{-1}(\hat{\imath}_{t}-E_{t}\pi
+_{t+1}+\hat{\xi}_{t})
+\end{equation}
+
+Suppose there is a Phillips Curve:%
+\[
+\pi _{t}=\kappa \hat{Y}_{t}+u_{t}
+\]
+
+where $u_{t}$ and $\xi _{t}$ are mean zero iid shocks. Consider the policy
+rule%
+\[
+\hat{\imath}_{t}=\phi _{\pi }\pi _{t}+\phi _{y}\hat{Y}_{t}
+\]
+
+Under what conditions for $\phi _{\pi }$ and $\phi _{y}$ is there a unique
+bounded solution?
+
+\end{document}

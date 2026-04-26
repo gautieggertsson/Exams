@@ -1,0 +1,100 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Sunday, May 01, 2016 15:39:35}
+%TCIDATA{LastRevised=Wednesday, May 23, 2018 17:19:17}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Macroeconomics, May 2018 
+
+Brown University
+
+Gauti B. Eggertsson
+
+\bigskip 
+
+\textbf{1. Determinacy and optimal policy}
+
+Consider the following variation of the New Keynesian Model. There is an IS
+equation.
+
+\[
+x_{t}=E_{t}x_{t+1}-\hat{\imath}_{t}+E_{t}\pi _{t+1}+\hat{r}_{t}^{n}
+\]
+
+There is an Accelerationist Phillips curve
+
+\[
+\pi _{t}=x_{t}+\pi _{t-1}
+\]
+
+A Taylor rule with time-varying intercept closes the model given by
+
+\[
+\hat{\imath}_{t}=\hat{r}_{t}^{n}+\phi _{\pi }\pi _{t} 
+\]
+
+(i) Under what condition about $\phi _{\pi }$ does there exist a unique
+bounded solution for each of the endogenous variables [Hint: To get a closed
+form solution, I\ found it to be easiest to combine the three equations into
+one dynamic relationship for $E_{t}\pi _{t+1},\pi _{t}$ and $\pi _{t-1},$
+i.e. a second order stochastic difference equation that can be put in the
+format of Blanchard and Kahn. If you cannot provide an analytic solution, at
+least set the system up and describe what conditions are in general required
+on the matrixes of your system for a unique bounded solution.]
+
+(ii) Whether or not you obtained the correct condition in part i), please
+address (very briefly) the following question: If you do not have a
+condition for unique bounded solution, what are the alternatives, and the
+associated conditions, and their economic interpretation?
+
+(iii) Imagine that the government has the objective function%
+\[
+U_{0}=-E_{0}\sum_{t=0}^{\infty }\beta ^{t}\{\pi _{t}^{2}+\lambda
+_{x}x_{t}^{2}+\lambda _{i}\hat{\imath}_{t}^{2}\}
+\]
+
+Instead of following a Taylor rule, assume that monetary policy is set under
+the optimal commitment from period $t\geq 0.$ Define the equilibrium (HINT:
+Here I\ have in mind that you write the first order condition of the
+governments problem and define and equilibrium by list of equations that
+need to be satisfied.
+
+iv) [BONUS QUESTION for extra credit] Assume the government sets policy
+under discretion. How do you solve for equilbrium?
+
+\end{document}

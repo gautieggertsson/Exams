@@ -1,0 +1,160 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, April 30, 2019 17:43:34}
+%TCIDATA{LastRevised=Wednesday, May 01, 2019 12:39:39}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\begin{document}
+
+
+Final for Macroeconomics 2080
+
+May 1st 2019
+
+\textbf{Gauti B. Eggertsson}
+
+Brown University
+
+\textbf{Part I}
+
+Time is discrete. There is a continuum of firms of measure 1 each one
+producing a good of variety $j$ facing the demand function%
+\[
+y_{t}(j)=(\frac{p_{t}(j)}{P_{t}})^{-\theta }Y_{t}
+\]%
+where $y_{t}(j)$ is the demand of firms $j$ production, $p_{t}(j)$ its
+price, $\theta >1,Y_{t}$ the Dixit-Stiglitz aggregate defined by 
+\begin{equation}
+Y_{t}\equiv (\int_{0}^{1}y_{t}(z)^{\frac{\theta -1}{\theta }}dz)^{\frac{%
+\theta }{\theta -1}}  \label{y}
+\end{equation}%
+and $P_{t}$ the Dixit-Stiglitz price index defined by%
+\begin{equation}
+P_{t}\equiv (\int_{0}^{1}p_{t}(z)^{1-\theta }dz)^{\frac{1}{1-\theta }}
+\label{p}
+\end{equation}%
+We assume that firms have the production function%
+\[
+y_{t}(j)=A_{t}h_{t}(j)
+\]%
+where $h_{t}(j)$ is labor and $A_{t}$ exogenous productivity. Firms profits
+are given by%
+\[
+p_{t}(j)y_{t}(j)-W_{t}h_{t}(j)
+\]%
+where $W_{t}$ is aggregate nominal wages. A fraction $\gamma $ of firms set
+their prices, $p_{t}^{opt}(j)$ optimally to maximize period profits while a
+fraction $1-\gamma $ set their prices, $p_{t}^{index}(i)$ by indexing to the
+price index from last period i.e. $p_{t}^{index}(j)=P_{t-1}$. Each firm
+hires labor $h_{t}(j),$ facing the common nominal wage rate $W_{t}$ that it
+takes as given$.$ In equilibrium real wages are given by 
+\[
+\frac{W_{t}}{P_{t}}=\chi Y_{t}^{1+\omega }A_{t}^{-\omega }
+\]%
+where $\omega ,\chi >0.$ Aggregate nominal spending (demand) is exogenous
+and given by%
+\begin{equation}
+D_{t}\equiv Y_{t}P_{t}  \label{def}
+\end{equation}
+
+\begin{enumerate}
+\item[a.] (20 points) Write down the first order condition of the optimal
+choice of price $p_{t}(j)$ for a given firm $j$ under the assumption that
+prices are set at time $t$ and write the corresponding condition for firms
+that index their prices [Hint: It is simply that they equate their price to
+past period aggregate price index]. Use the assumptions above in order to
+express these first order conditions as relationship between $p_{t}(j),P_{t}$%
+, $Y_{t}$ and $A_{t}.$
+
+\item[b.] (20 points) Let $p_{t}^{opt}$ be the price charged in period $t$
+for the sticky-price good and $p_{t}^{index}$ be the price charged for all
+flexible price goods. Using the result from part (a): (i) write a complete
+system of equilibrium conditions to determine $%
+p_{t}^{opt},p_{t}^{index},P_{t},$ and $Y_{t},$ given the exogenous process
+for productivity, $A_{t},$ and $D_{t}.$and (ii) define the \textit{natural
+rate of output}. [HINT 1: Apart from the result from (a) you need one
+additional equation to close the aggregate supply side of the model, this
+equation is obtained by manipulating the price index (\ref{p}) taking into
+account the pricing of the firms.).
+
+\item[c.] (20 points) Do a first order order approximation of the system
+around a steady state in which $\frac{P_{t}}{P_{t-1}}=1,$ $Y_{t}=\bar{Y}$
+and compute an impulse response to a unit impulse to nominal demand assuming
+it follows a first order AR(1) process given by 
+\[
+\hat{D}_{t}=\hat{D}_{t-1}+\epsilon _{t}
+\]%
+where $\epsilon _{t}$ is iid mean zero process and $\hat{D}_{t}$ corresponds
+to percentage deviation of $D_{t}$ from its steady state. Does monetary
+policy, defined as a permanent increase in nominal demand $(\hat{D}_{t})$,
+have permanent effect? What is the intuition for the impact of monetary
+policy?
+
+[HINT: If you get lost in (a) and (b) you may also answer this question by
+using the following system of equations (i) $\hat{D}_{t}-\hat{D}_{t-1}=\hat{Y%
+}_{t}-\hat{Y}_{t-1}+\pi _{t},$ (ii) $\pi _{t}=\kappa (\hat{Y}_{t}-\hat{Y}%
+_{t}^{n}),$ and (iii) $\hat{D}_{t}=\rho \hat{D}_{t-1}+\epsilon _{t}$ with $%
+\kappa >0.$ For full credit you linearization should reveal the value of $%
+\kappa $ in terms of the structural parameters]
+
+\textbf{Part II}
+
+Consider the model from last part augmented by a IS equation and a policy
+rule%
+\[
+\pi _{t}=\kappa x_{t} 
+\]
+\end{enumerate}
+
+\[
+x_{t}=E_{t}x_{t+1}-(i_{t}-E_{t}\pi _{t+1}-r_{t}^{n}) 
+\]
+
+\[
+i_{t}=\rho i_{t-1}+\phi _{\pi }\pi _{t} 
+\]%
+where $\kappa >0,$ and $\rho $ and $\phi _{\pi }$ are policy coefficients
+and $x_{t}=\hat{Y}_{t}-\hat{Y}_{t}^{n}$ is an output gap. The first equation
+is derived from the firms problem from the last section and the second from
+the household maximization problem and the third is a monetary policy rule.
+
+\textbf{(a)} (20 points) Briefly comment on the interpretation of each
+equations. (one or two lines is enough!)
+
+\textbf{(b)} (20 points) Under what condition about $\rho $ and $\phi _{\pi
+} $ does the model generate a unique bounded solution?
+
+\end{document}

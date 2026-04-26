@@ -1,0 +1,83 @@
+EXAMS collected from /Users/gautieggertsson/Dropbox
+Note: no matching teaching PDFs were found locally; copied available .tex sources.
+
+2023_ECON1225_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1225_Fall_2023/Final_1225.tex
+2023_ECON1225_Final_Hints.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1225_Fall_2023/Final_1225_Hints.tex
+2023_ECON1225_Midterm_Part1.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1225_Fall_2023/Problem_Sets/Midterm_1.tex
+2023_ECON1225_Midterm_Part2.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1225_Fall_2023/Problem_Sets/Midterm_Part_2.tex
+2023_ECON2080_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2023/Exam.tex
+2022_ECON1225_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1225_Fall_2022/Final_2022.tex
+2022_ECON1225_Midterm_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1225_Fall_2022/Midterm.tex
+2021_ECON1225_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2021/1225/Final.tex
+2021_ECON1225_Final_FinalVersion.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2021/1225/Final_final.tex
+2021_ECON1225_Final_Answers.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2021/1225/Answers_Final_Questions.tex
+2021_ECON2080_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2021/2080/Final.tex
+2021_ECON2080_Final_Answers.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2021/2080/Final_Answers.tex
+2020_ECON1225_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2020/Econ_1225/Problem_Sets/FinalExam.tex
+2020_ECON2080_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2020/Econ_2080/FinalExam_2080.tex
+2020_ECON2080_Final_Solutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring_2020/Econ_2080/FinalExam_2080_Solutions.tex
+2019_ECON1225_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring2019_1225/Problem_Sets/Final.tex
+2019_ECON1225_Final_Solutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring2019_1225/Problem_Sets/Final_Solutions.tex
+2019_ECON1225_Midterm_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring2019_1225/Problem_Sets/Midterm_2019_1225.tex
+2019_ECON1225_Midterm_Alt.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring2019_1225/Problem_Sets/Midterm.tex
+2019_ECON2080_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring2019_2080/Final.tex
+2019_ECON2080_Final_Solutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring2019_2080/Final_Solutions.tex
+2019_ECON2080_Core_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring2019_2080/Core.tex
+2019_ECON2080_Core_Solutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Spring2019_2080/Core_Solutions.tex
+2018_ECON1225_Midterm_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/2018/1225/Midterm.tex
+2018_ECON1225_Midterm_PS6Midterm.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/2018/1225/PS6-Midterm.tex
+2018_ECON2080_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/2018/2080/Final_2018.tex
+2018_ECON2080_Final_Solutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/2018/2080/Final_2018_Solutions.tex
+2018_ECON2080_Core_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/2018/2080/Core_2018.tex
+2018_ECON2080_Core_Retake.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/2018/2080/Core_2018_Retake.tex
+2018_ECON2080_Exam_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/2018/2080/exam.tex
+2017_ECON2080_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Classes/2017/First_Year_2017/Final_Exam.tex
+2017_ECON2080_Final_Solutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Classes/2017/First_Year_2017/Final_Exam_Solutions.tex
+2017_ECON2080_Final_SolutionsAlt.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Classes/2017/First_Year_2017/FinalSolutionsNEWEXAMPLE.tex
+2017_ECON1225_Midterm_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Classes/2017/First_Year_2017/Problem Sets/Midterm.tex
+2016_ECON1225_Midterm_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1220_2016/Problem SETS/Midterm.tex
+2016_ECON1225_Midterm_Solutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1220_2016/Problem SETS/MidtermSolutions.tex
+2016_ECON1225_Final_ProblemSet2Final.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/1220_2016/Problem SETS/Problem Set 2_Final.tex
+2016_ECON2080_Final_Exam.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Classes/1styearclass2016/Final_Exam.tex
+2016_ECON2080_Final_Solutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Classes/1styearclass2016/Final_Exam_Solutions.tex
+2016_ECON2080_Final_SuggestSolutions.tex
+  source: /Users/gautieggertsson/Dropbox/Teaching/Classes/1styearclass2016/Final_Suggest_Solutions.tex
